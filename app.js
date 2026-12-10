@@ -19,7 +19,7 @@ const gradosColegio = [
 
 const GRADOS_CON_TRADUCCION = ["preparatoria", "grado2", "grado3", "grado4", "grado5", "grado6", "grado7"];
 
-// Diccionario inteligente para traducir al español cualquier pregunta completa de Preparatoria a 7.º Grado
+// Plantillas de respaldo para traducir estructuras escolares en caso de agregar nuevas preguntas
 const PLANTILLAS_PREGUNTAS_ES = [
     [/^How do you say ['"](.+?)['"] in English\?$/i, "¿Cómo se dice «$1» en inglés?"],
     [/^What color is (?:a |an |the )?(.+?)\?$/i, "¿De qué color es $1?"],
@@ -59,50 +59,6 @@ const VOCABULARIO_BASE_ES = {
     "cat": "gato", "dog": "perro", "ball": "pelota", "book": "libro", "apple": "manzana"
 };
 
-const FRASES_COMUNES_ES = [
-    [/\bGood morning\b/gi, "Buenos días"],
-    [/\bGood afternoon\b/gi, "Buenas tardes"],
-    [/\bGood evening\b/gi, "Buenas noches"],
-    [/\bGood night\b/gi, "Buenas noches (al despedirse)"],
-    [/\bThank you\b/gi, "Gracias"],
-    [/\bYou are welcome\b/gi, "De nada"],
-    [/\bMy name is\b/gi, "Mi nombre es"],
-    [/\bWhat is your name\?/gi, "¿Cómo te llamas?"],
-    [/\bHow old are you\?/gi, "¿Cuántos años tienes?"],
-    [/\bHow are you\?/gi, "¿Cómo estás?"],
-    [/\bI am (\d+) years old\b/gi, "Tengo $1 años"],
-    [/\bShe is\b/gi, "Ella es / está"],
-    [/\bHe is\b/gi, "Él es / está"],
-    [/\bThey are\b/gi, "Ellos/as son / están"],
-    [/\bWe are\b/gi, "Nosotros/as somos / estamos"],
-    [/\bYou are\b/gi, "Tú eres / estás"],
-    [/\bI am\b/gi, "Yo soy / estoy"],
-    [/\bIt is\b/gi, "Es / Está"],
-    [/\bThere are\b/gi, "Hay (plural)"],
-    [/\bThere is\b/gi, "Hay (singular)"],
-    [/\bI have\b/gi, "Yo tengo"],
-    [/\bShe has\b/gi, "Ella tiene"],
-    [/\bHe has\b/gi, "Él tiene"],
-    [/\bI like\b/gi, "Me gusta"],
-    [/\bI don't like\b/gi, "No me gusta"],
-    [/\bI can\b/gi, "Yo puedo"],
-    [/\bI can't\b/gi, "Yo no puedo"],
-    [/\bYesterday\b/gi, "Ayer"],
-    [/\bEvery day\b/gi, "Todos los días"],
-    [/\bRight now\b/gi, "Ahora mismo"],
-    [/\bmy mother\b/gi, "mi madre"],
-    [/\bmy father\b/gi, "mi padre"],
-    [/\bmy sister\b/gi, "mi hermana"],
-    [/\bmy brother\b/gi, "mi hermano"],
-    [/\bthe cat\b/gi, "el gato"],
-    [/\bthe dog\b/gi, "el perro"],
-    [/\bon the table\b/gi, "sobre la mesa"],
-    [/\bunder the chair\b/gi, "debajo de la silla"],
-    [/\bin the box\b/gi, "dentro de la caja"],
-    [/\bto school\b/gi, "a la escuela"],
-    [/\bat school\b/gi, "en la escuela"]
-];
-
 function traducirTermino(texto) {
     const limpio = texto.trim().toLowerCase();
     return VOCABULARIO_BASE_ES[limpio] || texto;
@@ -117,7 +73,12 @@ function traducirPreguntaCompletaAlEspanol(ej) {
     const q = (ej.pregunta || "").trim();
     if (!q) return "Escucha la pronunciación y elige la respuesta correcta.";
 
-    // 2. Probar plantillas exactas de preguntas escolares
+    // 2. Buscar la traducción exacta en el diccionario de Básica (Preparatoria a 7.º Grado)
+    if (typeof TRADUCCIONES_PREGUNTAS_ES !== "undefined" && TRADUCCIONES_PREGUNTAS_ES[q]) {
+        return TRADUCCIONES_PREGUNTAS_ES[q];
+    }
+
+    // 3. Probar plantillas exactas de preguntas escolares como respaldo
     for (const [regex, reemplazo] of PLANTILLAS_PREGUNTAS_ES) {
         const match = q.match(regex);
         if (match) {
@@ -126,23 +87,7 @@ function traducirPreguntaCompletaAlEspanol(ej) {
         }
     }
 
-    // 3. Traducción por reemplazo de estructuras comunes en inglés
-    let traducida = q;
-    for (const [regex, reemplazo] of FRASES_COMUNES_ES) {
-        traducida = traducida.replace(regex, reemplazo);
-    }
-
-    // Si logró traducir partes clave de la oración, mostrarla limpia
-    if (traducida !== q) {
-        return traducida;
-    }
-
-    // 4. Si es una oración corta para completar, indicar su sentido en español
-    if (q.includes("___")) {
-        return `Completa el espacio en blanco en la oración: «${q}»`;
-    }
-
-    return `Lee con atención la pregunta en inglés: «${q}»`;
+    return q;
 }
 
 // Unificar todos los bancos de ejercicios cargados en memoria

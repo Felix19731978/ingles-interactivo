@@ -1,10 +1,11 @@
 {
   "name": "English Interactive - Plataforma Educativa",
   "short_name": "EnglishApp",
+  "description": "Plataforma interactiva de inglés desde 1.º EGB hasta 3.º Bachillerato (CEFR Pre-A1 a B1+).",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f8fafc",
-  "theme_color": "#312e81",
+  "background_color": "#f0fdf4",
+  "theme_color": "#059669",
   "icons": [
     {
       "src": "icon-192.png",
