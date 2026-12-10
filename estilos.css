@@ -55,7 +55,7 @@ body {
 }
 
 .header-content {
-    max-width: 1360px;
+    max-width: 1580px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
@@ -148,20 +148,20 @@ body {
     background: #6ee7b7;
 }
 
-/* Layout con Barra Lateral Izquierda */
+/* Layout Amplio aprovechando el espacio izquierdo */
 .app-layout {
-    max-width: 1360px;
+    max-width: 1580px;
     width: 100%;
     margin: 0 auto;
-    padding: 24px 20px 48px;
+    padding: 20px 18px 48px;
     display: grid;
-    grid-template-columns: 300px 1fr;
+    grid-template-columns: 350px minmax(0, 1fr);
     gap: 24px;
     align-items: start;
     flex: 1;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 980px) {
     .app-layout {
         grid-template-columns: 1fr;
     }
@@ -170,11 +170,11 @@ body {
 /* Cuadro Lateral Izquierdo: Reglas de Oro del Inglés */
 .sidebar-reglas {
     position: sticky;
-    top: 88px;
+    top: 84px;
     z-index: 50;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 980px) {
     .sidebar-reglas {
         position: static;
     }
@@ -183,8 +183,8 @@ body {
 .reglas-card {
     background: #ffffff;
     border-radius: 20px;
-    border: 2px solid #6ee7b7;
-    box-shadow: 0 10px 25px rgba(6, 78, 59, 0.08);
+    border: 2px solid #10b981;
+    box-shadow: 0 10px 25px rgba(6, 78, 59, 0.1);
     overflow: hidden;
 }
 
@@ -193,12 +193,16 @@ body {
     background: linear-gradient(135deg, #059669 0%, #047857 100%);
     color: #ffffff;
     border: none;
-    padding: 16px 18px;
+    padding: 15px 18px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     cursor: pointer;
     text-align: left;
+}
+
+.btn-reglas-interactivo:hover {
+    background: linear-gradient(135deg, #047857 0%, #065f46 100%);
 }
 
 .reglas-btn-left {
@@ -216,12 +220,13 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
 }
 
 .reglas-btn-left strong {
     display: block;
     font-family: 'Fredoka', sans-serif;
-    font-size: 1.05rem;
+    font-size: 1.08rem;
 }
 
 .reglas-btn-left small {
@@ -230,32 +235,34 @@ body {
     color: #d1fae5;
 }
 
+/* IMPORTANTE: display: block evita que flexbox encoga/aplaste los 15 ítems */
 .reglas-contenido {
+    display: block;
     padding: 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
     background: #f0fdf4;
-    max-height: 74vh;
+    max-height: calc(100vh - 175px);
     overflow-y: auto;
 }
 
 .reglas-intro {
-    font-size: 0.8rem;
+    font-size: 0.82rem;
     color: #065f46;
     font-weight: 600;
+    margin-bottom: 10px;
     padding: 2px 4px;
 }
 
 .regla-item {
+    display: block;
     background: #ffffff;
-    border: 1px solid #bbf7d0;
+    border: 1.5px solid #a7f3d0;
     border-radius: 12px;
+    margin-bottom: 8px;
     overflow: hidden;
 }
 
 .regla-item.regla-destacada {
-    border-color: #34d399;
+    border-color: #10b981;
     background: #ecfdf5;
 }
 
@@ -263,8 +270,8 @@ body {
     width: 100%;
     background: transparent;
     border: none;
-    padding: 10px 12px;
-    font-size: 0.85rem;
+    padding: 11px 12px;
+    font-size: 0.87rem;
     font-weight: 700;
     color: #064e3b;
     display: flex;
@@ -273,6 +280,7 @@ body {
     cursor: pointer;
     text-align: left;
     gap: 8px;
+    line-height: 1.35;
 }
 
 .regla-titulo:hover {
@@ -282,8 +290,8 @@ body {
 .regla-titulo span {
     background: #d1fae5;
     color: #065f46;
-    width: 22px;
-    height: 22px;
+    width: 24px;
+    height: 24px;
     border-radius: 6px;
     display: inline-flex;
     align-items: center;
@@ -293,21 +301,23 @@ body {
 }
 
 .regla-detalle {
-    padding: 10px 12px;
-    font-size: 0.82rem;
-    color: #374151;
+    display: block;
+    padding: 11px 12px;
+    font-size: 0.84rem;
+    color: #1f2937;
     background: #ecfdf5;
-    border-top: 1px dashed #a7f3d0;
-    line-height: 1.45;
+    border-top: 1px dashed #6ee7b7;
+    line-height: 1.5;
 }
 
 .reglas-cierre {
-    margin-top: 4px;
-    padding: 10px 12px;
+    display: block;
+    margin-top: 8px;
+    padding: 11px 12px;
     background: #d1fae5;
     border: 1px solid #6ee7b7;
     border-radius: 12px;
-    font-size: 0.8rem;
+    font-size: 0.82rem;
     color: #064e3b;
     line-height: 1.45;
 }
@@ -686,24 +696,30 @@ body {
     border: 1px solid #fde047;
 }
 
-/* Botones de Selección SOLO EN INGLÉS (limpios) */
+/* Botones de Selección SOLO EN INGLÉS + Apoyo Visual Infantil (Colores, Números, Pictogramas) */
 .opciones-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
 }
 
 .btn-opcion {
     background: #ffffff;
-    border: 2px solid #a7f3d0;
-    border-radius: 14px;
-    padding: 16px 20px;
-    font-size: 1.08rem;
+    border: 2.5px solid #a7f3d0;
+    border-radius: 16px;
+    padding: 16px 18px;
+    font-size: 1.12rem;
     font-weight: 700;
     color: #064e3b;
     cursor: pointer;
     text-align: center;
     transition: all 0.15s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 76px;
 }
 
 .btn-opcion:hover:not(:disabled) {
@@ -712,16 +728,54 @@ body {
     transform: translateY(-2px);
 }
 
-.btn-opcion.opcion-correcta {
-    background: #d1fae5;
-    border-color: #059669;
+.opcion-palabra {
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+}
+
+.opcion-visual-numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ecfdf5;
+    border: 2px solid #6ee7b7;
     color: #064e3b;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    min-width: 56px;
+    height: 48px;
+    padding: 0 14px;
+    border-radius: 12px;
+}
+
+.opcion-visual-emoji {
+    font-size: 2.2rem;
+    line-height: 1.1;
+}
+
+/* Botón pintado del color real para niños de Preparatoria y primaria */
+.btn-opcion.btn-color-card {
+    border-width: 3px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.opcion-color-muestra {
+    width: 36px;
+    height: 14px;
+    border-radius: 999px;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+}
+
+.btn-opcion.opcion-correcta {
+    outline: 4px solid #059669;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25);
 }
 
 .btn-opcion.opcion-incorrecta {
-    background: #ffe4e6;
-    border-color: #e11d48;
-    color: #881337;
+    outline: 4px solid #e11d48;
+    opacity: 0.85;
 }
 
 .btn-primary, .btn-secondary {
