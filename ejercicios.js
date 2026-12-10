@@ -1,9129 +1,1327 @@
-// Banco Principal de Inglés Interactivo (50 actividades × 13 grados = 650 actividades)
-const baseDatosEjercicios = {
-  "1.º Grado": [
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: ROJO",
-      "traduccion": "Elige el color: ROJO",
-      "respuesta": "Red",
-      "opciones": [
-        "Red",
-        "Blue",
-        "Yellow",
-        "Green"
-      ],
-      "explicacion": "'Red' significa rojo en inglés."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: AZUL",
-      "traduccion": "Elige el color: AZUL",
-      "respuesta": "Blue",
-      "opciones": [
-        "Blue",
-        "Red",
-        "Orange",
-        "Black"
-      ],
-      "explicacion": "'Blue' significa azul en inglés."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: AMARILLO",
-      "traduccion": "Elige el color: AMARILLO",
-      "respuesta": "Yellow",
-      "opciones": [
-        "Yellow",
-        "Green",
-        "Pink",
-        "White"
-      ],
-      "explicacion": "'Yellow' significa amarillo en inglés."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: VERDE",
-      "traduccion": "Elige el color: VERDE",
-      "respuesta": "Green",
-      "opciones": [
-        "Green",
-        "Purple",
-        "Brown",
-        "Gray"
-      ],
-      "explicacion": "'Green' significa verde en inglés."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: ANARANJADO",
-      "traduccion": "Elige el color: ANARANJADO",
-      "respuesta": "Orange",
-      "opciones": [
-        "Orange",
-        "Blue",
-        "Black",
-        "Yellow"
-      ],
-      "explicacion": "'Orange' significa anaranjado o naranja."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: ROSADO",
-      "traduccion": "Elige el color: ROSADO",
-      "respuesta": "Pink",
-      "opciones": [
-        "Pink",
-        "Red",
-        "Green",
-        "Blue"
-      ],
-      "explicacion": "'Pink' significa rosado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: MORADO",
-      "traduccion": "Elige el color: MORADO",
-      "respuesta": "Purple",
-      "opciones": [
-        "Purple",
-        "Yellow",
-        "White",
-        "Orange"
-      ],
-      "explicacion": "'Purple' significa morado o púrpura."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: BLANCO",
-      "traduccion": "Elige el color: BLANCO",
-      "respuesta": "White",
-      "opciones": [
-        "White",
-        "Black",
-        "Brown",
-        "Red"
-      ],
-      "explicacion": "'White' significa blanco."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: NEGRO",
-      "traduccion": "Elige el color: NEGRO",
-      "respuesta": "Black",
-      "opciones": [
-        "Black",
-        "White",
-        "Pink",
-        "Blue"
-      ],
-      "explicacion": "'Black' significa negro."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "Choose the color: CAFÉ / MARRÓN",
-      "traduccion": "Elige el color: CAFÉ / MARRÓN",
-      "respuesta": "Brown",
-      "opciones": [
-        "Brown",
-        "Green",
-        "Yellow",
-        "Gray"
-      ],
-      "explicacion": "'Brown' significa café o marrón."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "What color is a banana?",
-      "traduccion": "¿De qué color es un plátano?",
-      "respuesta": "Yellow",
-      "opciones": [
-        "Yellow",
-        "Blue",
-        "Black",
-        "Purple"
-      ],
-      "explicacion": "Un plátano es amarillo ('Yellow')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Colors • Colores",
-      "pregunta": "What color is milk?",
-      "traduccion": "¿De qué color es la leche?",
-      "respuesta": "White",
-      "opciones": [
-        "White",
-        "Red",
-        "Green",
-        "Orange"
-      ],
-      "explicacion": "La leche es blanca ('White')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 1 (UNO)",
-      "traduccion": "Elige el número: 1 (UNO)",
-      "respuesta": "One",
-      "opciones": [
-        "One",
-        "Two",
-        "Three",
-        "Four"
-      ],
-      "explicacion": "1 se escribe 'One'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 2 (DOS)",
-      "traduccion": "Elige el número: 2 (DOS)",
-      "respuesta": "Two",
-      "opciones": [
-        "Two",
-        "One",
-        "Five",
-        "Six"
-      ],
-      "explicacion": "2 se escribe 'Two'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 3 (TRES)",
-      "traduccion": "Elige el número: 3 (TRES)",
-      "respuesta": "Three",
-      "opciones": [
-        "Three",
-        "Two",
-        "Four",
-        "Seven"
-      ],
-      "explicacion": "3 se escribe 'Three'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 4 (CUATRO)",
-      "traduccion": "Elige el número: 4 (CUATRO)",
-      "respuesta": "Four",
-      "opciones": [
-        "Four",
-        "Five",
-        "One",
-        "Eight"
-      ],
-      "explicacion": "4 se escribe 'Four'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 5 (CINCO)",
-      "traduccion": "Elige el número: 5 (CINCO)",
-      "respuesta": "Five",
-      "opciones": [
-        "Five",
-        "Three",
-        "Nine",
-        "Ten"
-      ],
-      "explicacion": "5 se escribe 'Five'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 6 (SEIS)",
-      "traduccion": "Elige el número: 6 (SEIS)",
-      "respuesta": "Six",
-      "opciones": [
-        "Six",
-        "Seven",
-        "Two",
-        "Four"
-      ],
-      "explicacion": "6 se escribe 'Six'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 7 (SIETE)",
-      "traduccion": "Elige el número: 7 (SIETE)",
-      "respuesta": "Seven",
-      "opciones": [
-        "Seven",
-        "Six",
-        "Eight",
-        "Ten"
-      ],
-      "explicacion": "7 se escribe 'Seven'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 8 (OCHO)",
-      "traduccion": "Elige el número: 8 (OCHO)",
-      "respuesta": "Eight",
-      "opciones": [
-        "Eight",
-        "Nine",
-        "Five",
-        "Three"
-      ],
-      "explicacion": "8 se escribe 'Eight'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 9 (NUEVE)",
-      "traduccion": "Elige el número: 9 (NUEVE)",
-      "respuesta": "Nine",
-      "opciones": [
-        "Nine",
-        "Ten",
-        "Seven",
-        "One"
-      ],
-      "explicacion": "9 se escribe 'Nine'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 10 (DIEZ)",
-      "traduccion": "Elige el número: 10 (DIEZ)",
-      "respuesta": "Ten",
-      "opciones": [
-        "Ten",
-        "Twelve",
-        "Twenty",
-        "Five"
-      ],
-      "explicacion": "10 se escribe 'Ten'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 11 (ONCE)",
-      "traduccion": "Elige el número: 11 (ONCE)",
-      "respuesta": "Eleven",
-      "opciones": [
-        "Eleven",
-        "Twelve",
-        "Ten",
-        "Thirteen"
-      ],
-      "explicacion": "11 se escribe 'Eleven'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 12 (DOCE)",
-      "traduccion": "Elige el número: 12 (DOCE)",
-      "respuesta": "Twelve",
-      "opciones": [
-        "Twelve",
-        "Twenty",
-        "Eleven",
-        "Two"
-      ],
-      "explicacion": "12 se escribe 'Twelve'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 13 (TRECE)",
-      "traduccion": "Elige el número: 13 (TRECE)",
-      "respuesta": "Thirteen",
-      "opciones": [
-        "Thirteen",
-        "Three",
-        "Thirty",
-        "Fourteen"
-      ],
-      "explicacion": "13 se escribe 'Thirteen'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 14 (CATORCE)",
-      "traduccion": "Elige el número: 14 (CATORCE)",
-      "respuesta": "Fourteen",
-      "opciones": [
-        "Fourteen",
-        "Four",
-        "Fifteen",
-        "Twelve"
-      ],
-      "explicacion": "14 se escribe 'Fourteen'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 15 (QUINCE)",
-      "traduccion": "Elige el número: 15 (QUINCE)",
-      "respuesta": "Fifteen",
-      "opciones": [
-        "Fifteen",
-        "Five",
-        "Sixteen",
-        "Eleven"
-      ],
-      "explicacion": "15 se escribe 'Fifteen'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 16 (DIECISÉIS)",
-      "traduccion": "Elige el número: 16 (DIECISÉIS)",
-      "respuesta": "Sixteen",
-      "opciones": [
-        "Sixteen",
-        "Six",
-        "Seventeen",
-        "Ten"
-      ],
-      "explicacion": "16 se escribe 'Sixteen'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 17 (DIECISIETE)",
-      "traduccion": "Elige el número: 17 (DIECISIETE)",
-      "respuesta": "Seventeen",
-      "opciones": [
-        "Seventeen",
-        "Seven",
-        "Eighteen",
-        "Fifteen"
-      ],
-      "explicacion": "17 se escribe 'Seventeen'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 18 (DIECIOCHO)",
-      "traduccion": "Elige el número: 18 (DIECIOCHO)",
-      "respuesta": "Eighteen",
-      "opciones": [
-        "Eighteen",
-        "Eight",
-        "Nineteen",
-        "Twelve"
-      ],
-      "explicacion": "18 se escribe 'Eighteen'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 19 (DIECINUEVE)",
-      "traduccion": "Elige el número: 19 (DIECINUEVE)",
-      "respuesta": "Nineteen",
-      "opciones": [
-        "Nineteen",
-        "Nine",
-        "Twenty",
-        "Fourteen"
-      ],
-      "explicacion": "19 se escribe 'Nineteen'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Numbers 1-20",
-      "pregunta": "Choose the number: 20 (VEINTE)",
-      "traduccion": "Elige el número: 20 (VEINTE)",
-      "respuesta": "Twenty",
-      "opciones": [
-        "Twenty",
-        "Twelve",
-        "Ten",
-        "Two"
-      ],
-      "explicacion": "20 se escribe 'Twenty'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: PERRO",
-      "traduccion": "Elige el animal: PERRO",
-      "respuesta": "Dog",
-      "opciones": [
-        "Dog",
-        "Cat",
-        "Cow",
-        "Pig"
-      ],
-      "explicacion": "'Dog' significa perro."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: GATO",
-      "traduccion": "Elige el animal: GATO",
-      "respuesta": "Cat",
-      "opciones": [
-        "Cat",
-        "Dog",
-        "Bird",
-        "Fish"
-      ],
-      "explicacion": "'Cat' significa gato."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: VACA",
-      "traduccion": "Elige el animal: VACA",
-      "respuesta": "Cow",
-      "opciones": [
-        "Cow",
-        "Horse",
-        "Duck",
-        "Lion"
-      ],
-      "explicacion": "'Cow' significa vaca."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: PÁJARO",
-      "traduccion": "Elige el animal: PÁJARO",
-      "respuesta": "Bird",
-      "opciones": [
-        "Bird",
-        "Fish",
-        "Dog",
-        "Rabbit"
-      ],
-      "explicacion": "'Bird' significa pájaro."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: PEZ",
-      "traduccion": "Elige el animal: PEZ",
-      "respuesta": "Fish",
-      "opciones": [
-        "Fish",
-        "Cat",
-        "Pig",
-        "Bear"
-      ],
-      "explicacion": "'Fish' significa pez."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: CONEJO",
-      "traduccion": "Elige el animal: CONEJO",
-      "respuesta": "Rabbit",
-      "opciones": [
-        "Rabbit",
-        "Lion",
-        "Cow",
-        "Duck"
-      ],
-      "explicacion": "'Rabbit' significa conejo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: LEÓN",
-      "traduccion": "Elige el animal: LEÓN",
-      "respuesta": "Lion",
-      "opciones": [
-        "Lion",
-        "Cat",
-        "Bird",
-        "Fish"
-      ],
-      "explicacion": "'Lion' significa león."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: CABALLO",
-      "traduccion": "Elige el animal: CABALLO",
-      "respuesta": "Horse",
-      "opciones": [
-        "Horse",
-        "Cow",
-        "Dog",
-        "Pig"
-      ],
-      "explicacion": "'Horse' significa caballo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: PATO",
-      "traduccion": "Elige el animal: PATO",
-      "respuesta": "Duck",
-      "opciones": [
-        "Duck",
-        "Chicken",
-        "Fish",
-        "Lion"
-      ],
-      "explicacion": "'Duck' significa pato."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: CERDO",
-      "traduccion": "Elige el animal: CERDO",
-      "respuesta": "Pig",
-      "opciones": [
-        "Pig",
-        "Cow",
-        "Cat",
-        "Bird"
-      ],
-      "explicacion": "'Pig' significa cerdo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: ELEFANTE",
-      "traduccion": "Elige el animal: ELEFANTE",
-      "respuesta": "Elephant",
-      "opciones": [
-        "Elephant",
-        "Rabbit",
-        "Duck",
-        "Dog"
-      ],
-      "explicacion": "'Elephant' significa elefante."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Choose the animal: MONO",
-      "traduccion": "Elige el animal: MONO",
-      "respuesta": "Monkey",
-      "opciones": [
-        "Monkey",
-        "Lion",
-        "Horse",
-        "Fish"
-      ],
-      "explicacion": "'Monkey' significa mono."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Which animal says 'Woof'?",
-      "traduccion": "¿Qué animal dice 'Guau'?",
-      "respuesta": "Dog",
-      "opciones": [
-        "Dog",
-        "Cat",
-        "Fish",
-        "Duck"
-      ],
-      "explicacion": "El perro ('Dog') dice 'Woof'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Animals • Animales",
-      "pregunta": "Which animal says 'Meow'?",
-      "traduccion": "¿Qué animal dice 'Miau'?",
-      "respuesta": "Cat",
-      "opciones": [
-        "Cat",
-        "Dog",
-        "Cow",
-        "Pig"
-      ],
-      "explicacion": "El gato ('Cat') dice 'Meow'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vehicles • Vehículos",
-      "pregunta": "Choose the vehicle: CARRO / AUTO",
-      "traduccion": "Elige el vehículo: CARRO / AUTO",
-      "respuesta": "Car",
-      "opciones": [
-        "Car",
-        "Bus",
-        "Boat",
-        "Plane"
-      ],
-      "explicacion": "'Car' significa carro o auto."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vehicles • Vehículos",
-      "pregunta": "Choose the vehicle: AUTOBÚS",
-      "traduccion": "Elige el vehículo: AUTOBÚS",
-      "respuesta": "Bus",
-      "opciones": [
-        "Bus",
-        "Car",
-        "Bike",
-        "Train"
-      ],
-      "explicacion": "'Bus' significa autobús."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vehicles • Vehículos",
-      "pregunta": "Choose the vehicle: AVIÓN",
-      "traduccion": "Elige el vehículo: AVIÓN",
-      "respuesta": "Plane",
-      "opciones": [
-        "Plane",
-        "Boat",
-        "Car",
-        "Bus"
-      ],
-      "explicacion": "'Plane' (o Airplane) significa avión."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vehicles • Vehículos",
-      "pregunta": "Choose the vehicle: BARCO / BOTE",
-      "traduccion": "Elige el vehículo: BARCO / BOTE",
-      "respuesta": "Boat",
-      "opciones": [
-        "Boat",
-        "Train",
-        "Bike",
-        "Car"
-      ],
-      "explicacion": "'Boat' significa barco o bote."
-    }
+/* ==========================================================================
+   BANCO DE EJERCICIOS - BLOQUE 1: PREPARATORIA Y 2.º GRADO (90 PREGUNTAS C/U)
+   ========================================================================== */
+const BANCO_EJERCICIOS = {
+  preparatoria: [
+    // --- TEMA 1: SALUDOS Y EXPRESIONES BÁSICAS (15 preguntas) ---
+    { tema: "Greetings & Classroom", img: "🌅👋", imgLabel: "Good morning", optImgs: ["🌅", "🌙", "🍎", "🐶"], q: "How do you say 'Buenos días' in English?", opts: ["Good morning", "Good night", "Apple", "Dog"], ans: 0, exp: "'Good morning' significa Buenos días." },
+    { tema: "Greetings & Classroom", img: "☀️👋", imgLabel: "Good afternoon", optImgs: ["☀️", "🛌", "🐱", "🔵"], q: "How do you say 'Buenas tardes' in English?", opts: ["Good afternoon", "Good night", "Cat", "Blue"], ans: 0, exp: "'Good afternoon' se usa en la tarde." },
+    { tema: "Greetings & Classroom", img: "🌙🛌", imgLabel: "Good night", optImgs: ["🌙", "🌅", "🍌", "✏️"], q: "What do you say before going to sleep?", opts: ["Good night", "Good morning", "Banana", "Pencil"], ans: 0, exp: "'Good night' es Buenas noches al despedirse o ir a dormir." },
+    { tema: "Greetings & Classroom", img: "👋😊", imgLabel: "Hello / Hi", optImgs: ["👋", "🛑", "👟", "🌧️"], q: "How do you say 'Hola' in English?", opts: ["Hello", "Stop", "Shoe", "Rain"], ans: 0, exp: "'Hello' o 'Hi' significa Hola." },
+    { tema: "Greetings & Classroom", img: "🚪👋", imgLabel: "Goodbye", optImgs: ["👋", "📖", "🥛", "🌳"], q: "How do you say 'Adiós' when leaving school?", opts: ["Goodbye", "Book", "Milk", "Tree"], ans: 0, exp: "'Goodbye' o 'Bye' significa Adiós." },
+    { tema: "Greetings & Classroom", img: "🙏💖", imgLabel: "Thank you", optImgs: ["🙏", "😡", "🐟", "🔴"], q: "What do you say when someone gives you a gift?", opts: ["Thank you", "No", "Fish", "Red"], ans: 0, exp: "'Thank you' significa Gracias." },
+    { tema: "Greetings & Classroom", img: "🥺✨", imgLabel: "Please", optImgs: ["🥺", "🦁", "🚗", "❄️"], q: "What magic word do you use to ask for something?", opts: ["Please", "Lion", "Car", "Snow"], ans: 0, exp: "'Please' significa Por favor." },
+    { tema: "Greetings & Classroom", img: "🤝😄", imgLabel: "You're welcome", optImgs: ["🤝", "🐢", "🍕", "⭐"], q: "What do you answer when someone says 'Thank you'?", opts: ["You're welcome", "Turtle", "Pizza", "Star"], ans: 0, exp: "'You're welcome' significa De nada." },
+    { tema: "Greetings & Classroom", img: "🧍⬆️", imgLabel: "Stand up", optImgs: ["🧍", "🪑", "😴", "🏃"], q: "Teacher says: 'Stand up!' What do you do?", opts: ["Stand up", "Sit down", "Sleep", "Run"], ans: 0, exp: "'Stand up' significa ponerse de pie." },
+    { tema: "Greetings & Classroom", img: "🪑⬇️", imgLabel: "Sit down", optImgs: ["🪑", "🧍", "🦘", "🏊"], q: "Teacher says: 'Sit down!' What do you do?", opts: ["Sit down", "Stand up", "Jump", "Swim"], ans: 0, exp: "'Sit down' significa sentarse." },
+    { tema: "Greetings & Classroom", img: "🤫☝️", imgLabel: "Be quiet", optImgs: ["🤫", "📢", "🎸", "🥁"], q: "Teacher says: 'Be quiet, please.' What does it mean?", opts: ["Silence", "Shout", "Sing loud", "Dance"], ans: 0, exp: "'Be quiet' pide hacer silencio." },
+    { tema: "Greetings & Classroom", img: "👂🎶", imgLabel: "Listen", optImgs: ["👂", "👀", "👃", "👅"], q: "Touch your ear! 'Listen' means...", opts: ["Listen", "Look", "Smell", "Eat"], ans: 0, exp: "'Listen' significa escuchar con atención." },
+    { tema: "Greetings & Classroom", img: "👀BOARD", imgLabel: "Look", optImgs: ["👀", "👂", "🖐️", "🦶"], q: "'Look at the board!' means...", opts: ["Look", "Hear", "Touch", "Walk"], ans: 0, exp: "'Look' significa mirar." },
+    { tema: "Greetings & Classroom", img: "🙋‍♂️✋", imgLabel: "Raise your hand", optImgs: ["🙋‍♂️", "🦶", "🛌", "🍽️"], q: "Before speaking in class, you must...", opts: ["Raise your hand", "Clap your feet", "Sleep", "Eat"], ans: 0, exp: "'Raise your hand' significa levantar la mano." },
+    { tema: "Greetings & Classroom", img: "📖👐", imgLabel: "Open your book", optImgs: ["📖", "📕", "✂️", "🎒"], q: "Teacher says: 'Open your book!'", opts: ["Open your book", "Close your bag", "Cut paper", "Run"], ans: 0, exp: "'Open your book' es abrir el libro." },
+
+    // --- TEMA 2: COLORES Y FORMAS (12 preguntas) ---
+    { tema: "Colors & Shapes", img: "🍎❤️", imgLabel: "Red", optImgs: ["🔴", "🔵", "🟡", "🟢"], q: "What color is an apple?", opts: ["Red", "Blue", "Yellow", "Green"], ans: 0, exp: "Una manzana típica es de color rojo (Red)." },
+    { tema: "Colors & Shapes", img: "🍌☀️", imgLabel: "Yellow", optImgs: ["🟡", "🟣", "⚫", "⚪"], q: "What color is the sun and a banana?", opts: ["Yellow", "Purple", "Black", "White"], ans: 0, exp: "El sol y el plátano son amarillos (Yellow)." },
+    { tema: "Colors & Shapes", img: "🐳🌊", imgLabel: "Blue", optImgs: ["🔵", "🟠", "🟤", "🔴"], q: "What color is the ocean sky?", opts: ["Blue", "Orange", "Brown", "Red"], ans: 0, exp: "El mar y el cielo despejado son azules (Blue)." },
+    { tema: "Colors & Shapes", img: "🐸🌿", imgLabel: "Green", optImgs: ["🟢", "🔴", "🟡", "🩷"], q: "What color is a frog and grass?", opts: ["Green", "Red", "Yellow", "Pink"], ans: 0, exp: "La rana y la hierba son verdes (Green)." },
+    { tema: "Colors & Shapes", img: "🍊🦊", imgLabel: "Orange", optImgs: ["🟠", "🔵", "⚪", "⚫"], q: "What color is an orange fruit?", opts: ["Orange", "Blue", "White", "Black"], ans: 0, exp: "La naranja es de color naranja (Orange)." },
+    { tema: "Colors & Shapes", img: "🍇👾", imgLabel: "Purple", optImgs: ["🟣", "🟢", "🟡", "🟤"], q: "What color are grapes?", opts: ["Purple", "Green", "Yellow", "Brown"], ans: 0, exp: "Las uvas moradas son Purple." },
+    { tema: "Colors & Shapes", img: "🐷🌸", imgLabel: "Pink", optImgs: ["🩷", "⚫", "🔵", "🟢"], q: "What color is a little pig?", opts: ["Pink", "Black", "Blue", "Green"], ans: 0, exp: "Un cerdito es rosado (Pink)." },
+    { tema: "Colors & Shapes", img: "🐻🍫", imgLabel: "Brown", optImgs: ["🟤", "⚪", "🟡", "🩷"], q: "What color is chocolate and a bear?", opts: ["Brown", "White", "Yellow", "Pink"], ans: 0, exp: "El chocolate y el oso son café/marrón (Brown)." },
+    { tema: "Colors & Shapes", img: "⭕⚽", imgLabel: "Circle", optImgs: ["⭕", "🟥", "🔺", "⭐"], q: "A ball has the shape of a...", opts: ["Circle", "Square", "Triangle", "Star"], ans: 0, exp: "Una pelota es redonda como un círculo (Circle)." },
+    { tema: "Colors & Shapes", img: "🟥🪟", imgLabel: "Square", optImgs: ["🟥", "⭕", "🔺", "❤️"], q: "A shape with 4 equal sides is a...", opts: ["Square", "Circle", "Triangle", "Heart"], ans: 0, exp: "El cuadrado (Square) tiene 4 lados iguales." },
+    { tema: "Colors & Shapes", img: "🔺🍕", imgLabel: "Triangle", optImgs: ["🔺", "🟥", "⭕", "⭐"], q: "A pizza slice looks like a...", opts: ["Triangle", "Square", "Circle", "Star"], ans: 0, exp: "Una rebanada de pizza tiene forma de triángulo (Triangle)." },
+    { tema: "Colors & Shapes", img: "⭐✨", imgLabel: "Star", optImgs: ["⭐", "⭕", "🟥", "🔺"], q: "What shape shines in the sky at night?", opts: ["Star", "Circle", "Square", "Triangle"], ans: 0, exp: "La estrella brilla en la noche (Star)." },
+
+    // --- TEMA 3: NÚMEROS DEL 1 AL 20 (12 preguntas) ---
+    { tema: "Numbers 1 to 20", img: "1️⃣☀️", imgLabel: "One", optImgs: ["1️⃣", "2️⃣", "3️⃣", "4️⃣"], q: "How many suns are in the sky?", opts: ["One", "Two", "Three", "Four"], ans: 0, exp: "Hay un solo sol: One (1)." },
+    { tema: "Numbers 1 to 20", img: "2️⃣👀", imgLabel: "Two", optImgs: ["2️⃣", "1️⃣", "5️⃣", "1️⃣0️⃣"], q: "How many eyes do you have?", opts: ["Two", "One", "Five", "Ten"], ans: 0, exp: "Tenemos dos ojos: Two (2)." },
+    { tema: "Numbers 1 to 20", img: "3️⃣🚦", imgLabel: "Three", optImgs: ["3️⃣", "2️⃣", "6️⃣", "8️⃣"], q: "How many colors are in a traffic light?", opts: ["Three", "Two", "Six", "Eight"], ans: 0, exp: "El semáforo tiene tres colores: Three (3)." },
+    { tema: "Numbers 1 to 20", img: "4️⃣🐶", imgLabel: "Four", optImgs: ["4️⃣", "1️⃣", "7️⃣", "9️⃣"], q: "How many legs does a dog have?", opts: ["Four", "One", "Seven", "Nine"], ans: 0, exp: "Un perro tiene cuatro patas: Four (4)." },
+    { tema: "Numbers 1 to 20", img: "5️⃣🖐️", imgLabel: "Five", optImgs: ["5️⃣", "3️⃣", "8️⃣", "1️⃣0️⃣"], q: "How many fingers are on one hand?", opts: ["Five", "Three", "Eight", "Ten"], ans: 0, exp: "Una mano tiene cinco dedos: Five (5)." },
+    { tema: "Numbers 1 to 20", img: "6️⃣🐞", imgLabel: "Six", optImgs: ["6️⃣", "2️⃣", "4️⃣", "9️⃣"], q: "What number comes after five?", opts: ["Six", "Two", "Four", "Nine"], ans: 0, exp: "Después del 5 viene el 6 (Six)." },
+    { tema: "Numbers 1 to 20", img: "7️⃣🌈", imgLabel: "Seven", optImgs: ["7️⃣", "1️⃣", "3️⃣", "5️⃣"], q: "How many colors are in a rainbow?", opts: ["Seven", "One", "Three", "Five"], ans: 0, exp: "El arcoíris tiene siete colores: Seven (7)." },
+    { tema: "Numbers 1 to 20", img: "8️⃣🐙", imgLabel: "Eight", optImgs: ["8️⃣", "2️⃣", "4️⃣", "6️⃣"], q: "How many arms does an octopus have?", opts: ["Eight", "Two", "Four", "Six"], ans: 0, exp: "Un pulpo tiene ocho tentáculos: Eight (8)." },
+    { tema: "Numbers 1 to 20", img: "9️⃣🎈", imgLabel: "Nine", optImgs: ["9️⃣", "3️⃣", "5️⃣", "7️⃣"], q: "What number comes before ten?", opts: ["Nine", "Three", "Five", "Seven"], ans: 0, exp: "Antes del 10 está el 9 (Nine)." },
+    { tema: "Numbers 1 to 20", img: "🔟🙌", imgLabel: "Ten", optImgs: ["🔟", "5️⃣", "2️⃣", "1️⃣"], q: "How many fingers do you have on BOTH hands?", opts: ["Ten", "Five", "Two", "One"], ans: 0, exp: "En ambas manos tenemos diez dedos: Ten (10)." },
+    { tema: "Numbers 1 to 20", img: "1️⃣5️⃣🎂", imgLabel: "Fifteen", optImgs: ["1️⃣5️⃣", "1️⃣2️⃣", "1️⃣1️⃣", "2️⃣0️⃣"], q: "Which number is 15 in English?", opts: ["Fifteen", "Twelve", "Eleven", "Twenty"], ans: 0, exp: "15 se dice Fifteen." },
+    { tema: "Numbers 1 to 20", img: "2️⃣0️⃣🎉", imgLabel: "Twenty", optImgs: ["2️⃣0️⃣", "1️⃣0️⃣", "1️⃣3️⃣", "1️⃣8️⃣"], q: "Which number is 20 in English?", opts: ["Twenty", "Ten", "Thirteen", "Eighteen"], ans: 0, exp: "20 se dice Twenty." },
+
+    // --- TEMA 4: LA FAMILIA (10 preguntas) ---
+    { tema: "My Family", img: "👩❤️", imgLabel: "Mother / Mom", optImgs: ["👩", "👨", "👶", "🐶"], q: "Who is she?", opts: ["Mother", "Father", "Baby", "Dog"], ans: 0, exp: "Mother o Mom significa Mamá." },
+    { tema: "My Family", img: "👨💙", imgLabel: "Father / Dad", optImgs: ["👨", "👩", "👧", "👵"], q: "Who is he?", opts: ["Father", "Mother", "Sister", "Grandma"], ans: 0, exp: "Father o Dad significa Papá." },
+    { tema: "My Family", img: "👧🎀", imgLabel: "Sister", optImgs: ["👧", "👦", "👴", "👨"], q: "A girl in your family with the same parents is your...", opts: ["Sister", "Brother", "Grandpa", "Father"], ans: 0, exp: "Sister significa Hermana." },
+    { tema: "My Family", img: "👦⚽", imgLabel: "Brother", optImgs: ["👦", "👧", "👵", "👩"], q: "A boy in your family with the same parents is your...", opts: ["Brother", "Sister", "Grandma", "Mother"], ans: 0, exp: "Brother significa Hermano." },
+    { tema: "My Family", img: "👶🍼", imgLabel: "Baby", optImgs: ["👶", "👴", "👨", "👩"], q: "The smallest member of the family is the...", opts: ["Baby", "Grandpa", "Father", "Mother"], ans: 0, exp: "Baby significa Bebé." },
+    { tema: "My Family", img: "👵🧶", imgLabel: "Grandmother", optImgs: ["👵", "👧", "👶", "👦"], q: "Your mother's mom is your...", opts: ["Grandmother", "Sister", "Baby", "Brother"], ans: 0, exp: "Grandmother o Grandma es la Abuela." },
+    { tema: "My Family", img: "👴👓", imgLabel: "Grandfather", optImgs: ["👴", "👦", "👶", "👧"], q: "Your father's dad is your...", opts: ["Grandfather", "Brother", "Baby", "Sister"], ans: 0, exp: "Grandfather o Grandpa es el Abuelo." },
+    { tema: "My Family", img: "👨‍👩‍👧‍👦🏡", imgLabel: "Family", optImgs: ["👨‍👩‍👧‍👦", "🏫", "🏥", "🚌"], q: "Mom, dad, brother, and sister are my...", opts: ["Family", "School", "Hospital", "Bus"], ans: 0, exp: "Todos juntos forman mi familia (Family)." },
+    { tema: "My Family", img: "🐶🏠", imgLabel: "Pet", optImgs: ["🐶", "🚗", "📚", "🍔"], q: "A dog or cat living with your family is a...", opts: ["Pet", "Car", "Book", "Burger"], ans: 0, exp: "Pet significa mascota." },
+    { tema: "My Family", img: "❤️🤗", imgLabel: "I love my family", optImgs: ["❤️", "😢", "😡", "😴"], q: "Complete: 'I _____ my family.'", opts: ["love", "sad", "angry", "sleep"], ans: 0, exp: "'I love my family' significa Amo a mi familia." },
+
+    // --- TEMA 5: EL CUERPO HUMANO Y LOS SENTIDOS (11 preguntas) ---
+    { tema: "Body & Senses", img: "🗣️😊", imgLabel: "Head", optImgs: ["🗣️", "🦶", "🖐️", "🦵"], q: "Where is your hair and face?", opts: ["Head", "Foot", "Hand", "Leg"], ans: 0, exp: "Head significa Cabeza." },
+    { tema: "Body & Senses", img: "👀✨", imgLabel: "Eyes", optImgs: ["👀", "👂", "👃", "👄"], q: "What part of your body do you use to SEE?", opts: ["Eyes", "Ears", "Nose", "Mouth"], ans: 0, exp: "Usamos los ojos (Eyes) para ver." },
+    { tema: "Body & Senses", img: "👂🎵", imgLabel: "Ears", optImgs: ["👂", "👀", "🖐️", "🦶"], q: "What part of your body do you use to HEAR?", opts: ["Ears", "Eyes", "Hands", "Feet"], ans: 0, exp: "Usamos las orejas/oídos (Ears) para escuchar." },
+    { tema: "Body & Senses", img: "👃🌸", imgLabel: "Nose", optImgs: ["👃", "👄", "👂", "👀"], q: "What part of your face do you use to SMELL flowers?", opts: ["Nose", "Mouth", "Ears", "Eyes"], ans: 0, exp: "Usamos la nariz (Nose) para oler." },
+    { tema: "Body & Senses", img: "👄🍎", imgLabel: "Mouth", optImgs: ["👄", "👃", "👂", "🖐️"], q: "What part of your face do you use to EAT and speak?", opts: ["Mouth", "Nose", "Ears", "Hands"], ans: 0, exp: "Usamos la boca (Mouth) para comer y hablar." },
+    { tema: "Body & Senses", img: "🖐️👏", imgLabel: "Hands", optImgs: ["🖐️", "🦶", "🗣️", "👃"], q: "Clap your _____!", opts: ["hands", "feet", "head", "nose"], ans: 0, exp: "'Clap your hands' significa aplaude con tus manos." },
+    { tema: "Body & Senses", img: "🦶👟", imgLabel: "Feet", optImgs: ["🦶", "🖐️", "👂", "👀"], q: "Where do you put your shoes?", opts: ["Feet", "Hands", "Ears", "Eyes"], ans: 0, exp: "Ponemos los zapatos en los pies (Feet)." },
+    { tema: "Body & Senses", img: "💪🏋️", imgLabel: "Arms", optImgs: ["💪", "🦵", "👃", "👄"], q: "You hug your mom with your...", opts: ["Arms", "Legs", "Nose", "Mouth"], ans: 0, exp: "Abrazamos con los brazos (Arms)." },
+    { tema: "Body & Senses", img: "🦵🏃", imgLabel: "Legs", optImgs: ["🦵", "💪", "👂", "👀"], q: "You run and jump with your...", opts: ["Legs", "Arms", "Ears", "Eyes"], ans: 0, exp: "Corremos y saltamos con las piernas (Legs)." },
+    { tema: "Body & Senses", img: "🦷🪥", imgLabel: "Teeth", optImgs: ["🦷", "💇", "💅", "👂"], q: "You brush your _____ every morning.", opts: ["teeth", "hair", "nails", "ears"], ans: 0, exp: "Cepillamos nuestros dientes (Teeth)." },
+    { tema: "Body & Senses", img: "💇‍♀️🪮", imgLabel: "Hair", optImgs: ["💇‍♀️", "🦷", "🦶", "👃"], q: "You comb your _____ on top of your head.", opts: ["hair", "teeth", "feet", "nose"], ans: 0, exp: "Peinamos nuestro cabello (Hair)." },
+
+    // --- TEMA 6: ÚTILES ESCOLARES Y EL AULA (10 preguntas) ---
+    { tema: "School Supplies", img: "✏️📝", imgLabel: "Pencil", optImgs: ["✏️", "✂️", "🎒", "📏"], q: "What do you use to write and draw?", opts: ["Pencil", "Scissors", "Backpack", "Ruler"], ans: 0, exp: "Pencil significa Lápiz." },
+    { tema: "School Supplies", img: "📘📖", imgLabel: "Book", optImgs: ["📘", "🖍️", "🧽", "🪑"], q: "What do you read in class?", opts: ["Book", "Crayon", "Eraser", "Chair"], ans: 0, exp: "Book significa Libro." },
+    { tema: "School Supplies", img: "🎒🏫", imgLabel: "Backpack", optImgs: ["🎒", "✏️", "📏", "🖍️"], q: "Where do you carry your school supplies?", opts: ["Backpack", "Pencil", "Ruler", "Crayon"], ans: 0, exp: "Backpack significa Mochila." },
+    { tema: "School Supplies", img: "🖍️🎨", imgLabel: "Crayon", optImgs: ["🖍️", "✂️", "🪑", "🚪"], q: "What do you use to color pictures?", opts: ["Crayon", "Scissors", "Chair", "Door"], ans: 0, exp: "Crayon significa Crayón." },
+    { tema: "School Supplies", img: "🧽✏️", imgLabel: "Eraser", optImgs: ["🧽", "📘", "🎒", "📏"], q: "What do you use to clean a mistake?", opts: ["Eraser", "Book", "Backpack", "Ruler"], ans: 0, exp: "Eraser significa Borrador." },
+    { tema: "School Supplies", img: "✂️📄", imgLabel: "Scissors", optImgs: ["✂️", "✏️", "📘", "🖍️"], q: "What do you use to cut paper?", opts: ["Scissors", "Pencil", "Book", "Crayon"], ans: 0, exp: "Scissors significa Tijeras." },
+    { tema: "School Supplies", img: "📏📐", imgLabel: "Ruler", optImgs: ["📏", "🎒", "🧽", "🪑"], q: "What do you use to draw a straight line?", opts: ["Ruler", "Backpack", "Eraser", "Chair"], ans: 0, exp: "Ruler significa Regla." },
+    { tema: "School Supplies", img: "🪑🏫", imgLabel: "Chair", optImgs: ["🪑", "✏️", "📘", "🖍️"], q: "Where do you sit in the classroom?", opts: ["Chair", "Pencil", "Book", "Crayon"], ans: 0, exp: "Chair significa Silla." },
+    { tema: "School Supplies", img: "👩‍🏫🏫", imgLabel: "Teacher", optImgs: ["👩‍🏫", "🐶", "🍎", "🚗"], q: "Who helps you learn in the classroom?", opts: ["Teacher", "Dog", "Apple", "Car"], ans: 0, exp: "Teacher significa Profesor/a." },
+    { tema: "School Supplies", img: "📓✍️", imgLabel: "Notebook", optImgs: ["📓", "✂️", "📏", "🧽"], q: "Where do you write your homework?", opts: ["Notebook", "Scissors", "Ruler", "Eraser"], ans: 0, exp: "Notebook significa Cuaderno." },
+
+    // --- TEMA 7: ANIMALES Y NATURALEZA (10 preguntas) ---
+    { tema: "Animals & Weather", img: "🐶🦴", imgLabel: "Dog", optImgs: ["🐶", "🐱", "🐦", "🐟"], q: "Which animal says 'Woof, woof'?", opts: ["Dog", "Cat", "Bird", "Fish"], ans: 0, exp: "El perro (Dog) ladra 'Woof'." },
+    { tema: "Animals & Weather", img: "🐱🥛", imgLabel: "Cat", optImgs: ["🐱", "🐶", "🐮", "🐷"], q: "Which animal says 'Meow'?", opts: ["Cat", "Dog", "Cow", "Pig"], ans: 0, exp: "El gato (Cat) dice 'Meow'." },
+    { tema: "Animals & Weather", img: "🐦🌳", imgLabel: "Bird", optImgs: ["🐦", "🐟", "🐢", "🐘"], q: "Which animal has wings and can fly?", opts: ["Bird", "Fish", "Turtle", "Elephant"], ans: 0, exp: "El pájaro (Bird) vuela en el cielo." },
+    { tema: "Animals & Weather", img: "🐟🌊", imgLabel: "Fish", optImgs: ["🐟", "🐦", "🦁", "🐒"], q: "Which animal lives in the water?", opts: ["Fish", "Bird", "Lion", "Monkey"], ans: 0, exp: "El pez (Fish) vive en el agua." },
+    { tema: "Animals & Weather", img: "🐮🌾", imgLabel: "Cow", optImgs: ["🐮", "🐔", "🦆", "🐸"], q: "Which farm animal gives us milk?", opts: ["Cow", "Chicken", "Duck", "Frog"], ans: 0, exp: "La vaca (Cow) nos da leche." },
+    { tema: "Animals & Weather", img: "☀️😎", imgLabel: "Sunny", optImgs: ["☀️", "🌧️", "❄️", "💨"], q: "When the sun is shining, the weather is...", opts: ["Sunny", "Rainy", "Snowy", "Windy"], ans: 0, exp: "Sunny significa soleado." },
+    { tema: "Animals & Weather", img: "🌧️☔", imgLabel: "Rainy", optImgs: ["🌧️", "☀️", "🌈", "🔥"], q: "When water falls from clouds, you need an umbrella. It is...", opts: ["Rainy", "Sunny", "Hot", "Dry"], ans: 0, exp: "Rainy significa lluvioso." },
+    { tema: "Animals & Weather", img: "☁️🌥️", imgLabel: "Cloudy", optImgs: ["☁️", "☀️", "⭐", "⚡"], q: "When the sky is full of clouds, it is...", opts: ["Cloudy", "Sunny", "Starry", "Clear"], ans: 0, exp: "Cloudy significa nublado." },
+    { tema: "Animals & Weather", img: "🌳🍃", imgLabel: "Tree", optImgs: ["🌳", "🚗", "🏠", "📱"], q: "A tall plant with leaves and branches is a...", opts: ["Tree", "Car", "House", "Phone"], ans: 0, exp: "Tree significa árbol." },
+    { tema: "Animals & Weather", img: "🌺🐝", imgLabel: "Flower", optImgs: ["🌺", "🪨", "🧱", "🧊"], q: "A pretty plant that smells good is a...", opts: ["Flower", "Rock", "Brick", "Ice"], ans: 0, exp: "Flower significa flor." },
+
+    // --- TEMA 8: ALIMENTOS Y FRUTAS (10 preguntas) ---
+    { tema: "Food & Fruits", img: "🍎🌳", imgLabel: "Apple", optImgs: ["🍎", "🍌", "🍊", "🍇"], q: "What round red fruit is this?", opts: ["Apple", "Banana", "Orange", "Grapes"], ans: 0, exp: "Apple significa Manzana." },
+    { tema: "Food & Fruits", img: "🍌🐒", imgLabel: "Banana", optImgs: ["🍌", "🍎", "🍓", "🍉"], q: "What long yellow fruit do monkeys love?", opts: ["Banana", "Apple", "Strawberry", "Watermelon"], ans: 0, exp: "Banana significa Plátano/Guineo." },
+    { tema: "Food & Fruits", img: "🍊🥤", imgLabel: "Orange", optImgs: ["🍊", "🍌", "🍐", "🍒"], q: "What fruit has the same name as its color?", opts: ["Orange", "Banana", "Pear", "Cherry"], ans: 0, exp: "Orange es Naranja (fruta y color)." },
+    { tema: "Food & Fruits", img: "🥛🐄", imgLabel: "Milk", optImgs: ["🥛", "🍞", "🧀", "🥚"], q: "What white drink comes from cows?", opts: ["Milk", "Bread", "Cheese", "Egg"], ans: 0, exp: "Milk significa Leche." },
+    { tema: "Food & Fruits", img: "💧🚰", imgLabel: "Water", optImgs: ["💧", "🍕", "🍰", "🍔"], q: "What clear drink do we need every day?", opts: ["Water", "Pizza", "Cake", "Burger"], ans: 0, exp: "Water significa Agua." },
+    { tema: "Food & Fruits", img: "🍞🥪", imgLabel: "Bread", optImgs: ["🍞", "🥛", "🍎", "🐟"], q: "What do you use to make a sandwich?", opts: ["Bread", "Milk", "Apple", "Fish"], ans: 0, exp: "Bread significa Pan." },
+    { tema: "Food & Fruits", img: "🥚🐔", imgLabel: "Egg", optImgs: ["🥚", "🍌", "🥕", "🌽"], q: "What food comes from a hen for breakfast?", opts: ["Egg", "Banana", "Carrot", "Corn"], ans: 0, exp: "Egg significa Huevo." },
+    { tema: "Food & Fruits", img: "🧀🐭", imgLabel: "Cheese", optImgs: ["🧀", "🍉", "🍓", "🍇"], q: "What yellow food do mice love?", opts: ["Cheese", "Watermelon", "Strawberry", "Grapes"], ans: 0, exp: "Cheese significa Queso." },
+    { tema: "Food & Fruits", img: "🍉☀️", imgLabel: "Watermelon", optImgs: ["🍉", "🍋", "🥑", "🥔"], q: "What big fruit is green outside and red inside?", opts: ["Watermelon", "Lemon", "Avocado", "Potato"], ans: 0, exp: "Watermelon significa Sandía." },
+    { tema: "Food & Fruits", img: "🍓🍰", imgLabel: "Strawberry", optImgs: ["🍓", "🍌", "🍊", "🍍"], q: "What small red fruit has tiny seeds outside?", opts: ["Strawberry", "Banana", "Orange", "Pineapple"], ans: 0, exp: "Strawberry significa Fresa/Frutilla." }
   ],
-  "2.º Grado": [
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: MAMÁ",
-      "traduccion": "Elige: MAMÁ",
-      "respuesta": "Mother",
-      "opciones": [
-        "Mother",
-        "Father",
-        "Brother",
-        "Sister"
-      ],
-      "explicacion": "'Mother' o 'Mom' significa mamá."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: PAPÁ",
-      "traduccion": "Elige: PAPÁ",
-      "respuesta": "Father",
-      "opciones": [
-        "Father",
-        "Mother",
-        "Sister",
-        "Grandma"
-      ],
-      "explicacion": "'Father' o 'Dad' significa papá."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: HERMANO",
-      "traduccion": "Elige: HERMANO",
-      "respuesta": "Brother",
-      "opciones": [
-        "Brother",
-        "Sister",
-        "Uncle",
-        "Mother"
-      ],
-      "explicacion": "'Brother' significa hermano."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: HERMANA",
-      "traduccion": "Elige: HERMANA",
-      "respuesta": "Sister",
-      "opciones": [
-        "Sister",
-        "Brother",
-        "Father",
-        "Grandpa"
-      ],
-      "explicacion": "'Sister' significa hermana."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: ABUELA",
-      "traduccion": "Elige: ABUELA",
-      "respuesta": "Grandmother",
-      "opciones": [
-        "Grandmother",
-        "Grandfather",
-        "Mother",
-        "Sister"
-      ],
-      "explicacion": "'Grandmother' significa abuela."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: ABUELO",
-      "traduccion": "Elige: ABUELO",
-      "respuesta": "Grandfather",
-      "opciones": [
-        "Grandfather",
-        "Grandmother",
-        "Father",
-        "Brother"
-      ],
-      "explicacion": "'Grandfather' significa abuelo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: MANZANA",
-      "traduccion": "Elige: MANZANA",
-      "respuesta": "Apple",
-      "opciones": [
-        "Apple",
-        "Banana",
-        "Orange",
-        "Grape"
-      ],
-      "explicacion": "'Apple' significa manzana."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: PLÁTANO",
-      "traduccion": "Elige: PLÁTANO",
-      "respuesta": "Banana",
-      "opciones": [
-        "Banana",
-        "Apple",
-        "Pear",
-        "Lemon"
-      ],
-      "explicacion": "'Banana' significa plátano."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: NARANJA",
-      "traduccion": "Elige: NARANJA",
-      "respuesta": "Orange",
-      "opciones": [
-        "Orange",
-        "Apple",
-        "Banana",
-        "Watermelon"
-      ],
-      "explicacion": "'Orange' significa naranja."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: UVA",
-      "traduccion": "Elige: UVA",
-      "respuesta": "Grape",
-      "opciones": [
-        "Grape",
-        "Apple",
-        "Orange",
-        "Banana"
-      ],
-      "explicacion": "'Grape' significa uva."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Body • Cuerpo",
-      "pregunta": "Choose: OJOS",
-      "traduccion": "Elige: OJOS",
-      "respuesta": "Eyes",
-      "opciones": [
-        "Eyes",
-        "Ears",
-        "Nose",
-        "Mouth"
-      ],
-      "explicacion": "'Eyes' significa ojos."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Body • Cuerpo",
-      "pregunta": "Choose: NARIZ",
-      "traduccion": "Elige: NARIZ",
-      "respuesta": "Nose",
-      "opciones": [
-        "Nose",
-        "Eyes",
-        "Hands",
-        "Feet"
-      ],
-      "explicacion": "'Nose' significa nariz."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Body • Cuerpo",
-      "pregunta": "Choose: BOCA",
-      "traduccion": "Elige: BOCA",
-      "respuesta": "Mouth",
-      "opciones": [
-        "Mouth",
-        "Ears",
-        "Nose",
-        "Head"
-      ],
-      "explicacion": "'Mouth' significa boca."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Body • Cuerpo",
-      "pregunta": "Choose: MANOS",
-      "traduccion": "Elige: MANOS",
-      "respuesta": "Hands",
-      "opciones": [
-        "Hands",
-        "Feet",
-        "Eyes",
-        "Nose"
-      ],
-      "explicacion": "'Hands' significa manos."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Classroom • Aula",
-      "pregunta": "Choose: LIBRO",
-      "traduccion": "Elige: LIBRO",
-      "respuesta": "Book",
-      "opciones": [
-        "Book",
-        "Pencil",
-        "Chair",
-        "Table"
-      ],
-      "explicacion": "'Book' significa libro."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Classroom • Aula",
-      "pregunta": "Choose: LÁPIZ",
-      "traduccion": "Elige: LÁPIZ",
-      "respuesta": "Pencil",
-      "opciones": [
-        "Pencil",
-        "Book",
-        "Eraser",
-        "Bag"
-      ],
-      "explicacion": "'Pencil' significa lápiz."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Classroom • Aula",
-      "pregunta": "Choose: SILLA",
-      "traduccion": "Elige: SILLA",
-      "respuesta": "Chair",
-      "opciones": [
-        "Chair",
-        "Table",
-        "Door",
-        "Book"
-      ],
-      "explicacion": "'Chair' significa silla."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Classroom • Aula",
-      "pregunta": "Choose: MESA",
-      "traduccion": "Elige: MESA",
-      "respuesta": "Table",
-      "opciones": [
-        "Table",
-        "Chair",
-        "Pencil",
-        "Window"
-      ],
-      "explicacion": "'Table' significa mesa."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: I ___ a student.",
-      "traduccion": "Completa: Yo soy un estudiante.",
-      "respuesta": "am",
-      "opciones": [
-        "am",
-        "is",
-        "are",
-        "be"
-      ],
-      "explicacion": "Con 'I' siempre usamos 'am'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral • Saludo",
-      "pregunta": "Answer: What is your name?",
-      "traduccion": "Responde: ¿Cuál es tu nombre?",
-      "respuesta": "My name is Ana.",
-      "opciones": [
-        "My name is Ana.",
-        "I am fine.",
-        "Red and blue.",
-        "Two cats."
-      ],
-      "explicacion": "'My name is...' significa 'Mi nombre es...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: MAMÁ",
-      "traduccion": "Elige: MAMÁ",
-      "respuesta": "Mother",
-      "opciones": [
-        "Mother",
-        "Father",
-        "Brother",
-        "Sister"
-      ],
-      "explicacion": "'Mother' o 'Mom' significa mamá."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: PAPÁ",
-      "traduccion": "Elige: PAPÁ",
-      "respuesta": "Father",
-      "opciones": [
-        "Father",
-        "Mother",
-        "Sister",
-        "Grandma"
-      ],
-      "explicacion": "'Father' o 'Dad' significa papá."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: HERMANO",
-      "traduccion": "Elige: HERMANO",
-      "respuesta": "Brother",
-      "opciones": [
-        "Brother",
-        "Sister",
-        "Uncle",
-        "Mother"
-      ],
-      "explicacion": "'Brother' significa hermano."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: HERMANA",
-      "traduccion": "Elige: HERMANA",
-      "respuesta": "Sister",
-      "opciones": [
-        "Sister",
-        "Brother",
-        "Father",
-        "Grandpa"
-      ],
-      "explicacion": "'Sister' significa hermana."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: ABUELA",
-      "traduccion": "Elige: ABUELA",
-      "respuesta": "Grandmother",
-      "opciones": [
-        "Grandmother",
-        "Grandfather",
-        "Mother",
-        "Sister"
-      ],
-      "explicacion": "'Grandmother' significa abuela."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: ABUELO",
-      "traduccion": "Elige: ABUELO",
-      "respuesta": "Grandfather",
-      "opciones": [
-        "Grandfather",
-        "Grandmother",
-        "Father",
-        "Brother"
-      ],
-      "explicacion": "'Grandfather' significa abuelo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: MANZANA",
-      "traduccion": "Elige: MANZANA",
-      "respuesta": "Apple",
-      "opciones": [
-        "Apple",
-        "Banana",
-        "Orange",
-        "Grape"
-      ],
-      "explicacion": "'Apple' significa manzana."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: PLÁTANO",
-      "traduccion": "Elige: PLÁTANO",
-      "respuesta": "Banana",
-      "opciones": [
-        "Banana",
-        "Apple",
-        "Pear",
-        "Lemon"
-      ],
-      "explicacion": "'Banana' significa plátano."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: NARANJA",
-      "traduccion": "Elige: NARANJA",
-      "respuesta": "Orange",
-      "opciones": [
-        "Orange",
-        "Apple",
-        "Banana",
-        "Watermelon"
-      ],
-      "explicacion": "'Orange' significa naranja."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: UVA",
-      "traduccion": "Elige: UVA",
-      "respuesta": "Grape",
-      "opciones": [
-        "Grape",
-        "Apple",
-        "Orange",
-        "Banana"
-      ],
-      "explicacion": "'Grape' significa uva."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Body • Cuerpo",
-      "pregunta": "Choose: OJOS",
-      "traduccion": "Elige: OJOS",
-      "respuesta": "Eyes",
-      "opciones": [
-        "Eyes",
-        "Ears",
-        "Nose",
-        "Mouth"
-      ],
-      "explicacion": "'Eyes' significa ojos."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Body • Cuerpo",
-      "pregunta": "Choose: NARIZ",
-      "traduccion": "Elige: NARIZ",
-      "respuesta": "Nose",
-      "opciones": [
-        "Nose",
-        "Eyes",
-        "Hands",
-        "Feet"
-      ],
-      "explicacion": "'Nose' significa nariz."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Body • Cuerpo",
-      "pregunta": "Choose: BOCA",
-      "traduccion": "Elige: BOCA",
-      "respuesta": "Mouth",
-      "opciones": [
-        "Mouth",
-        "Ears",
-        "Nose",
-        "Head"
-      ],
-      "explicacion": "'Mouth' significa boca."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Body • Cuerpo",
-      "pregunta": "Choose: MANOS",
-      "traduccion": "Elige: MANOS",
-      "respuesta": "Hands",
-      "opciones": [
-        "Hands",
-        "Feet",
-        "Eyes",
-        "Nose"
-      ],
-      "explicacion": "'Hands' significa manos."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Classroom • Aula",
-      "pregunta": "Choose: LIBRO",
-      "traduccion": "Elige: LIBRO",
-      "respuesta": "Book",
-      "opciones": [
-        "Book",
-        "Pencil",
-        "Chair",
-        "Table"
-      ],
-      "explicacion": "'Book' significa libro."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Classroom • Aula",
-      "pregunta": "Choose: LÁPIZ",
-      "traduccion": "Elige: LÁPIZ",
-      "respuesta": "Pencil",
-      "opciones": [
-        "Pencil",
-        "Book",
-        "Eraser",
-        "Bag"
-      ],
-      "explicacion": "'Pencil' significa lápiz."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Classroom • Aula",
-      "pregunta": "Choose: SILLA",
-      "traduccion": "Elige: SILLA",
-      "respuesta": "Chair",
-      "opciones": [
-        "Chair",
-        "Table",
-        "Door",
-        "Book"
-      ],
-      "explicacion": "'Chair' significa silla."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Classroom • Aula",
-      "pregunta": "Choose: MESA",
-      "traduccion": "Elige: MESA",
-      "respuesta": "Table",
-      "opciones": [
-        "Table",
-        "Chair",
-        "Pencil",
-        "Window"
-      ],
-      "explicacion": "'Table' significa mesa."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: I ___ a student.",
-      "traduccion": "Completa: Yo soy un estudiante.",
-      "respuesta": "am",
-      "opciones": [
-        "am",
-        "is",
-        "are",
-        "be"
-      ],
-      "explicacion": "Con 'I' siempre usamos 'am'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral • Saludo",
-      "pregunta": "Answer: What is your name?",
-      "traduccion": "Responde: ¿Cuál es tu nombre?",
-      "respuesta": "My name is Ana.",
-      "opciones": [
-        "My name is Ana.",
-        "I am fine.",
-        "Red and blue.",
-        "Two cats."
-      ],
-      "explicacion": "'My name is...' significa 'Mi nombre es...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: MAMÁ (Repaso 2)",
-      "traduccion": "Elige: MAMÁ",
-      "respuesta": "Mother",
-      "opciones": [
-        "Mother",
-        "Father",
-        "Brother",
-        "Sister"
-      ],
-      "explicacion": "'Mother' o 'Mom' significa mamá."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: PAPÁ (Repaso 2)",
-      "traduccion": "Elige: PAPÁ",
-      "respuesta": "Father",
-      "opciones": [
-        "Father",
-        "Mother",
-        "Sister",
-        "Grandma"
-      ],
-      "explicacion": "'Father' o 'Dad' significa papá."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: HERMANO (Repaso 2)",
-      "traduccion": "Elige: HERMANO",
-      "respuesta": "Brother",
-      "opciones": [
-        "Brother",
-        "Sister",
-        "Uncle",
-        "Mother"
-      ],
-      "explicacion": "'Brother' significa hermano."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: HERMANA (Repaso 2)",
-      "traduccion": "Elige: HERMANA",
-      "respuesta": "Sister",
-      "opciones": [
-        "Sister",
-        "Brother",
-        "Father",
-        "Grandpa"
-      ],
-      "explicacion": "'Sister' significa hermana."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: ABUELA (Repaso 2)",
-      "traduccion": "Elige: ABUELA",
-      "respuesta": "Grandmother",
-      "opciones": [
-        "Grandmother",
-        "Grandfather",
-        "Mother",
-        "Sister"
-      ],
-      "explicacion": "'Grandmother' significa abuela."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Family • Familia",
-      "pregunta": "Choose: ABUELO (Repaso 2)",
-      "traduccion": "Elige: ABUELO",
-      "respuesta": "Grandfather",
-      "opciones": [
-        "Grandfather",
-        "Grandmother",
-        "Father",
-        "Brother"
-      ],
-      "explicacion": "'Grandfather' significa abuelo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: MANZANA (Repaso 2)",
-      "traduccion": "Elige: MANZANA",
-      "respuesta": "Apple",
-      "opciones": [
-        "Apple",
-        "Banana",
-        "Orange",
-        "Grape"
-      ],
-      "explicacion": "'Apple' significa manzana."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: PLÁTANO (Repaso 2)",
-      "traduccion": "Elige: PLÁTANO",
-      "respuesta": "Banana",
-      "opciones": [
-        "Banana",
-        "Apple",
-        "Pear",
-        "Lemon"
-      ],
-      "explicacion": "'Banana' significa plátano."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: NARANJA (Repaso 2)",
-      "traduccion": "Elige: NARANJA",
-      "respuesta": "Orange",
-      "opciones": [
-        "Orange",
-        "Apple",
-        "Banana",
-        "Watermelon"
-      ],
-      "explicacion": "'Orange' significa naranja."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Fruits • Frutas",
-      "pregunta": "Choose: UVA (Repaso 2)",
-      "traduccion": "Elige: UVA",
-      "respuesta": "Grape",
-      "opciones": [
-        "Grape",
-        "Apple",
-        "Orange",
-        "Banana"
-      ],
-      "explicacion": "'Grape' significa uva."
-    }
+
+  grado2: [
+    // --- TEMA 1: NÚMEROS 1 AL 20 Y CONTEO (15 preguntas) ---
+    { tema: "Numbers 1-20", img: "1️⃣1️⃣⚽", imgLabel: "Eleven", optImgs: ["1️⃣1️⃣", "1️⃣2️⃣", "1️⃣3️⃣", "1️⃣4️⃣"], q: "10 + 1 = ?", opts: ["Eleven", "Twelve", "Thirteen", "Fourteen"], ans: 0, exp: "10 + 1 es 11 (Eleven)." },
+    { tema: "Numbers 1-20", img: "1️⃣2️⃣🥚", imgLabel: "Twelve", optImgs: ["1️⃣2️⃣", "1️⃣1️⃣", "1️⃣5️⃣", "2️⃣0️⃣"], q: "A dozen eggs has _____ eggs.", opts: ["Twelve", "Eleven", "Fifteen", "Twenty"], ans: 0, exp: "Una docena son 12 (Twelve)." },
+    { tema: "Numbers 1-20", img: "1️⃣3️⃣🎈", imgLabel: "Thirteen", optImgs: ["1️⃣3️⃣", "3️⃣", "3️⃣0️⃣", "1️⃣5️⃣"], q: "What number comes after twelve?", opts: ["Thirteen", "Three", "Thirty", "Fifteen"], ans: 0, exp: "Después de 12 sigue 13 (Thirteen)." },
+    { tema: "Numbers 1-20", img: "1️⃣4️⃣🌟", imgLabel: "Fourteen", optImgs: ["1️⃣4️⃣", "4️⃣", "4️⃣0️⃣", "1️⃣6️⃣"], q: "10 + 4 = ?", opts: ["Fourteen", "Four", "Forty", "Sixteen"], ans: 0, exp: "10 + 4 es 14 (Fourteen)." },
+    { tema: "Numbers 1-20", img: "1️⃣5️⃣🍬", imgLabel: "Fifteen", optImgs: ["1️⃣5️⃣", "5️⃣", "5️⃣0️⃣", "1️⃣2️⃣"], q: "Half of thirty is...", opts: ["Fifteen", "Five", "Fifty", "Twelve"], ans: 0, exp: "15 se escribe Fifteen." },
+    { tema: "Numbers 1-20", img: "1️⃣6️⃣🖍️", imgLabel: "Sixteen", optImgs: ["1️⃣6️⃣", "6️⃣", "1️⃣7️⃣", "1️⃣8️⃣"], q: "What number comes after fifteen?", opts: ["Sixteen", "Six", "Seventeen", "Eighteen"], ans: 0, exp: "Después de 15 viene 16 (Sixteen)." },
+    { tema: "Numbers 1-20", img: "1️⃣7️⃣🦋", imgLabel: "Seventeen", optImgs: ["1️⃣7️⃣", "7️⃣", "1️⃣9️⃣", "1️⃣1️⃣"], q: "10 + 7 = ?", opts: ["Seventeen", "Seven", "Nineteen", "Eleven"], ans: 0, exp: "10 + 7 es 17 (Seventeen)." },
+    { tema: "Numbers 1-20", img: "1️⃣8️⃣🚗", imgLabel: "Eighteen", optImgs: ["1️⃣8️⃣", "8️⃣", "8️⃣0️⃣", "1️⃣4️⃣"], q: "What number comes before nineteen?", opts: ["Eighteen", "Eight", "Eighty", "Fourteen"], ans: 0, exp: "Antes de 19 está 18 (Eighteen)." },
+    { tema: "Numbers 1-20", img: "1️⃣9️⃣🍓", imgLabel: "Nineteen", optImgs: ["1️⃣9️⃣", "9️⃣", "9️⃣0️⃣", "1️⃣3️⃣"], q: "20 - 1 = ?", opts: ["Nineteen", "Nine", "Ninety", "Thirteen"], ans: 0, exp: "20 menos 1 es 19 (Nineteen)." },
+    { tema: "Numbers 1-20", img: "2️⃣0️⃣👟", imgLabel: "Twenty", optImgs: ["2️⃣0️⃣", "1️⃣2️⃣", "2️⃣", "1️⃣0️⃣"], q: "10 + 10 = ?", opts: ["Twenty", "Twelve", "Two", "Ten"], ans: 0, exp: "10 + 10 es 20 (Twenty)." },
+    { tema: "Numbers 1-20", img: "🍎🍎🍎", imgLabel: "How many apples?", optImgs: ["3️⃣", "5️⃣", "2️⃣", "4️⃣"], q: "How many apples are there? 🍎🍎🍎", opts: ["Three apples", "Five apples", "Two apples", "Four apples"], ans: 0, exp: "Hay 3 manzanas (Three apples)." },
+    { tema: "Numbers 1-20", img: "⭐⭐⭐⭐⭐", imgLabel: "How many stars?", optImgs: ["5️⃣", "3️⃣", "6️⃣", "4️⃣"], q: "How many stars are there? ⭐⭐⭐⭐⭐", opts: ["Five stars", "Three stars", "Six stars", "Four stars"], ans: 0, exp: "Hay 5 estrellas (Five stars)." },
+    { tema: "Numbers 1-20", img: "🐱🐱🐱🐱", imgLabel: "How many cats?", optImgs: ["4️⃣", "2️⃣", "6️⃣", "1️⃣"], q: "How many cats are there? 🐱🐱🐱🐱", opts: ["Four cats", "Two cats", "Six cats", "One cat"], ans: 0, exp: "Hay 4 gatos (Four cats)." },
+    { tema: "Numbers 1-20", img: "🎈🎈🎈🎈🎈🎈", imgLabel: "How many balloons?", optImgs: ["6️⃣", "4️⃣", "8️⃣", "5️⃣"], q: "How many balloons are there? 🎈🎈🎈🎈🎈🎈", opts: ["Six balloons", "Four balloons", "Eight balloons", "Five balloons"], ans: 0, exp: "Hay 6 globos (Six balloons)." },
+    { tema: "Numbers 1-20", img: "🍌🍌", imgLabel: "How many bananas?", optImgs: ["2️⃣", "1️⃣", "3️⃣", "7️⃣"], q: "How many bananas are there? 🍌🍌", opts: ["Two bananas", "One banana", "Three bananas", "Seven bananas"], ans: 0, exp: "Hay 2 plátanos (Two bananas)." },
+
+    // --- TEMA 2: DÍAS DE LA SEMANA (12 preguntas) ---
+    { tema: "Days of the Week", img: "📅1️⃣", imgLabel: "Monday", optImgs: ["1️⃣", "5️⃣", "7️⃣", "3️⃣"], q: "What is the first school day of the week?", opts: ["Monday", "Friday", "Sunday", "Wednesday"], ans: 0, exp: "Monday es Lunes." },
+    { tema: "Days of the Week", img: "📅2️⃣", imgLabel: "Tuesday", optImgs: ["2️⃣", "1️⃣", "4️⃣", "6️⃣"], q: "What day comes after Monday?", opts: ["Tuesday", "Monday", "Thursday", "Saturday"], ans: 0, exp: "Tuesday es Martes, después de Lunes." },
+    { tema: "Days of the Week", img: "📅3️⃣", imgLabel: "Wednesday", optImgs: ["3️⃣", "2️⃣", "5️⃣", "7️⃣"], q: "Which day is in the middle of the school week?", opts: ["Wednesday", "Tuesday", "Friday", "Sunday"], ans: 0, exp: "Wednesday es Miércoles." },
+    { tema: "Days of the Week", img: "📅4️⃣", imgLabel: "Thursday", optImgs: ["4️⃣", "3️⃣", "1️⃣", "6️⃣"], q: "What day comes after Wednesday?", opts: ["Thursday", "Wednesday", "Monday", "Saturday"], ans: 0, exp: "Thursday es Jueves." },
+    { tema: "Days of the Week", img: "📅5️⃣🎉", imgLabel: "Friday", optImgs: ["5️⃣", "1️⃣", "2️⃣", "3️⃣"], q: "What is the last school day before the weekend?", opts: ["Friday", "Monday", "Tuesday", "Wednesday"], ans: 0, exp: "Friday es Viernes." },
+    { tema: "Days of the Week", img: "📅6️⃣🏖️", imgLabel: "Saturday", optImgs: ["6️⃣", "1️⃣", "3️⃣", "4️⃣"], q: "What is the first day of the weekend?", opts: ["Saturday", "Monday", "Wednesday", "Thursday"], ans: 0, exp: "Saturday es Sábado." },
+    { tema: "Days of the Week", img: "📅7️⃣☀️", imgLabel: "Sunday", optImgs: ["7️⃣", "2️⃣", "4️⃣", "5️⃣"], q: "What day comes after Saturday?", opts: ["Sunday", "Tuesday", "Thursday", "Friday"], ans: 0, exp: "Sunday es Domingo." },
+    { tema: "Days of the Week", img: "🗓️7️⃣", imgLabel: "7 Days", optImgs: ["7️⃣", "5️⃣", "1️⃣0️⃣", "3️⃣"], q: "How many days are in a week?", opts: ["Seven days", "Five days", "Ten days", "Three days"], ans: 0, exp: "Una semana tiene 7 días (Seven days)." },
+    { tema: "Days of the Week", img: "🏖️🎈", imgLabel: "Weekend", optImgs: ["🏖️", "📚", "✏️", "🏫"], q: "Saturday and Sunday are the...", opts: ["Weekend", "School days", "Months", "Colors"], ans: 0, exp: "Sábado y domingo son el fin de semana (Weekend)." },
+    { tema: "Days of the Week", img: "➡️📅", imgLabel: "Tomorrow", optImgs: ["➡️", "⬅️", "⬇️", "⬆️"], q: "If today is Monday, tomorrow is...", opts: ["Tuesday", "Sunday", "Friday", "Saturday"], ans: 0, exp: "Si hoy es lunes, mañana es martes (Tuesday)." },
+    { tema: "Days of the Week", img: "⬅️📅", imgLabel: "Yesterday", optImgs: ["⬅️", "➡️", "🔄", "⏸️"], q: "If today is Friday, yesterday was...", opts: ["Thursday", "Saturday", "Monday", "Sunday"], ans: 0, exp: "Si hoy es viernes, ayer fue jueves (Thursday)." },
+    { tema: "Days of the Week", img: "🏫📖", imgLabel: "Monday to Friday", optImgs: ["🏫", "🛌", "🎪", "🚀"], q: "We go to school from Monday to...", opts: ["Friday", "Sunday", "Saturday", "Weekend"], ans: 0, exp: "Vamos a la escuela de lunes a viernes (Friday)." },
+
+    // --- TEMA 3: JUGUETES Y POSESIÓN (HAVE / HAS) (15 preguntas) ---
+    { tema: "Toys & Have/Has", img: "⚽👦", imgLabel: "Ball", optImgs: ["⚽", "🪆", "🚗", "🪁"], q: "I have a round soccer _____.", opts: ["ball", "doll", "car", "kite"], ans: 0, exp: "Ball significa pelota." },
+    { tema: "Toys & Have/Has", img: "🪆👧", imgLabel: "Doll", optImgs: ["🪆", "🤖", "🚲", "🚂"], q: "She has a pretty _____.", opts: ["doll", "robot", "bike", "train"], ans: 0, exp: "Doll significa muñeca." },
+    { tema: "Toys & Have/Has", img: "🧸🤎", imgLabel: "Teddy bear", optImgs: ["🧸", "🪁", "🎲", "🛹"], q: "I sleep with my soft _____.", opts: ["teddy bear", "kite", "dice", "skateboard"], ans: 0, exp: "Teddy bear es osito de peluche." },
+    { tema: "Toys & Have/Has", img: "🪁🌬️", imgLabel: "Kite", optImgs: ["🪁", "🚗", "🚂", "🤖"], q: "We fly a _____ in the windy park.", opts: ["kite", "car", "train", "robot"], ans: 0, exp: "Kite significa cometa." },
+    { tema: "Toys & Have/Has", img: "🚲🏞️", imgLabel: "Bike", optImgs: ["🚲", "🪆", "🧸", "🧩"], q: "He has a red _____ with two wheels.", opts: ["bike", "doll", "teddy bear", "puzzle"], ans: 0, exp: "Bike o bicycle es bicicleta." },
+    { tema: "Toys & Have/Has", img: "🤖🔋", imgLabel: "Robot", optImgs: ["🤖", "🪁", "⚽", "🧸"], q: "My toy _____ walks and talks!", opts: ["robot", "kite", "ball", "teddy bear"], ans: 0, exp: "Robot es robot de juguete." },
+    { tema: "Toys & Have/Has", img: "🚗🔴", imgLabel: "Toy car", optImgs: ["🚗", "🪆", "🧩", "🎈"], q: "I _____ a red toy car.", opts: ["have", "has", "is", "are"], ans: 0, exp: "Con 'I' usamos 'have' (I have = Yo tengo)." },
+    { tema: "Toys & Have/Has", img: "👧🪁", imgLabel: "She has", optImgs: ["👧", "👦", "🐶", "🐱"], q: "She _____ a yellow kite.", opts: ["has", "have", "am", "are"], ans: 0, exp: "Con 'She' (ella) usamos 'has'." },
+    { tema: "Toys & Have/Has", img: "👦🚂", imgLabel: "He has", optImgs: ["🚂", "🪆", "🧸", "🪁"], q: "He _____ a blue train.", opts: ["has", "have", "am", "are"], ans: 0, exp: "Con 'He' (él) usamos 'has'." },
+    { tema: "Toys & Have/Has", img: "🧩🧠", imgLabel: "Puzzle", optImgs: ["🧩", "⚽", "🚲", "🚗"], q: "We put pieces together in a...", opts: ["puzzle", "ball", "bike", "car"], ans: 0, exp: "Puzzle significa rompecabezas." },
+    { tema: "Toys & Have/Has", img: "🔵⚽", imgLabel: "Blue ball", optImgs: ["🔵", "🔴", "🟡", "🟢"], q: "Order the words: 'I have a _____ _____.'", opts: ["blue ball", "ball blue", "a ball", "blues balls"], ans: 0, exp: "En inglés el color va antes del objeto: 'blue ball'." },
+    { tema: "Toys & Have/Has", img: "🚂🚃", imgLabel: "Train", optImgs: ["🚂", "🪁", "🪆", "🧸"], q: "Choo-choo! It is a toy _____.", opts: ["train", "kite", "doll", "teddy bear"], ans: 0, exp: "Train significa tren." },
+    { tema: "Toys & Have/Has", img: "🪀🧵", imgLabel: "Yo-yo", optImgs: ["🪀", "🚲", "🤖", "🧩"], q: "This round toy goes up and down on a string:", opts: ["yo-yo", "bike", "robot", "puzzle"], ans: 0, exp: "Yo-yo es el yoyó." },
+    { tema: "Toys & Have/Has", img: "🧱🏰", imgLabel: "Blocks", optImgs: ["🧱", "🪁", "⚽", "🪆"], q: "I build a castle with toy _____.", opts: ["blocks", "kites", "balls", "dolls"], ans: 0, exp: "Blocks son bloques de construcción." },
+    { tema: "Toys & Have/Has", img: "👦👧🧸", imgLabel: "They have", optImgs: ["🧸", "🚫", "❌", "❓"], q: "They _____ many toys.", opts: ["have", "has", "is", "am"], ans: 0, exp: "Con 'They' (ellos) usamos 'have'." },
+
+    // --- TEMA 4: ROPA BÁSICA Y THIS IS / THESE ARE (15 preguntas) ---
+    { tema: "Clothes & This/These", img: "👕🔵", imgLabel: "T-shirt", optImgs: ["👕", "👖", "👟", "🎩"], q: "What do you wear on your upper body?", opts: ["T-shirt", "Pants", "Shoes", "Hat"], ans: 0, exp: "T-shirt significa camiseta." },
+    { tema: "Clothes & This/These", img: "👖🧥", imgLabel: "Pants", optImgs: ["👖", "👕", "🧢", "🧦"], q: "What do you wear on your legs?", opts: ["Pants", "T-shirt", "Cap", "Socks"], ans: 0, exp: "Pants significa pantalones." },
+    { tema: "Clothes & This/These", img: "👟👟", imgLabel: "Shoes", optImgs: ["👟", "🎩", "👕", "🧤"], q: "What do you wear on your feet?", opts: ["Shoes", "Hat", "T-shirt", "Gloves"], ans: 0, exp: "Shoes significa zapatos." },
+    { tema: "Clothes & This/These", img: "👗🩷", imgLabel: "Dress", optImgs: ["👗", "👖", "🧢", "👟"], q: "What pink clothing item is this?", opts: ["Dress", "Pants", "Cap", "Shoes"], ans: 0, exp: "Dress significa vestido." },
+    { tema: "Clothes & This/These", img: "🧢☀️", imgLabel: "Cap / Hat", optImgs: ["🧢", "👟", "🧦", "👖"], q: "What do you wear on your head?", opts: ["Cap", "Shoes", "Socks", "Pants"], ans: 0, exp: "Cap es gorra y Hat es sombrero." },
+    { tema: "Clothes & This/These", img: "🧦🧦", imgLabel: "Socks", optImgs: ["🧦", "🧤", "🧣", "👕"], q: "You wear _____ inside your shoes.", opts: ["socks", "gloves", "scarf", "shirt"], ans: 0, exp: "Socks significa calcetines/medias." },
+    { tema: "Clothes & This/These", img: "🧥❄️", imgLabel: "Jacket", optImgs: ["🧥", "🩳", "🩴", "👕"], q: "When it is cold, you wear a warm _____.", opts: ["jacket", "shorts", "sandals", "t-shirt"], ans: 0, exp: "Jacket significa chaqueta." },
+    { tema: "Clothes & This/These", img: "🩳🏖️", imgLabel: "Shorts", optImgs: ["🩳", "🧥", "🧣", "🧤"], q: "On a hot sunny day, you wear _____.", opts: ["shorts", "coat", "scarf", "gloves"], ans: 0, exp: "Shorts son pantalones cortos." },
+    { tema: "Clothes & This/These", img: "☝️🍎", imgLabel: "This is (1)", optImgs: ["🍎", "🍎🍎", "🍌🍌", "🐱🐱"], q: "For ONE object near you: '_____ is an apple.'", opts: ["This", "These", "Those", "Are"], ans: 0, exp: "'This is' se usa para un solo objeto cercano." },
+    { tema: "Clothes & This/These", img: "✌️👟👟", imgLabel: "These are (2+)", optImgs: ["👟👟", "👟", "🎩", "👗"], q: "For TWO OR MORE objects: '_____ are my shoes.'", opts: ["These", "This", "Is", "Am"], ans: 0, exp: "'These are' se usa para objetos en plural cercanos." },
+    { tema: "Clothes & This/These", img: "☝️🧢", imgLabel: "This is a cap", optImgs: ["🧢", "👟👟", "🧦🧦", "🧤🧤"], q: "'This _____ a blue cap.'", opts: ["is", "are", "am", "be"], ans: 0, exp: "Después de 'This' usamos 'is'." },
+    { tema: "Clothes & This/These", img: "✌️🧦🧦", imgLabel: "These are socks", optImgs: ["🧦🧦", "🧢", "👗", "🧥"], q: "'These _____ yellow socks.'", opts: ["are", "is", "am", "a"], ans: 0, exp: "Después de 'These' usamos 'are'." },
+    { tema: "Clothes & This/These", img: "🧣❄️", imgLabel: "Scarf", optImgs: ["🧣", "👟", "🩳", "🧢"], q: "You wear a _____ around your neck in winter.", opts: ["scarf", "shoes", "shorts", "cap"], ans: 0, exp: "Scarf significa bufanda." },
+    { tema: "Clothes & This/These", img: "🧤⛄", imgLabel: "Gloves", optImgs: ["🧤", "🧦", "👟", "🎩"], q: "You wear _____ on your hands when it snows.", opts: ["gloves", "socks", "shoes", "hat"], ans: 0, exp: "Gloves significa guantes." },
+    { tema: "Clothes & This/These", img: "👓👀", imgLabel: "Glasses", optImgs: ["👓", "👟", "👖", "👕"], q: "Some people wear _____ to see better.", opts: ["glasses", "shoes", "pants", "shirts"], ans: 0, exp: "Glasses significa gafas/lentes." },
+
+    // --- TEMA 5: PARTES DE LA CASA Y PREPOSICIONES (IN, ON, UNDER) (18 preguntas) ---
+    { tema: "House & Prepositions", img: "🛏️😴", imgLabel: "Bedroom", optImgs: ["🛏️", "🍳", "🚿", "🛋️"], q: "Where is your bed and where do you sleep?", opts: ["Bedroom", "Kitchen", "Bathroom", "Living room"], ans: 0, exp: "Bedroom significa dormitorio." },
+    { tema: "House & Prepositions", img: "🍳🍲", imgLabel: "Kitchen", optImgs: ["🍳", "🛏️", "🚿", "🚗"], q: "Where does mom or dad cook food?", opts: ["Kitchen", "Bedroom", "Bathroom", "Garage"], ans: 0, exp: "Kitchen significa cocina." },
+    { tema: "House & Prepositions", img: "🚿🪥", imgLabel: "Bathroom", optImgs: ["🚿", "🛋️", "🍳", "🌳"], q: "Where do you wash your hands and take a shower?", opts: ["Bathroom", "Living room", "Kitchen", "Garden"], ans: 0, exp: "Bathroom significa baño." },
+    { tema: "House & Prepositions", img: "🛋️📺", imgLabel: "Living room", optImgs: ["🛋️", "🚿", "🛏️", "🍳"], q: "Where is the sofa and TV?", opts: ["Living room", "Bathroom", "Bedroom", "Kitchen"], ans: 0, exp: "Living room significa sala." },
+    { tema: "House & Prepositions", img: "🌳🌺", imgLabel: "Garden", optImgs: ["🌳", "🛏️", "🚿", "🍳"], q: "Where are the flowers and trees outside the house?", opts: ["Garden", "Bedroom", "Bathroom", "Kitchen"], ans: 0, exp: "Garden significa jardín." },
+    { tema: "House & Prepositions", img: "🚪🏠", imgLabel: "Door", optImgs: ["🚪", "🪟", "🛏️", "🛋️"], q: "You open the _____ to enter the house.", opts: ["door", "window", "bed", "sofa"], ans: 0, exp: "Door significa puerta." },
+    { tema: "House & Prepositions", img: "🪟☀️", imgLabel: "Window", optImgs: ["🪟", "🚪", "🚿", "🍳"], q: "You look outside through the _____.", opts: ["window", "door", "shower", "stove"], ans: 0, exp: "Window significa ventana." },
+    { tema: "House & Prepositions", img: "📦🐱", imgLabel: "IN (dentro)", optImgs: ["📦", "🪑", "🛏️", "🌳"], q: "The cat is INSIDE the box. The cat is _____ the box.", opts: ["in", "on", "under", "next"], ans: 0, exp: "'In' significa dentro de." },
+    { tema: "House & Prepositions", img: "🍎📖", imgLabel: "ON (encima)", optImgs: ["🍎", "📦", "🛏️", "👟"], q: "The apple is ON TOP of the book. It is _____ the book.", opts: ["on", "in", "under", "behind"], ans: 0, exp: "'On' significa encima/sobre." },
+    { tema: "House & Prepositions", img: "🐶🛏️", imgLabel: "UNDER (debajo)", optImgs: ["🐶", "📦", "🍎", "☁️"], q: "The dog is BELOW the bed. The dog is _____ the bed.", opts: ["under", "on", "in", "above"], ans: 0, exp: "'Under' significa debajo de." },
+    { tema: "House & Prepositions", img: "🐟🐠", imgLabel: "Fish in water", optImgs: ["🐟", "🐦", "🐱", "🐶"], q: "The fish is _____ the water.", opts: ["in", "on", "under", "hat"], ans: 0, exp: "El pez está dentro (in) del agua." },
+    { tema: "House & Prepositions", img: "🛋️🐱", imgLabel: "Cat on sofa", optImgs: ["🛋️", "📦", "🛏️", "🚿"], q: "The cat is sleeping _____ the sofa.", opts: ["on", "in", "under", "into"], ans: 0, exp: "El gato duerme sobre (on) el sofá." },
+    { tema: "House & Prepositions", img: "⚽🪑", imgLabel: "Ball under chair", optImgs: ["⚽", "☁️", "📦", "🎩"], q: "The ball rolled _____ the chair.", opts: ["under", "in", "on", "up"], ans: 0, exp: "La pelota está debajo (under) de la silla." },
+    { tema: "House & Prepositions", img: "🚗🏠", imgLabel: "Garage", optImgs: ["🚗", "🛏️", "🍳", "🚿"], q: "Where do we park the car?", opts: ["Garage", "Bedroom", "Kitchen", "Bathroom"], ans: 0, exp: "Garage es el garaje." },
+    { tema: "House & Prepositions", img: "🍽️🪑", imgLabel: "Dining room", optImgs: ["🍽️", "🚿", "🛏️", "🚗"], q: "Where does the family eat dinner together?", opts: ["Dining room", "Bathroom", "Bedroom", "Garage"], ans: 0, exp: "Dining room es el comedor." },
+    { tema: "House & Prepositions", img: "✏️🎒", imgLabel: "Pencil in bag", optImgs: ["🎒", "🪑", "🛏️", "🪟"], q: "My pencil is _____ my backpack.", opts: ["in", "on", "under", "at"], ans: 0, exp: "El lápiz está dentro (in) de la mochila." },
+    { tema: "House & Prepositions", img: "🥛🪵", imgLabel: "Milk on table", optImgs: ["🥛", "📦", "👟", "🛏️"], q: "The glass of milk is _____ the table.", opts: ["on", "in", "under", "into"], ans: 0, exp: "El vaso está sobre (on) la mesa." },
+    { tema: "House & Prepositions", img: "👟🛏️", imgLabel: "Shoes under bed", optImgs: ["👟", "☁️", "📦", "🍎"], q: "My shoes are _____ the bed.", opts: ["under", "on", "in", "up"], ans: 0, exp: "Los zapatos están debajo (under) de la cama." },
+
+    // --- TEMA 6: ANIMALES SALVAJES Y PHONICS (15 preguntas) ---
+    { tema: "Zoo Animals & Phonics", img: "🦁👑", imgLabel: "Lion", optImgs: ["🦁", "🐒", "🐘", "🦓"], q: "Which wild animal is the king of the jungle?", opts: ["Lion", "Monkey", "Elephant", "Zebra"], ans: 0, exp: "Lion significa León." },
+    { tema: "Zoo Animals & Phonics", img: "🐘👃", imgLabel: "Elephant", optImgs: ["🐘", "🦒", "🐍", "🐊"], q: "Which big gray animal has a long trunk?", opts: ["Elephant", "Giraffe", "Snake", "Crocodile"], ans: 0, exp: "Elephant significa Elefante." },
+    { tema: "Zoo Animals & Phonics", img: "🦒🌿", imgLabel: "Giraffe", optImgs: ["🦒", "🦛", "🦏", "🐻"], q: "Which animal has a very long neck?", opts: ["Giraffe", "Hippo", "Rhino", "Bear"], ans: 0, exp: "Giraffe significa Jirafa." },
+    { tema: "Zoo Animals & Phonics", img: "🐒🍌", imgLabel: "Monkey", optImgs: ["🐒", "🐯", "🐧", "🦈"], q: "Which animal climbs trees and eats bananas?", opts: ["Monkey", "Tiger", "Penguin", "Shark"], ans: 0, exp: "Monkey significa Mono." },
+    { tema: "Zoo Animals & Phonics", img: "🦓⚫⚪", imgLabel: "Zebra", optImgs: ["🦓", "🦁", "🐘", "🐊"], q: "Which animal looks like a horse with black and white stripes?", opts: ["Zebra", "Lion", "Elephant", "Crocodile"], ans: 0, exp: "Zebra significa Cebra." },
+    { tema: "Zoo Animals & Phonics", img: "🐯🧡", imgLabel: "Tiger", optImgs: ["🐯", "🐒", "🦒", "🐧"], q: "Which big orange cat has black stripes?", opts: ["Tiger", "Monkey", "Giraffe", "Penguin"], ans: 0, exp: "Tiger significa Tigre." },
+    { tema: "Zoo Animals & Phonics", img: "🐊🌊", imgLabel: "Crocodile", optImgs: ["🐊", "🦜", "🐘", "🦓"], q: "Which green reptile has big teeth and lives in rivers?", opts: ["Crocodile", "Parrot", "Elephant", "Zebra"], ans: 0, exp: "Crocodile significa Cocodrilo." },
+    { tema: "Zoo Animals & Phonics", img: "🐍🌿", imgLabel: "Snake", optImgs: ["🐍", "🦁", "🐻", "🐒"], q: "Which long animal has no legs and says 'Sssss'?", opts: ["Snake", "Lion", "Bear", "Monkey"], ans: 0, exp: "Snake significa Serpiente." },
+    { tema: "Zoo Animals & Phonics", img: "🔤🍎", imgLabel: "Phonics: A", optImgs: ["🍎", "🐶", "🐱", "🐟"], q: "Phonics: Which word starts with the short 'A' sound (/æ/)?", opts: ["Apple", "Dog", "Cat", "Fish"], ans: 0, exp: "Apple empieza con el sonido /æ/ de la letra A." },
+    { tema: "Zoo Animals & Phonics", img: "🔤🐱", imgLabel: "Phonics: C", optImgs: ["🐱", "🐶", "🐘", "🦁"], q: "Phonics: Which word starts with the 'C' sound (/k/)?", opts: ["Cat", "Dog", "Elephant", "Lion"], ans: 0, exp: "Cat empieza con el sonido /k/." },
+    { tema: "Zoo Animals & Phonics", img: "🔤🐶", imgLabel: "Phonics: D", optImgs: ["🐶", "🐱", "🐒", "🦓"], q: "Phonics: Which word starts with the 'D' sound (/d/)?", opts: ["Dog", "Cat", "Monkey", "Zebra"], ans: 0, exp: "Dog empieza con D." },
+    { tema: "Zoo Animals & Phonics", img: "🔤☀️", imgLabel: "Phonics: S", optImgs: ["☀️", "🌙", "☁️", "🌧️"], q: "Phonics: Which word starts with the 'S' sound (/s/)?", opts: ["Sun", "Moon", "Cloud", "Rain"], ans: 0, exp: "Sun empieza con S." },
+    { tema: "Zoo Animals & Phonics", img: "🔤🐷", imgLabel: "Phonics: P", optImgs: ["🐷", "🐮", "🐶", "🦁"], q: "Phonics: Which word starts with the 'P' sound (/p/)?", opts: ["Pig", "Cow", "Dog", "Lion"], ans: 0, exp: "Pig empieza con P." },
+    { tema: "Zoo Animals & Phonics", img: "🐧❄️", imgLabel: "Penguin", optImgs: ["🐧", "🦁", "🦒", "🐒"], q: "Which black and white bird loves cold ice?", opts: ["Penguin", "Lion", "Giraffe", "Monkey"], ans: 0, exp: "Penguin significa Pingüino." },
+    { tema: "Zoo Animals & Phonics", img: "🦛💧", imgLabel: "Hippo", optImgs: ["🦛", "🐍", "🐦", "🦋"], q: "Which heavy gray animal loves swimming in rivers?", opts: ["Hippo", "Snake", "Bird", "Butterfly"], ans: 0, exp: "Hippo es Hipopótamo." }
   ],
-  "3.º Grado": [
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: LUNES",
-      "traduccion": "Elige: LUNES",
-      "respuesta": "Monday",
-      "opciones": [
-        "Monday",
-        "Sunday",
-        "Friday",
-        "Tuesday"
-      ],
-      "explicacion": "'Monday' significa lunes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: VIERNES",
-      "traduccion": "Elige: VIERNES",
-      "respuesta": "Friday",
-      "opciones": [
-        "Friday",
-        "Monday",
-        "Saturday",
-        "Wednesday"
-      ],
-      "explicacion": "'Friday' significa viernes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: DOMINGO",
-      "traduccion": "Elige: DOMINGO",
-      "respuesta": "Sunday",
-      "opciones": [
-        "Sunday",
-        "Saturday",
-        "Monday",
-        "Thursday"
-      ],
-      "explicacion": "'Sunday' significa domingo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: AGUA",
-      "traduccion": "Elige: AGUA",
-      "respuesta": "Water",
-      "opciones": [
-        "Water",
-        "Milk",
-        "Bread",
-        "Rice"
-      ],
-      "explicacion": "'Water' significa agua."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: LECHE",
-      "traduccion": "Elige: LECHE",
-      "respuesta": "Milk",
-      "opciones": [
-        "Milk",
-        "Water",
-        "Juice",
-        "Apple"
-      ],
-      "explicacion": "'Milk' significa leche."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: PAN",
-      "traduccion": "Elige: PAN",
-      "respuesta": "Bread",
-      "opciones": [
-        "Bread",
-        "Rice",
-        "Chicken",
-        "Fish"
-      ],
-      "explicacion": "'Bread' significa pan."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Weather • Clima",
-      "pregunta": "Choose: SOLEADO",
-      "traduccion": "Elige: SOLEADO",
-      "respuesta": "Sunny",
-      "opciones": [
-        "Sunny",
-        "Rainy",
-        "Cold",
-        "Windy"
-      ],
-      "explicacion": "'Sunny' significa soleado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Weather • Clima",
-      "pregunta": "Choose: LLUVIOSO",
-      "traduccion": "Elige: LLUVIOSO",
-      "respuesta": "Rainy",
-      "opciones": [
-        "Rainy",
-        "Sunny",
-        "Hot",
-        "Dry"
-      ],
-      "explicacion": "'Rainy' significa lluvioso."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: She ___ happy.",
-      "traduccion": "Completa: Ella está feliz.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "am",
-        "are",
-        "be"
-      ],
-      "explicacion": "Con 'She' usamos 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: They ___ friends.",
-      "traduccion": "Completa: Ellos son amigos.",
-      "respuesta": "are",
-      "opciones": [
-        "are",
-        "is",
-        "am",
-        "be"
-      ],
-      "explicacion": "Con 'They' usamos 'are'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Have / Has",
-      "pregunta": "Complete: I ___ a dog.",
-      "traduccion": "Completa: Yo tengo un perro.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "is",
-        "are"
-      ],
-      "explicacion": "Con 'I' usamos 'have'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral • Clima",
-      "pregunta": "Answer: How is the weather today?",
-      "traduccion": "Responde: ¿Cómo está el clima hoy?",
-      "respuesta": "It is sunny.",
-      "opciones": [
-        "It is sunny.",
-        "My name is Luis.",
-        "Ten apples.",
-        "Monday and Tuesday."
-      ],
-      "explicacion": "'It is sunny' significa 'Está soleado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: LUNES",
-      "traduccion": "Elige: LUNES",
-      "respuesta": "Monday",
-      "opciones": [
-        "Monday",
-        "Sunday",
-        "Friday",
-        "Tuesday"
-      ],
-      "explicacion": "'Monday' significa lunes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: VIERNES",
-      "traduccion": "Elige: VIERNES",
-      "respuesta": "Friday",
-      "opciones": [
-        "Friday",
-        "Monday",
-        "Saturday",
-        "Wednesday"
-      ],
-      "explicacion": "'Friday' significa viernes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: DOMINGO",
-      "traduccion": "Elige: DOMINGO",
-      "respuesta": "Sunday",
-      "opciones": [
-        "Sunday",
-        "Saturday",
-        "Monday",
-        "Thursday"
-      ],
-      "explicacion": "'Sunday' significa domingo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: AGUA",
-      "traduccion": "Elige: AGUA",
-      "respuesta": "Water",
-      "opciones": [
-        "Water",
-        "Milk",
-        "Bread",
-        "Rice"
-      ],
-      "explicacion": "'Water' significa agua."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: LECHE",
-      "traduccion": "Elige: LECHE",
-      "respuesta": "Milk",
-      "opciones": [
-        "Milk",
-        "Water",
-        "Juice",
-        "Apple"
-      ],
-      "explicacion": "'Milk' significa leche."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: PAN",
-      "traduccion": "Elige: PAN",
-      "respuesta": "Bread",
-      "opciones": [
-        "Bread",
-        "Rice",
-        "Chicken",
-        "Fish"
-      ],
-      "explicacion": "'Bread' significa pan."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Weather • Clima",
-      "pregunta": "Choose: SOLEADO",
-      "traduccion": "Elige: SOLEADO",
-      "respuesta": "Sunny",
-      "opciones": [
-        "Sunny",
-        "Rainy",
-        "Cold",
-        "Windy"
-      ],
-      "explicacion": "'Sunny' significa soleado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Weather • Clima",
-      "pregunta": "Choose: LLUVIOSO",
-      "traduccion": "Elige: LLUVIOSO",
-      "respuesta": "Rainy",
-      "opciones": [
-        "Rainy",
-        "Sunny",
-        "Hot",
-        "Dry"
-      ],
-      "explicacion": "'Rainy' significa lluvioso."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: She ___ happy.",
-      "traduccion": "Completa: Ella está feliz.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "am",
-        "are",
-        "be"
-      ],
-      "explicacion": "Con 'She' usamos 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: They ___ friends.",
-      "traduccion": "Completa: Ellos son amigos.",
-      "respuesta": "are",
-      "opciones": [
-        "are",
-        "is",
-        "am",
-        "be"
-      ],
-      "explicacion": "Con 'They' usamos 'are'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Have / Has",
-      "pregunta": "Complete: I ___ a dog.",
-      "traduccion": "Completa: Yo tengo un perro.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "is",
-        "are"
-      ],
-      "explicacion": "Con 'I' usamos 'have'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral • Clima",
-      "pregunta": "Answer: How is the weather today?",
-      "traduccion": "Responde: ¿Cómo está el clima hoy?",
-      "respuesta": "It is sunny.",
-      "opciones": [
-        "It is sunny.",
-        "My name is Luis.",
-        "Ten apples.",
-        "Monday and Tuesday."
-      ],
-      "explicacion": "'It is sunny' significa 'Está soleado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: LUNES (Repaso 2)",
-      "traduccion": "Elige: LUNES",
-      "respuesta": "Monday",
-      "opciones": [
-        "Monday",
-        "Sunday",
-        "Friday",
-        "Tuesday"
-      ],
-      "explicacion": "'Monday' significa lunes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: VIERNES (Repaso 2)",
-      "traduccion": "Elige: VIERNES",
-      "respuesta": "Friday",
-      "opciones": [
-        "Friday",
-        "Monday",
-        "Saturday",
-        "Wednesday"
-      ],
-      "explicacion": "'Friday' significa viernes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: DOMINGO (Repaso 2)",
-      "traduccion": "Elige: DOMINGO",
-      "respuesta": "Sunday",
-      "opciones": [
-        "Sunday",
-        "Saturday",
-        "Monday",
-        "Thursday"
-      ],
-      "explicacion": "'Sunday' significa domingo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: AGUA (Repaso 2)",
-      "traduccion": "Elige: AGUA",
-      "respuesta": "Water",
-      "opciones": [
-        "Water",
-        "Milk",
-        "Bread",
-        "Rice"
-      ],
-      "explicacion": "'Water' significa agua."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: LECHE (Repaso 2)",
-      "traduccion": "Elige: LECHE",
-      "respuesta": "Milk",
-      "opciones": [
-        "Milk",
-        "Water",
-        "Juice",
-        "Apple"
-      ],
-      "explicacion": "'Milk' significa leche."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: PAN (Repaso 2)",
-      "traduccion": "Elige: PAN",
-      "respuesta": "Bread",
-      "opciones": [
-        "Bread",
-        "Rice",
-        "Chicken",
-        "Fish"
-      ],
-      "explicacion": "'Bread' significa pan."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Weather • Clima",
-      "pregunta": "Choose: SOLEADO (Repaso 2)",
-      "traduccion": "Elige: SOLEADO",
-      "respuesta": "Sunny",
-      "opciones": [
-        "Sunny",
-        "Rainy",
-        "Cold",
-        "Windy"
-      ],
-      "explicacion": "'Sunny' significa soleado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Weather • Clima",
-      "pregunta": "Choose: LLUVIOSO (Repaso 2)",
-      "traduccion": "Elige: LLUVIOSO",
-      "respuesta": "Rainy",
-      "opciones": [
-        "Rainy",
-        "Sunny",
-        "Hot",
-        "Dry"
-      ],
-      "explicacion": "'Rainy' significa lluvioso."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: She ___ happy. (Repaso 2)",
-      "traduccion": "Completa: Ella está feliz.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "am",
-        "are",
-        "be"
-      ],
-      "explicacion": "Con 'She' usamos 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: They ___ friends. (Repaso 2)",
-      "traduccion": "Completa: Ellos son amigos.",
-      "respuesta": "are",
-      "opciones": [
-        "are",
-        "is",
-        "am",
-        "be"
-      ],
-      "explicacion": "Con 'They' usamos 'are'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Have / Has",
-      "pregunta": "Complete: I ___ a dog. (Repaso 2)",
-      "traduccion": "Completa: Yo tengo un perro.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "is",
-        "are"
-      ],
-      "explicacion": "Con 'I' usamos 'have'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral • Clima",
-      "pregunta": "Answer: How is the weather today? (Repaso 2)",
-      "traduccion": "Responde: ¿Cómo está el clima hoy?",
-      "respuesta": "It is sunny.",
-      "opciones": [
-        "It is sunny.",
-        "My name is Luis.",
-        "Ten apples.",
-        "Monday and Tuesday."
-      ],
-      "explicacion": "'It is sunny' significa 'Está soleado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: LUNES (Repaso 3)",
-      "traduccion": "Elige: LUNES",
-      "respuesta": "Monday",
-      "opciones": [
-        "Monday",
-        "Sunday",
-        "Friday",
-        "Tuesday"
-      ],
-      "explicacion": "'Monday' significa lunes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: VIERNES (Repaso 3)",
-      "traduccion": "Elige: VIERNES",
-      "respuesta": "Friday",
-      "opciones": [
-        "Friday",
-        "Monday",
-        "Saturday",
-        "Wednesday"
-      ],
-      "explicacion": "'Friday' significa viernes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: DOMINGO (Repaso 3)",
-      "traduccion": "Elige: DOMINGO",
-      "respuesta": "Sunday",
-      "opciones": [
-        "Sunday",
-        "Saturday",
-        "Monday",
-        "Thursday"
-      ],
-      "explicacion": "'Sunday' significa domingo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: AGUA (Repaso 3)",
-      "traduccion": "Elige: AGUA",
-      "respuesta": "Water",
-      "opciones": [
-        "Water",
-        "Milk",
-        "Bread",
-        "Rice"
-      ],
-      "explicacion": "'Water' significa agua."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: LECHE (Repaso 3)",
-      "traduccion": "Elige: LECHE",
-      "respuesta": "Milk",
-      "opciones": [
-        "Milk",
-        "Water",
-        "Juice",
-        "Apple"
-      ],
-      "explicacion": "'Milk' significa leche."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Food • Comida",
-      "pregunta": "Choose: PAN (Repaso 3)",
-      "traduccion": "Elige: PAN",
-      "respuesta": "Bread",
-      "opciones": [
-        "Bread",
-        "Rice",
-        "Chicken",
-        "Fish"
-      ],
-      "explicacion": "'Bread' significa pan."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Weather • Clima",
-      "pregunta": "Choose: SOLEADO (Repaso 3)",
-      "traduccion": "Elige: SOLEADO",
-      "respuesta": "Sunny",
-      "opciones": [
-        "Sunny",
-        "Rainy",
-        "Cold",
-        "Windy"
-      ],
-      "explicacion": "'Sunny' significa soleado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Weather • Clima",
-      "pregunta": "Choose: LLUVIOSO (Repaso 3)",
-      "traduccion": "Elige: LLUVIOSO",
-      "respuesta": "Rainy",
-      "opciones": [
-        "Rainy",
-        "Sunny",
-        "Hot",
-        "Dry"
-      ],
-      "explicacion": "'Rainy' significa lluvioso."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: She ___ happy. (Repaso 3)",
-      "traduccion": "Completa: Ella está feliz.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "am",
-        "are",
-        "be"
-      ],
-      "explicacion": "Con 'She' usamos 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Verb To Be",
-      "pregunta": "Complete: They ___ friends. (Repaso 3)",
-      "traduccion": "Completa: Ellos son amigos.",
-      "respuesta": "are",
-      "opciones": [
-        "are",
-        "is",
-        "am",
-        "be"
-      ],
-      "explicacion": "Con 'They' usamos 'are'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Have / Has",
-      "pregunta": "Complete: I ___ a dog. (Repaso 3)",
-      "traduccion": "Completa: Yo tengo un perro.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "is",
-        "are"
-      ],
-      "explicacion": "Con 'I' usamos 'have'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral • Clima",
-      "pregunta": "Answer: How is the weather today? (Repaso 3)",
-      "traduccion": "Responde: ¿Cómo está el clima hoy?",
-      "respuesta": "It is sunny.",
-      "opciones": [
-        "It is sunny.",
-        "My name is Luis.",
-        "Ten apples.",
-        "Monday and Tuesday."
-      ],
-      "explicacion": "'It is sunny' significa 'Está soleado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: LUNES (Repaso 4)",
-      "traduccion": "Elige: LUNES",
-      "respuesta": "Monday",
-      "opciones": [
-        "Monday",
-        "Sunday",
-        "Friday",
-        "Tuesday"
-      ],
-      "explicacion": "'Monday' significa lunes."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Days • Días",
-      "pregunta": "Choose: VIERNES (Repaso 4)",
-      "traduccion": "Elige: VIERNES",
-      "respuesta": "Friday",
-      "opciones": [
-        "Friday",
-        "Monday",
-        "Saturday",
-        "Wednesday"
-      ],
-      "explicacion": "'Friday' significa viernes."
-    }
+  grado3: [
+    // --- TEMA 1: NÚMEROS HASTA EL 50 (12 preguntas) ---
+    { tema: "Numbers up to 50", img: "2️⃣1️⃣🎈", imgLabel: "Twenty-one", optImgs: ["2️⃣1️⃣", "1️⃣2️⃣", "3️⃣1️⃣", "2️⃣0️⃣"], q: "20 + 1 = ?", opts: ["Twenty-one", "Twelve", "Thirty-one", "Twenty"], ans: 0, exp: "20 + 1 se escribe Twenty-one." },
+    { tema: "Numbers up to 50", img: "2️⃣5️⃣⭐", imgLabel: "Twenty-five", optImgs: ["2️⃣5️⃣", "5️⃣2️⃣", "1️⃣5️⃣", "3️⃣5️⃣"], q: "Half of fifty (50) is...", opts: ["Twenty-five", "Fifty-two", "Fifteen", "Thirty-five"], ans: 0, exp: "La mitad de 50 es 25 (Twenty-five)." },
+    { tema: "Numbers up to 50", img: "3️⃣0️⃣📆", imgLabel: "Thirty", optImgs: ["3️⃣0️⃣", "1️⃣3️⃣", "3️⃣", "4️⃣0️⃣"], q: "How many days are in April or June?", opts: ["Thirty", "Thirteen", "Three", "Forty"], ans: 0, exp: "30 se escribe Thirty." },
+    { tema: "Numbers up to 50", img: "3️⃣3️⃣🚗", imgLabel: "Thirty-three", optImgs: ["3️⃣3️⃣", "2️⃣3️⃣", "4️⃣3️⃣", "1️⃣3️⃣"], q: "30 + 3 = ?", opts: ["Thirty-three", "Twenty-three", "Forty-three", "Thirteen"], ans: 0, exp: "30 + 3 es 33 (Thirty-three)." },
+    { tema: "Numbers up to 50", img: "3️⃣8️⃣🍎", imgLabel: "Thirty-eight", optImgs: ["3️⃣8️⃣", "1️⃣8️⃣", "4️⃣8️⃣", "2️⃣8️⃣"], q: "What number comes before thirty-nine?", opts: ["Thirty-eight", "Eighteen", "Forty-eight", "Twenty-eight"], ans: 0, exp: "Antes de 39 está 38 (Thirty-eight)." },
+    { tema: "Numbers up to 50", img: "4️⃣0️⃣🎯", imgLabel: "Forty", optImgs: ["4️⃣0️⃣", "1️⃣4️⃣", "4️⃣", "5️⃣0️⃣"], q: "20 + 20 = ?", opts: ["Forty", "Fourteen", "Four", "Fifty"], ans: 0, exp: "20 + 20 es 40 (Forty)." },
+    { tema: "Numbers up to 50", img: "4️⃣2️⃣📚", imgLabel: "Forty-two", optImgs: ["4️⃣2️⃣", "2️⃣4️⃣", "3️⃣2️⃣", "1️⃣2️⃣"], q: "40 + 2 = ?", opts: ["Forty-two", "Twenty-four", "Thirty-two", "Twelve"], ans: 0, exp: "40 + 2 es 42 (Forty-two)." },
+    { tema: "Numbers up to 50", img: "4️⃣7️⃣🌟", imgLabel: "Forty-seven", optImgs: ["4️⃣7️⃣", "1️⃣7️⃣", "3️⃣7️⃣", "2️⃣7️⃣"], q: "What number comes after forty-six?", opts: ["Forty-seven", "Seventeen", "Thirty-seven", "Twenty-seven"], ans: 0, exp: "Después de 46 viene 47 (Forty-seven)." },
+    { tema: "Numbers up to 50", img: "4️⃣9️⃣🎈", imgLabel: "Forty-nine", optImgs: ["4️⃣9️⃣", "1️⃣9️⃣", "3️⃣9️⃣", "2️⃣9️⃣"], q: "50 - 1 = ?", opts: ["Forty-nine", "Nineteen", "Thirty-nine", "Twenty-nine"], ans: 0, exp: "50 menos 1 es 49 (Forty-nine)." },
+    { tema: "Numbers up to 50", img: "5️⃣0️⃣🏆", imgLabel: "Fifty", optImgs: ["5️⃣0️⃣", "1️⃣5️⃣", "5️⃣", "4️⃣0️⃣"], q: "25 + 25 = ?", opts: ["Fifty", "Fifteen", "Five", "Forty"], ans: 0, exp: "25 + 25 es 50 (Fifty)." },
+    { tema: "Numbers up to 50", img: "🔢3️⃣5️⃣", imgLabel: "Thirty-five", optImgs: ["3️⃣5️⃣", "5️⃣3️⃣", "1️⃣5️⃣", "2️⃣5️⃣"], q: "How do you write 35 in English?", opts: ["Thirty-five", "Fifty-three", "Fifteen", "Twenty-five"], ans: 0, exp: "35 se dice Thirty-five." },
+    { tema: "Numbers up to 50", img: "🔢4️⃣4️⃣", imgLabel: "Forty-four", optImgs: ["4️⃣4️⃣", "1️⃣4️⃣", "3️⃣4️⃣", "2️⃣4️⃣"], q: "How do you write 44 in English?", opts: ["Forty-four", "Fourteen", "Thirty-four", "Twenty-four"], ans: 0, exp: "44 se dice Forty-four." },
+
+    // --- TEMA 2: MESES DEL AÑO, ESTACIONES Y CLIMA (15 preguntas) ---
+    { tema: "Months & Seasons", img: "🎆1️⃣", imgLabel: "January", optImgs: ["🎆", "🎃", "🎄", "🏖️"], q: "What is the first month of the year?", opts: ["January", "October", "December", "July"], ans: 0, exp: "January es Enero, el primer mes del año." },
+    { tema: "Months & Seasons", img: "❤️2️⃣", imgLabel: "February", optImgs: ["❤️", "❄️", "🌸", "🍂"], q: "Which short month celebrates Valentine's Day?", opts: ["February", "December", "April", "November"], ans: 0, exp: "February es Febrero." },
+    { tema: "Months & Seasons", img: "🌸3️⃣", imgLabel: "March", optImgs: ["🌸", "🎃", "⛄", "🏖️"], q: "What month comes after February?", opts: ["March", "October", "December", "July"], ans: 0, exp: "March es Marzo." },
+    { tema: "Months & Seasons", img: "🌧️4️⃣", imgLabel: "April", optImgs: ["🌧️", "🎄", "🎆", "👻"], q: "What month comes between March and May?", opts: ["April", "December", "January", "October"], ans: 0, exp: "April es Abril." },
+    { tema: "Months & Seasons", img: "💐5️⃣", imgLabel: "May", optImgs: ["💐", "⛄", "🎃", "🎆"], q: "In which month do we celebrate Mother's Day?", opts: ["May", "December", "October", "January"], ans: 0, exp: "May es Mayo." },
+    { tema: "Months & Seasons", img: "☀️6️⃣", imgLabel: "June", optImgs: ["☀️", "❄️", "🍂", "🌧️"], q: "What is the sixth month of the year?", opts: ["June", "December", "November", "February"], ans: 0, exp: "June es Junio." },
+    { tema: "Months & Seasons", img: "🏖️7️⃣", imgLabel: "July", optImgs: ["🏖️", "⛄", "🎃", "🎄"], q: "What month comes after June?", opts: ["July", "December", "October", "January"], ans: 0, exp: "July es Julio." },
+    { tema: "Months & Seasons", img: "🪁8️⃣", imgLabel: "August", optImgs: ["🪁", "❄️", "🎄", "🌸"], q: "What windy month comes before September?", opts: ["August", "December", "January", "April"], ans: 0, exp: "August es Agosto." },
+    { tema: "Months & Seasons", img: "🎒9️⃣", imgLabel: "September", optImgs: ["🎒", "🎄", "🎆", "🏖️"], q: "In the Sierra region of Ecuador, classes start in...", opts: ["September", "December", "January", "July"], ans: 0, exp: "September es Septiembre." },
+    { tema: "Months & Seasons", img: "🎃🔟", imgLabel: "October", optImgs: ["🎃", "🎄", "🎆", "💐"], q: "What is the tenth month of the year?", opts: ["October", "December", "January", "May"], ans: 0, exp: "October es Octubre." },
+    { tema: "Months & Seasons", img: "🦃1️⃣1️⃣", imgLabel: "November", optImgs: ["🦃", "🎆", "❤️", "🌸"], q: "What month comes before December?", opts: ["November", "January", "February", "March"], ans: 0, exp: "November es Noviembre." },
+    { tema: "Months & Seasons", img: "🎄1️⃣2️⃣", imgLabel: "December", optImgs: ["🎄", "🏖️", "🌸", "🪁"], q: "In which month do we celebrate Christmas?", opts: ["December", "July", "April", "August"], ans: 0, exp: "December es Diciembre." },
+    { tema: "Months & Seasons", img: "🌷🦋", imgLabel: "Spring", optImgs: ["🌷", "⛄", "🍂", "🏖️"], q: "In which season do flowers bloom?", opts: ["Spring", "Winter", "Autumn", "Summer"], ans: 0, exp: "Spring significa Primavera." },
+    { tema: "Months & Seasons", img: "🏖️🍦", imgLabel: "Summer", optImgs: ["🏖️", "⛄", "🌧️", "🧣"], q: "Which season is very hot and sunny for the beach?", opts: ["Summer", "Winter", "Rainy", "Cold"], ans: 0, exp: "Summer significa Verano." },
+    { tema: "Months & Seasons", img: "⛄❄️", imgLabel: "Winter", optImgs: ["⛄", "🏖️", "🌷", "☀️"], q: "Which season is very cold and snowy in some countries?", opts: ["Winter", "Summer", "Spring", "Hot"], ans: 0, exp: "Winter significa Invierno." },
+
+    // --- TEMA 3: PROFESIONES Y MEDIOS DE TRANSPORTE (16 preguntas) ---
+    { tema: "Jobs & Transportation", img: "👩‍⚕️🏥", imgLabel: "Doctor", optImgs: ["👩‍⚕️", "👨‍🚒", "👨‍🍳", "👮"], q: "Who helps sick people in a hospital?", opts: ["Doctor", "Firefighter", "Chef", "Police officer"], ans: 0, exp: "Doctor significa Médico/Doctora." },
+    { tema: "Jobs & Transportation", img: "👨‍🚒🚒", imgLabel: "Firefighter", optImgs: ["👨‍🚒", "👩‍🏫", "👨‍🌾", "✈️"], q: "Who puts out fires and drives a red truck?", opts: ["Firefighter", "Teacher", "Farmer", "Pilot"], ans: 0, exp: "Firefighter significa Bombero." },
+    { tema: "Jobs & Transportation", img: "👮🚓", imgLabel: "Police officer", optImgs: ["👮", "👨‍🍳", "👩‍⚕️", "🎨"], q: "Who protects the city and directs traffic?", opts: ["Police officer", "Chef", "Nurse", "Artist"], ans: 0, exp: "Police officer es Oficial de policía." },
+    { tema: "Jobs & Transportation", img: "👨‍🍳🍳", imgLabel: "Chef", optImgs: ["👨‍🍳", "👨‍🔧", "👩‍🚀", "👷"], q: "Who cooks delicious food in a restaurant?", opts: ["Chef", "Mechanic", "Astronaut", "Builder"], ans: 0, exp: "Chef significa Cocinero/Chef." },
+    { tema: "Jobs & Transportation", img: "👨‍🌾🚜", imgLabel: "Farmer", optImgs: ["👨‍🌾", "👨‍✈️", "👩‍⚕️", "👮"], q: "Who grows vegetables and takes care of cows?", opts: ["Farmer", "Pilot", "Doctor", "Police"], ans: 0, exp: "Farmer significa Granjero/Agricultor." },
+    { tema: "Jobs & Transportation", img: "👨‍✈️✈️", imgLabel: "Pilot", optImgs: ["👨‍✈️", "🚢", "🚂", "🚲"], q: "Who flies an airplane in the sky?", opts: ["Pilot", "Captain", "Driver", "Cyclist"], ans: 0, exp: "Pilot significa Piloto." },
+    { tema: "Jobs & Transportation", img: "🦷👩‍⚕️", imgLabel: "Dentist", optImgs: ["🦷", "👁️", "🦶", "💇"], q: "Who checks and cleans your teeth?", opts: ["Dentist", "Optometrist", "Podiatrist", "Barber"], ans: 0, exp: "Dentist significa Dentista." },
+    { tema: "Jobs & Transportation", img: "👩‍🚀🚀", imgLabel: "Astronaut", optImgs: ["👩‍🚀", "👨‍🍳", "👩‍🏫", "👨‍🌾"], q: "Who travels to space in a rocket?", opts: ["Astronaut", "Chef", "Teacher", "Farmer"], ans: 0, exp: "Astronaut significa Astronauta." },
+    { tema: "Jobs & Transportation", img: "🚌🏫", imgLabel: "Bus", optImgs: ["🚌", "✈️", "🚢", "🚲"], q: "Many students go to school on a yellow _____.", opts: ["bus", "airplane", "ship", "bicycle"], ans: 0, exp: "Bus significa autobús." },
+    { tema: "Jobs & Transportation", img: "✈️☁️", imgLabel: "Airplane", optImgs: ["✈️", "🚗", "🚂", "⛵"], q: "Which transport flies high in the sky?", opts: ["Airplane", "Car", "Train", "Boat"], ans: 0, exp: "Airplane significa avión." },
+    { tema: "Jobs & Transportation", img: "🚢🌊", imgLabel: "Ship / Boat", optImgs: ["🚢", "🚌", "🚲", "🚁"], q: "Which transport travels across the ocean?", opts: ["Ship", "Bus", "Bicycle", "Helicopter"], ans: 0, exp: "Ship es barco grande y Boat es bote." },
+    { tema: "Jobs & Transportation", img: "🚂🛤️", imgLabel: "Train", optImgs: ["🚂", "✈️", "⛵", "🏍️"], q: "Which long transport travels on railway tracks?", opts: ["Train", "Airplane", "Sailboat", "Motorcycle"], ans: 0, exp: "Train significa tren." },
+    { tema: "Jobs & Transportation", img: "🚲🌿", imgLabel: "Bicycle", optImgs: ["🚲", "🚗", "🚌", "🚀"], q: "Which transport has two wheels and pedals?", opts: ["Bicycle", "Car", "Bus", "Rocket"], ans: 0, exp: "Bicycle significa bicicleta." },
+    { tema: "Jobs & Transportation", img: "🚁💨", imgLabel: "Helicopter", optImgs: ["🚁", "🚢", "🚂", "🚗"], q: "Which flying transport has spinning blades on top?", opts: ["Helicopter", "Ship", "Train", "Car"], ans: 0, exp: "Helicopter significa helicóptero." },
+    { tema: "Jobs & Transportation", img: "🚑🚨", imgLabel: "Ambulance", optImgs: ["🚑", "🚒", "🚓", "🚕"], q: "Which vehicle takes sick people fast to the hospital?", opts: ["Ambulance", "Fire truck", "Police car", "Taxi"], ans: 0, exp: "Ambulance significa ambulancia." },
+    { tema: "Jobs & Transportation", img: "🚕💛", imgLabel: "Taxi", optImgs: ["🚕", "🚂", "✈️", "🚢"], q: "A yellow city car that takes passengers for a fare:", opts: ["Taxi", "Train", "Plane", "Ship"], ans: 0, exp: "Taxi significa taxi." },
+
+    // --- TEMA 4: ALIMENTOS Y BEBIDAS (MEALS) (12 preguntas) ---
+    { tema: "Meals & Drinks", img: "🌅🥞", imgLabel: "Breakfast", optImgs: ["🌅", "🌙", "🕛", "⭐"], q: "The first meal of the day in the morning is...", opts: ["Breakfast", "Dinner", "Lunch", "Midnight snack"], ans: 0, exp: "Breakfast significa desayuno." },
+    { tema: "Meals & Drinks", img: "🕛🍲", imgLabel: "Lunch", optImgs: ["🕛", "🌅", "🌙", "🛌"], q: "The meal we eat at noon (12:00 PM) is...", opts: ["Lunch", "Breakfast", "Dinner", "Sleep"], ans: 0, exp: "Lunch significa almuerzo." },
+    { tema: "Meals & Drinks", img: "🌙🍽️", imgLabel: "Dinner", optImgs: ["🌙", "🌅", "🕛", "☀️"], q: "The meal we eat in the evening with family is...", opts: ["Dinner", "Breakfast", "Lunch", "Morning"], ans: 0, exp: "Dinner significa cena." },
+    { tema: "Meals & Drinks", img: "🍗🍚", imgLabel: "Chicken & Rice", optImgs: ["🍗", "🍦", "🍰", "🍬"], q: "A healthy lunch with meat and grains:", opts: ["Chicken and rice", "Ice cream", "Cake", "Candy"], ans: 0, exp: "Chicken and rice es pollo con arroz." },
+    { tema: "Meals & Drinks", img: "🥗🍅", imgLabel: "Salad", optImgs: ["🥗", "🍔", "🍟", "🍩"], q: "A fresh dish made with lettuce, tomato, and cucumber:", opts: ["Salad", "Burger", "Fries", "Donut"], ans: 0, exp: "Salad significa ensalada." },
+    { tema: "Meals & Drinks", img: "🧃🍊", imgLabel: "Orange juice", optImgs: ["🧃", "🍞", "🧀", "🥩"], q: "A sweet cold drink made from oranges:", opts: ["Orange juice", "Bread", "Cheese", "Meat"], ans: 0, exp: "Orange juice es jugo de naranja." },
+    { tema: "Meals & Drinks", img: "🥣🥄", imgLabel: "Soup", optImgs: ["🥣", "🍕", "🥪", "🍪"], q: "Hot liquid food you eat with a spoon:", opts: ["Soup", "Pizza", "Sandwich", "Cookie"], ans: 0, exp: "Soup significa sopa." },
+    { tema: "Meals & Drinks", img: "🥪🧀", imgLabel: "Sandwich", optImgs: ["🥪", "🍲", "🥛", "☕"], q: "Bread with ham and cheese inside:", opts: ["Sandwich", "Soup", "Milk", "Coffee"], ans: 0, exp: "Sandwich significa sánduche." },
+    { tema: "Meals & Drinks", img: "🐟🍋", imgLabel: "Fish", optImgs: ["🐟", "🍎", "🍌", "🥕"], q: "Food that comes from the ocean or river:", opts: ["Fish", "Apple", "Banana", "Carrot"], ans: 0, exp: "Fish significa pescado." },
+    { tema: "Meals & Drinks", img: "🍝🍅", imgLabel: "Pasta", optImgs: ["🍝", "🍉", "🍓", "🥛"], q: "Italian noodles with tomato sauce:", opts: ["Pasta", "Watermelon", "Strawberry", "Milk"], ans: 0, exp: "Pasta son fideos/espaguetis." },
+    { tema: "Meals & Drinks", img: "🥤💧", imgLabel: "Thirsty", optImgs: ["💧", "🍔", "🛌", "🏃"], q: "When you are thirsty, you want to drink _____.", opts: ["water", "burger", "sleep", "run"], ans: 0, exp: "Thirsty significa tener sed." },
+    { tema: "Meals & Drinks", img: "🍽️😋", imgLabel: "Hungry", optImgs: ["🍽️", "💧", "😴", "🥶"], q: "When you are hungry, you want to _____ food.", opts: ["eat", "drink", "sleep", "freeze"], ans: 0, exp: "Hungry significa tener hambre." },
+
+    // --- TEMA 5: PRONOMBRES, VERBO TO BE, THERE IS/ARE, CAN Y ADJETIVOS (35 preguntas) ---
+    { tema: "Grammar & Adjectives", img: "🙋‍♂️😊", imgLabel: "I am", optImgs: ["😊", "❌", "❌", "❌"], q: "Complete: 'I _____ a good student.'", opts: ["am", "is", "are", "be"], ans: 0, exp: "Con 'I' siempre usamos 'am' (I am)." },
+    { tema: "Grammar & Adjectives", img: "👧📚", imgLabel: "She is", optImgs: ["👧", "👦", "🐶", "👥"], q: "Complete: '_____ is my sister Maria.'", opts: ["She", "He", "We", "They"], ans: 0, exp: "Para una mujer/niña usamos 'She'." },
+    { tema: "Grammar & Adjectives", img: "👦⚽", imgLabel: "He is", optImgs: ["👦", "👧", "🐱", "👥"], q: "Complete: '_____ is my brother Carlos.'", opts: ["He", "She", "It", "We"], ans: 0, exp: "Para un hombre/niño usamos 'He'." },
+    { tema: "Grammar & Adjectives", img: "🐶🦴", imgLabel: "It is", optImgs: ["🐶", "👨", "👩", "👫"], q: "Complete: '_____ is a cute puppy.'", opts: ["It", "He", "She", "We"], ans: 0, exp: "Para un animal u objeto usamos 'It'." },
+    { tema: "Grammar & Adjectives", img: "👫🏫", imgLabel: "We are", optImgs: ["👫", "👤", "🐶", "🍎"], q: "Complete: 'My friend and I _____ in 3rd grade.'", opts: ["are", "is", "am", "be"], ans: 0, exp: "'My friend and I' equivale a 'We', que usa 'are'." },
+    { tema: "Grammar & Adjectives", img: "👨‍👩‍👧‍👦🏡", imgLabel: "They are", optImgs: ["👨‍👩‍👧‍👦", "👤", "🐱", "📘"], q: "Complete: 'They _____ happy at home.'", opts: ["are", "is", "am", "not"], ans: 0, exp: "Con 'They' (ellos) usamos 'are'." },
+    { tema: "Grammar & Adjectives", img: "🚫🐱", imgLabel: "Is not / Isn't", optImgs: ["🚫", "✅", "❓", "⭐"], q: "Negative: 'It _____ a dog; it is a cat!'", opts: ["isn't", "aren't", "am not", "are"], ans: 0, exp: "La negación de 'It is' es 'It isn't'." },
+    { tema: "Grammar & Adjectives", img: "🚫🍎🍎", imgLabel: "Are not / Aren't", optImgs: ["🚫", "✅", "1️⃣", "❓"], q: "Negative: 'They _____ apples; they are oranges.'", opts: ["aren't", "isn't", "am not", "is"], ans: 0, exp: "La negación de 'They are' es 'They aren't'." },
+    { tema: "Grammar & Adjectives", img: "1️⃣🍎", imgLabel: "There is (1)", optImgs: ["1️⃣", "3️⃣", "5️⃣", "1️⃣0️⃣"], q: "Singular: '_____ ONE apple on the desk.'", opts: ["There is", "There are", "They is", "It are"], ans: 0, exp: "'There is' se usa cuando hay un solo objeto." },
+    { tema: "Grammar & Adjectives", img: "3️⃣📚📚📚", imgLabel: "There are (2+)", optImgs: ["3️⃣", "1️⃣", "0️⃣", "❓"], q: "Plural: '_____ THREE books in my bag.'", opts: ["There are", "There is", "He is", "It is"], ans: 0, exp: "'There are' se usa cuando hay dos o más objetos." },
+    { tema: "Grammar & Adjectives", img: "1️⃣🐶", imgLabel: "There is a dog", optImgs: ["🐶", "🐶🐶", "🐱🐱", "🐦🐦"], q: "'There _____ a small dog in the park.'", opts: ["is", "are", "am", "be"], ans: 0, exp: "Como es un perro (singular), usamos 'There is'." },
+    { tema: "Grammar & Adjectives", img: "5️⃣⭐⭐⭐⭐⭐", imgLabel: "There are 5 stars", optImgs: ["⭐⭐⭐⭐⭐", "⭐", "🌙", "☀️"], q: "'There _____ five stars in the sky.'", opts: ["are", "is", "am", "a"], ans: 0, exp: "Cinco estrellas es plural: 'There are'." },
+    { tema: "Grammar & Adjectives", img: "🐦☁️", imgLabel: "Can fly", optImgs: ["🐦", "🐘", "🐢", "🐟"], q: "A bird _____ fly high in the sky.", opts: ["can", "can't", "is", "are"], ans: 0, exp: "'Can' expresa habilidad: un pájaro puede volar." },
+    { tema: "Grammar & Adjectives", img: "🐟🏊", imgLabel: "Can swim", optImgs: ["🐟", "🐦", "🐱", "🐵"], q: "A fish _____ swim very fast in water.", opts: ["can", "can't", "am", "has"], ans: 0, exp: "Un pez puede nadar: 'can swim'." },
+    { tema: "Grammar & Adjectives", img: "🐘🚫✈️", imgLabel: "Can't fly", optImgs: ["🚫", "✅", "⭐", "🎈"], q: "An elephant is very heavy. It _____ fly!", opts: ["can't", "can", "is", "are"], ans: 0, exp: "'Can't' significa no puede." },
+    { tema: "Grammar & Adjectives", img: "🐢🚫🏃", imgLabel: "Can't run fast", optImgs: ["🐢", "🐆", "🐎", "🐇"], q: "A turtle is slow. It _____ run fast.", opts: ["can't", "can", "are", "am"], ans: 0, exp: "Una tortuga no puede correr rápido (can't)." },
+    { tema: "Grammar & Adjectives", img: "🏊‍♂️🏆", imgLabel: "I can swim", optImgs: ["🏊‍♂️", "🚫", "❌", "❓"], q: "Complete: 'Yes, I _____ swim!'", opts: ["can", "am", "is", "have"], ans: 0, exp: "'I can swim' significa Yo puedo nadar." },
+    { tema: "Grammar & Adjectives", img: "🐘🐜", imgLabel: "Big vs Small", optImgs: ["🐘", "🐜", "🐭", "🐞"], q: "An elephant is very _____, not small.", opts: ["big", "small", "short", "thin"], ans: 0, exp: "Big significa grande." },
+    { tema: "Grammar & Adjectives", img: "🐜🔍", imgLabel: "Small", optImgs: ["🐜", "🐘", "🐋", "🦒"], q: "An ant is tiny and _____.", opts: ["small", "big", "huge", "tall"], ans: 0, exp: "Small significa pequeño." },
+    { tema: "Grammar & Adjectives", img: "🦒🌳", imgLabel: "Tall", optImgs: ["🦒", "🐢", "🐸", "🐛"], q: "A giraffe has a long neck; it is very _____.", opts: ["tall", "short", "small", "slow"], ans: 0, exp: "Tall significa alto." },
+    { tema: "Grammar & Adjectives", img: "🐛📏", imgLabel: "Short", optImgs: ["🐛", "🦒", "🏢", "🌴"], q: "The opposite of tall is _____.", opts: ["short", "tall", "big", "fast"], ans: 0, exp: "Short significa bajo o corto." },
+    { tema: "Grammar & Adjectives", img: "🐆💨", imgLabel: "Fast", optImgs: ["🐆", "🐢", "🐌", "🦥"], q: "A cheetah runs very _____!", opts: ["fast", "slow", "short", "small"], ans: 0, exp: "Fast significa rápido." },
+    { tema: "Grammar & Adjectives", img: "🐌🌿", imgLabel: "Slow", optImgs: ["🐌", "🐆", "🚀", "🏎️"], q: "A snail moves very _____.", opts: ["slow", "fast", "tall", "big"], ans: 0, exp: "Slow significa lento." },
+    { tema: "Grammar & Adjectives", img: "❓🐦", imgLabel: "Can a bird fly?", optImgs: ["✅", "❌", "❓", "🚫"], q: "Can a bird fly? 'Yes, it _____.'", opts: ["can", "can't", "is", "are"], ans: 0, exp: "Respuesta corta afirmativa: 'Yes, it can.'" },
+    { tema: "Grammar & Adjectives", img: "❓🐧", imgLabel: "Can a penguin fly?", optImgs: ["❌", "✅", "⭐", "🎈"], q: "Can a penguin fly? 'No, it _____.'", opts: ["can't", "can", "isn't", "aren't"], ans: 0, exp: "Los pingüinos nadan, no vuelan: 'No, it can't.'" },
+    { tema: "Grammar & Adjectives", img: "👧🎨", imgLabel: "She can draw", optImgs: ["🎨", "🚫", "❌", "❓"], q: "Maria loves art. She _____ draw beautiful pictures.", opts: ["can", "is", "are", "am"], ans: 0, exp: "Habilidad: 'She can draw'." },
+    { tema: "Grammar & Adjectives", img: "👦🎸", imgLabel: "He can play guitar", optImgs: ["🎸", "🚫", "❌", "❓"], q: "Carlos is a musician. He _____ play the guitar.", opts: ["can", "am", "are", "has"], ans: 0, exp: "Habilidad: 'He can play'." },
+    { tema: "Grammar & Adjectives", img: "🏫👦👧", imgLabel: "You are", optImgs: ["👦", "🐶", "🍎", "🚗"], q: "Complete: 'You _____ my best friend.'", opts: ["are", "is", "am", "be"], ans: 0, exp: "Con 'You' usamos 'are'." },
+    { tema: "Grammar & Adjectives", img: "🌳🐦🐦", imgLabel: "There are birds", optImgs: ["🐦🐦", "🐦", "🐘", "🦁"], q: "'There _____ two birds in the tree.'", opts: ["are", "is", "am", "a"], ans: 0, exp: "Dos pájaros es plural: 'There are'." },
+    { tema: "Grammar & Adjectives", img: "🏫👩‍🏫", imgLabel: "There is a teacher", optImgs: ["👩‍🏫", "👧👧", "👦👦", "📚📚"], q: "'There _____ one teacher in the classroom.'", opts: ["is", "are", "am", "be"], ans: 0, exp: "Una profesora es singular: 'There is'." },
+    { tema: "Grammar & Adjectives", img: "🐋🌊", imgLabel: "Big whale", optImgs: ["🐋", "🐜", "🐝", "🦟"], q: "A blue whale is a _____ ocean animal.", opts: ["big", "small", "short", "tiny"], ans: 0, exp: "La ballena azul es enorme (big)." },
+    { tema: "Grammar & Adjectives", img: "🚀🌌", imgLabel: "Fast rocket", optImgs: ["🚀", "🐌", "🐢", "🦥"], q: "A space rocket is super _____.", opts: ["fast", "slow", "short", "small"], ans: 0, exp: "Un cohete es muy rápido (fast)." },
+    { tema: "Grammar & Adjectives", img: "👩‍⚕️😊", imgLabel: "Is she a doctor?", optImgs: ["👩‍⚕️", "👨‍🚒", "👨‍🍳", "👮"], q: "Look at the picture. 'Yes, _____ is a doctor.'", opts: ["she", "he", "it", "they"], ans: 0, exp: "Es una mujer doctora: 'she'." },
+    { tema: "Grammar & Adjectives", img: "👨‍🚒🔥", imgLabel: "Is he a firefighter?", optImgs: ["👨‍🚒", "👩‍⚕️", "👩‍🏫", "👧"], q: "Look at the picture. 'Yes, _____ is a firefighter.'", opts: ["he", "she", "it", "we"], ans: 0, exp: "Es un hombre bombero: 'he'." },
+    { tema: "Grammar & Adjectives", img: "🍎🍌🍊", imgLabel: "Fruits", optImgs: ["🍎🍌", "🚗🚌", "👕👖", "✏️📘"], q: "'There _____ many fruits in the basket.'", opts: ["are", "is", "am", "be"], ans: 0, exp: "Muchas frutas es plural: 'There are'." }
   ],
-  "4.º Grado": [
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___.",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now.",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table.",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet?",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well?",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___.",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now.",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table.",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet?",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well?",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___. (Practice 2)",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now. (Practice 2)",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table. (Practice 2)",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet? (Practice 2)",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well? (Practice 2)",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___. (Practice 3)",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now. (Practice 3)",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table. (Practice 3)",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet? (Practice 3)",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well? (Practice 3)",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___. (Practice 4)",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now. (Practice 4)",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table. (Practice 4)",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet? (Practice 4)",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well? (Practice 4)",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___. (Practice 5)",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now. (Practice 5)",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table. (Practice 5)",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet? (Practice 5)",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well? (Practice 5)",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___. (Practice 6)",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now. (Practice 6)",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table. (Practice 6)",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet? (Practice 6)",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well? (Practice 6)",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___. (Practice 7)",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now. (Practice 7)",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table. (Practice 7)",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet? (Practice 7)",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well? (Practice 7)",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___. (Practice 8)",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now. (Practice 8)",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table. (Practice 8)",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet? (Practice 8)",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well? (Practice 8)",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Can / Can't",
-      "pregunta": "Birds ___ fly, but dogs ___. (Practice 9)",
-      "traduccion": "Las aves pueden volar, pero los perros no.",
-      "respuesta": "can / can't",
-      "opciones": [
-        "can / can't",
-        "can't / can",
-        "is / isn't",
-        "do / don't"
-      ],
-      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Continuous",
-      "pregunta": "Look! She ___ playing soccer now. (Practice 9)",
-      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "am",
-        "do"
-      ],
-      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Prepositions",
-      "pregunta": "The book is ___ the table. (Practice 9)",
-      "traduccion": "El libro está sobre la mesa.",
-      "respuesta": "on",
-      "opciones": [
-        "on",
-        "in",
-        "under",
-        "at"
-      ],
-      "explicacion": "'On' indica encima de una superficie."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Clothes • Ropa",
-      "pregunta": "What do you wear on your feet? (Practice 9)",
-      "traduccion": "¿Qué usas en tus pies?",
-      "respuesta": "Shoes",
-      "opciones": [
-        "Shoes",
-        "Hat",
-        "Shirt",
-        "Gloves"
-      ],
-      "explicacion": "'Shoes' significa zapatos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What can you do very well? (Practice 9)",
-      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
-      "respuesta": "I can play soccer and draw.",
-      "opciones": [
-        "I can play soccer and draw.",
-        "I am wearing jeans.",
-        "It is sunny today.",
-        "They are my shoes."
-      ],
-      "explicacion": "'I can...' expresa habilidades."
-    }
+
+  grado4: [
+    // --- TEMA 1: NÚMEROS HASTA EL 100 Y LA HORA (O'CLOCK / HALF PAST) (20 preguntas) ---
+    { tema: "Numbers 100 & Time", img: "6️⃣0️⃣⏱️", imgLabel: "Sixty", optImgs: ["6️⃣0️⃣", "1️⃣6️⃣", "6️⃣", "7️⃣0️⃣"], q: "How many minutes are in one hour?", opts: ["Sixty", "Sixteen", "Six", "Seventy"], ans: 0, exp: "Una hora tiene 60 minutos (Sixty)." },
+    { tema: "Numbers 100 & Time", img: "7️⃣0️⃣🎯", imgLabel: "Seventy", optImgs: ["7️⃣0️⃣", "1️⃣7️⃣", "7️⃣", "8️⃣0️⃣"], q: "60 + 10 = ?", opts: ["Seventy", "Seventeen", "Seven", "Eighty"], ans: 0, exp: "60 + 10 es 70 (Seventy)." },
+    { tema: "Numbers 100 & Time", img: "8️⃣0️⃣🎈", imgLabel: "Eighty", optImgs: ["8️⃣0️⃣", "1️⃣8️⃣", "8️⃣", "9️⃣0️⃣"], q: "40 + 40 = ?", opts: ["Eighty", "Eighteen", "Eight", "Ninety"], ans: 0, exp: "40 + 40 es 80 (Eighty)." },
+    { tema: "Numbers 100 & Time", img: "9️⃣0️⃣🌟", imgLabel: "Ninety", optImgs: ["9️⃣0️⃣", "1️⃣9️⃣", "9️⃣", "1️⃣0️⃣0️⃣"], q: "What number comes before one hundred?", opts: ["Ninety-nine", "Nineteen", "Ninety", "Eighty-nine"], ans: 0, exp: "Antes de 100 está 99 (Ninety-nine)." },
+    { tema: "Numbers 100 & Time", img: "💯🏆", imgLabel: "One hundred", optImgs: ["💯", "1️⃣0️⃣", "5️⃣0️⃣", "2️⃣0️⃣"], q: "50 + 50 = ?", opts: ["One hundred", "Ten", "Fifty", "Twenty"], ans: 0, exp: "50 + 50 es 100 (One hundred)." },
+    { tema: "Numbers 100 & Time", img: "🔢6️⃣4️⃣", imgLabel: "Sixty-four", optImgs: ["6️⃣4️⃣", "4️⃣6️⃣", "1️⃣6️⃣", "7️⃣4️⃣"], q: "How do you write 64 in English?", opts: ["Sixty-four", "Forty-six", "Sixteen", "Seventy-four"], ans: 0, exp: "64 se escribe Sixty-four." },
+    { tema: "Numbers 100 & Time", img: "🔢7️⃣8️⃣", imgLabel: "Seventy-eight", optImgs: ["7️⃣8️⃣", "8️⃣7️⃣", "1️⃣7️⃣", "6️⃣8️⃣"], q: "How do you write 78 in English?", opts: ["Seventy-eight", "Eighty-seven", "Seventeen", "Sixty-eight"], ans: 0, exp: "78 se escribe Seventy-eight." },
+    { tema: "Numbers 100 & Time", img: "🔢8️⃣5️⃣", imgLabel: "Eighty-five", optImgs: ["8️⃣5️⃣", "5️⃣8️⃣", "1️⃣8️⃣", "9️⃣5️⃣"], q: "80 + 5 = ?", opts: ["Eighty-five", "Fifty-eight", "Eighteen", "Ninety-five"], ans: 0, exp: "80 + 5 es 85 (Eighty-five)." },
+    { tema: "Numbers 100 & Time", img: "🔢9️⃣2️⃣", imgLabel: "Ninety-two", optImgs: ["9️⃣2️⃣", "2️⃣9️⃣", "1️⃣9️⃣", "7️⃣2️⃣"], q: "90 + 2 = ?", opts: ["Ninety-two", "Twenty-nine", "Nineteen", "Seventy-two"], ans: 0, exp: "90 + 2 es 92 (Ninety-two)." },
+    { tema: "Numbers 100 & Time", img: "🕖7:00", imgLabel: "Seven o'clock", optImgs: ["🕖", "🕢", "🕗", "🕕"], q: "What time is 7:00?", opts: ["Seven o'clock", "Half past seven", "Eight o'clock", "Six o'clock"], ans: 0, exp: "Las horas exactas llevan 'o'clock': Seven o'clock." },
+    { tema: "Numbers 100 & Time", img: "🕒3:00", imgLabel: "Three o'clock", optImgs: ["🕒", "🕞", "🕓", "🕑"], q: "What time is 3:00?", opts: ["Three o'clock", "Half past three", "Four o'clock", "Two o'clock"], ans: 0, exp: "3:00 se dice Three o'clock." },
+    { tema: "Numbers 100 & Time", img: "🕛12:00", imgLabel: "Twelve o'clock", optImgs: ["🕛", "🕧", "🕐", "🕚"], q: "What time is 12:00?", opts: ["Twelve o'clock", "Half past twelve", "One o'clock", "Eleven o'clock"], ans: 0, exp: "12:00 se dice Twelve o'clock." },
+    { tema: "Numbers 100 & Time", img: "🕢7:30", imgLabel: "Half past seven", optImgs: ["🕢", "🕖", "🕣", "🕡"], q: "What time is 7:30?", opts: ["Half past seven", "Seven o'clock", "Eight o'clock", "Half past six"], ans: 0, exp: "Y media (:30) se dice 'Half past...': Half past seven." },
+    { tema: "Numbers 100 & Time", img: "🕟4:30", imgLabel: "Half past four", optImgs: ["🕟", "🕓", "🕠", "🕞"], q: "What time is 4:30?", opts: ["Half past four", "Four o'clock", "Five o'clock", "Half past three"], ans: 0, exp: "4:30 es Half past four." },
+    { tema: "Numbers 100 & Time", img: "🕤9:30", imgLabel: "Half past nine", optImgs: ["🕤", "🕘", "🕥", "🕣"], q: "What time is 9:30?", opts: ["Half past nine", "Nine o'clock", "Ten o'clock", "Half past eight"], ans: 0, exp: "9:30 es Half past nine." },
+    { tema: "Numbers 100 & Time", img: "🕐1:00", imgLabel: "One o'clock", optImgs: ["🕐", "🕜", "🕑", "🕛"], q: "What time is 1:00?", opts: ["One o'clock", "Half past one", "Two o'clock", "Twelve o'clock"], ans: 0, exp: "1:00 es One o'clock." },
+    { tema: "Numbers 100 & Time", img: "🕡6:30", imgLabel: "Half past six", optImgs: ["🕡", "🕕", "🕢", "🕠"], q: "What time is 6:30?", opts: ["Half past six", "Six o'clock", "Seven o'clock", "Five o'clock"], ans: 0, exp: "6:30 es Half past six." },
+    { tema: "Numbers 100 & Time", img: "🕙10:00", imgLabel: "Ten o'clock", optImgs: ["🕙", "🕥", "🕚", "🕘"], q: "What time is 10:00?", opts: ["Ten o'clock", "Half past ten", "Eleven o'clock", "Nine o'clock"], ans: 0, exp: "10:00 es Ten o'clock." },
+    { tema: "Numbers 100 & Time", img: "🕝2:30", imgLabel: "Half past two", optImgs: ["🕝", "🕑", "🕞", "🕜"], q: "What time is 2:30?", opts: ["Half past two", "Two o'clock", "Three o'clock", "One o'clock"], ans: 0, exp: "2:30 es Half past two." },
+    { tema: "Numbers 100 & Time", img: "🕔5:00", imgLabel: "Five o'clock", optImgs: ["🕔", "🕠", "🕕", "🕓"], q: "What time is 5:00?", opts: ["Five o'clock", "Half past five", "Six o'clock", "Four o'clock"], ans: 0, exp: "5:00 es Five o'clock." },
+
+    // --- TEMA 2: RUTINAS DIARIAS Y PRESENT SIMPLE (-S DE 3RA PERSONA) (20 preguntas) ---
+    { tema: "Daily Routines & Simple", img: "⏰🛌", imgLabel: "Wake up", optImgs: ["⏰", "😴", "🍽️", "🛁"], q: "I _____ at 6:30 in the morning.", opts: ["wake up", "go to bed", "eat dinner", "sleep"], ans: 0, exp: "Wake up significa despertarse." },
+    { tema: "Daily Routines & Simple", img: "🪥🦷", imgLabel: "Brush my teeth", optImgs: ["🪥", "🪮", "👟", "🎒"], q: "After breakfast, I _____ my teeth.", opts: ["brush", "comb", "wash", "wear"], ans: 0, exp: "Brush my teeth es cepillarme los dientes." },
+    { tema: "Daily Routines & Simple", img: "🚿🧼", imgLabel: "Take a shower", optImgs: ["🚿", "📖", "⚽", "🍳"], q: "Every morning, I take a _____.", opts: ["shower", "book", "ball", "breakfast"], ans: 0, exp: "Take a shower significa ducharse." },
+    { tema: "Daily Routines & Simple", img: "🏫🎒", imgLabel: "Go to school", optImgs: ["🏫", "🛌", "🌙", "📺"], q: "At 7:30 AM, children _____ to school.", opts: ["go", "goes", "going", "went"], ans: 0, exp: "Con 'children' (plural) el verbo va sin -s: 'go'." },
+    { tema: "Daily Routines & Simple", img: "📝📚", imgLabel: "Do homework", optImgs: ["📝", "🛌", "🎮", "🍕"], q: "In the afternoon, I _____ my homework.", opts: ["do", "does", "am", "is"], ans: 0, exp: "Con 'I' usamos 'do': I do my homework." },
+    { tema: "Daily Routines & Simple", img: "😴🌙", imgLabel: "Go to bed", optImgs: ["😴", "🌅", "🏫", "🏃"], q: "At 9:00 PM, I _____ to bed.", opts: ["go", "goes", "going", "am"], ans: 0, exp: "Go to bed significa irse a dormir." },
+    { tema: "Daily Routines & Simple", img: "👧⚽", imgLabel: "She plays", optImgs: ["⚽", "🚫", "❌", "❓"], q: "Present Simple (3rd person): 'She _____ soccer on Saturdays.'", opts: ["plays", "play", "playing", "is play"], ans: 0, exp: "Con He/She/It en Present Simple agregamos -s: 'plays'." },
+    { tema: "Daily Routines & Simple", img: "👦📖", imgLabel: "He reads", optImgs: ["📖", "🚫", "❌", "❓"], q: "Present Simple: 'He _____ a book every night.'", opts: ["reads", "read", "reading", "to read"], ans: 0, exp: "Con 'He' agregamos -s: 'reads'." },
+    { tema: "Daily Routines & Simple", img: "🐶🥩", imgLabel: "It eats", optImgs: ["🥩", "🚫", "❌", "❓"], q: "Present Simple: 'My dog _____ twice a day.'", opts: ["eats", "eat", "eating", "are eat"], ans: 0, exp: "My dog = It, por eso lleva -s: 'eats'." },
+    { tema: "Daily Routines & Simple", img: "👩🏫", imgLabel: "She goes", optImgs: ["🏫", "🚫", "❌", "❓"], q: "Present Simple: 'My sister _____ to school by bus.'", opts: ["goes", "go", "going", "gos"], ans: 0, exp: "El verbo 'go' con He/She/It cambia a 'goes'." },
+    { tema: "Daily Routines & Simple", img: "👦📺", imgLabel: "He watches", optImgs: ["📺", "🚫", "❌", "❓"], q: "Present Simple: 'Carlos _____ TV after homework.'", opts: ["watches", "watch", "watching", "watchs"], ans: 0, exp: "Verbos terminados en -ch agregan -es: 'watches'." },
+    { tema: "Daily Routines & Simple", img: "👧🪥", imgLabel: "She brushes", optImgs: ["🪥", "🚫", "❌", "❓"], q: "Present Simple: 'Ana _____ her teeth every morning.'", opts: ["brushes", "brush", "brushing", "brushs"], ans: 0, exp: "Verbos terminados en -sh agregan -es: 'brushes'." },
+    { tema: "Daily Routines & Simple", img: "👦📝", imgLabel: "He does", optImgs: ["📝", "🚫", "❌", "❓"], q: "Present Simple: 'Pedro _____ his homework at 4:00.'", opts: ["does", "do", "doing", "dos"], ans: 0, exp: "El verbo 'do' con He/She/It es 'does'." },
+    { tema: "Daily Routines & Simple", img: "🥞☕", imgLabel: "Have breakfast", optImgs: ["🥞", "🌙", "🛌", "👟"], q: "I _____ breakfast at 7:00 AM.", opts: ["have", "has", "having", "am"], ans: 0, exp: "Con 'I' usamos 'have breakfast'." },
+    { tema: "Daily Routines & Simple", img: "👧🥣", imgLabel: "She has lunch", optImgs: ["🥣", "🚫", "❌", "❓"], q: "Present Simple: 'Sofia _____ lunch at 1:00 PM.'", opts: ["has", "have", "having", "is"], ans: 0, exp: "Con 'She' usamos 'has lunch'." },
+    { tema: "Daily Routines & Simple", img: "👕👖", imgLabel: "Get dressed", optImgs: ["👕", "🚿", "😴", "🍽️"], q: "After taking a shower, I get _____.", opts: ["dressed", "sleep", "eat", "swim"], ans: 0, exp: "Get dressed significa vestirse." },
+    { tema: "Daily Routines & Simple", img: "🧼🖐️", imgLabel: "Wash my hands", optImgs: ["🧼", "👟", "📘", "⚽"], q: "Before eating, I _____ my hands.", opts: ["wash", "washes", "washing", "am"], ans: 0, exp: "Wash my hands es lavarme las manos." },
+    { tema: "Daily Routines & Simple", img: "👦👧🏫", imgLabel: "They study", optImgs: ["📚", "🚫", "❌", "❓"], q: "Present Simple: 'They _____ English every day.'", opts: ["study", "studies", "studying", "is study"], ans: 0, exp: "Con 'They' (plural) el verbo no lleva -s: 'study'." },
+    { tema: "Daily Routines & Simple", img: "👨💼🚗", imgLabel: "He works", optImgs: ["💼", "🚫", "❌", "❓"], q: "Present Simple: 'My dad _____ in a hospital.'", opts: ["works", "work", "working", "are work"], ans: 0, exp: "My dad = He -> 'works'." },
+    { tema: "Daily Routines & Simple", img: "👩🍳🍲", imgLabel: "She cooks", optImgs: ["🍲", "🚫", "❌", "❓"], q: "Present Simple: 'My mom _____ delicious soup.'", opts: ["cooks", "cook", "cooking", "are cook"], ans: 0, exp: "My mom = She -> 'cooks'." },
+
+    // --- TEMA 3: LUGARES DE LA CIUDAD, DEPORTES Y PASATIEMPOS (18 preguntas) ---
+    { tema: "City Places & Hobbies", img: "🏞️🛝", imgLabel: "Park", optImgs: ["🏞️", "🏥", "🏦", "🏫"], q: "Where do children play on swings and slides?", opts: ["Park", "Hospital", "Bank", "School"], ans: 0, exp: "Park significa Parque." },
+    { tema: "City Places & Hobbies", img: "🏥🚑", imgLabel: "Hospital", optImgs: ["🏥", "🏞️", "🛒", "🎬"], q: "Where do doctors take care of sick people?", opts: ["Hospital", "Park", "Supermarket", "Cinema"], ans: 0, exp: "Hospital significa Hospital." },
+    { tema: "City Places & Hobbies", img: "🏦💰", imgLabel: "Bank", optImgs: ["🏦", "🏫", "🏞️", "📚"], q: "Where do people save or get money?", opts: ["Bank", "School", "Park", "Library"], ans: 0, exp: "Bank significa Banco." },
+    { tema: "City Places & Hobbies", img: "🏫🎒", imgLabel: "School", optImgs: ["🏫", "🏥", "🏦", "🛒"], q: "Where do students go to learn with teachers?", opts: ["School", "Hospital", "Bank", "Supermarket"], ans: 0, exp: "School significa Escuela." },
+    { tema: "City Places & Hobbies", img: "🛒🍎", imgLabel: "Supermarket", optImgs: ["🛒", "🏦", "🏥", "🏞️"], q: "Where do families buy food, fruits, and milk?", opts: ["Supermarket", "Bank", "Hospital", "Park"], ans: 0, exp: "Supermarket significa Supermercado." },
+    { tema: "City Places & Hobbies", img: "📚🤫", imgLabel: "Library", optImgs: ["📚", "⚽", "🏊", "🎬"], q: "Where can you read and borrow many books quietly?", opts: ["Library", "Stadium", "Pool", "Cinema"], ans: 0, exp: "Library significa Biblioteca." },
+    { tema: "City Places & Hobbies", img: "🎬🍿", imgLabel: "Cinema", optImgs: ["🎬", "🏥", "🏦", "🏫"], q: "Where do people watch movies and eat popcorn?", opts: ["Cinema", "Hospital", "Bank", "School"], ans: 0, exp: "Cinema significa Cine." },
+    { tema: "City Places & Hobbies", img: "🍽️👨‍🍳", imgLabel: "Restaurant", optImgs: ["🍽️", "🏦", "📚", "🏞️"], q: "Where do families go out to eat dinner?", opts: ["Restaurant", "Bank", "Library", "Park"], ans: 0, exp: "Restaurant significa Restaurante." },
+    { tema: "City Places & Hobbies", img: "⚽🥅", imgLabel: "Soccer / Football", optImgs: ["⚽", "🏀", "🏊", "🚴"], q: "A sport where you kick a ball into a goal:", opts: ["Soccer", "Basketball", "Swimming", "Cycling"], ans: 0, exp: "Soccer es Fútbol." },
+    { tema: "City Places & Hobbies", img: "🏀⛹️", imgLabel: "Basketball", optImgs: ["🏀", "⚽", "🎾", "🏊"], q: "A sport where you bounce and throw a ball into a hoop:", opts: ["Basketball", "Soccer", "Tennis", "Swimming"], ans: 0, exp: "Basketball es Baloncesto." },
+    { tema: "City Places & Hobbies", img: "🏊‍♂️💦", imgLabel: "Swimming", optImgs: ["🏊‍♂️", "🚴", "🎨", "🎸"], q: "A water sport you practice in a pool:", opts: ["Swimming", "Cycling", "Painting", "Playing guitar"], ans: 0, exp: "Swimming significa Natación." },
+    { tema: "City Places & Hobbies", img: "🚴‍♀️🏞️", imgLabel: "Cycling", optImgs: ["🚴‍♀️", "🏊", "⚽", "🏀"], q: "Riding a bicycle as a sport or hobby is called...", opts: ["Cycling", "Swimming", "Soccer", "Basketball"], ans: 0, exp: "Cycling es Ciclismo." },
+    { tema: "City Places & Hobbies", img: "🎨🖌️", imgLabel: "Painting / Drawing", optImgs: ["🎨", "⚽", "🏊", "🚴"], q: "A creative hobby using brushes and colors:", opts: ["Painting", "Soccer", "Swimming", "Cycling"], ans: 0, exp: "Painting significa Pintar." },
+    { tema: "City Places & Hobbies", img: "🎸🎶", imgLabel: "Playing music", optImgs: ["🎸", "🏀", "🏊", "📖"], q: "Playing the guitar or piano is a musical _____.", opts: ["hobby", "hospital", "bank", "animal"], ans: 0, exp: "Hobby significa pasatiempo." },
+    { tema: "City Places & Hobbies", img: "📖🛋️", imgLabel: "Reading", optImgs: ["📖", "⚽", "🏊", "🚴"], q: "Enjoying stories in books is called _____.", opts: ["reading", "swimming", "cycling", "running"], ans: 0, exp: "Reading significa lectura." },
+    { tema: "City Places & Hobbies", img: "🎾🏸", imgLabel: "Tennis", optImgs: ["🎾", "⚽", "🏀", "🏊"], q: "A sport played with a racket and a small yellow ball:", opts: ["Tennis", "Soccer", "Basketball", "Swimming"], ans: 0, exp: "Tennis significa Tenis." },
+    { tema: "City Places & Hobbies", img: "🚒👨‍🚒", imgLabel: "Fire station", optImgs: ["🚒", "🏥", "🏦", "🏫"], q: "Where do firefighters work?", opts: ["Fire station", "Hospital", "Bank", "School"], ans: 0, exp: "Fire station es Estación de bomberos." },
+    { tema: "City Places & Hobbies", img: "🚓👮", imgLabel: "Police station", optImgs: ["🚓", "🛒", "🎬", "🏞️"], q: "Where do police officers work?", opts: ["Police station", "Supermarket", "Cinema", "Park"], ans: 0, exp: "Police station es Estación de policía." },
+
+    // --- TEMA 4: PRESENT CONTINUOUS, POSESIVOS Y PREGUNTAS WH- (32 preguntas) ---
+    { tema: "Present Continuous & Wh-", img: "👦📖", imgLabel: "He is reading", optImgs: ["📖", "🚫", "❌", "❓"], q: "Right now: 'He _____ a book.'", opts: ["is reading", "reads", "read", "are reading"], ans: 0, exp: "Para acciones en este momento usamos 'is + verbo-ing': is reading." },
+    { tema: "Present Continuous & Wh-", img: "👧⚽", imgLabel: "She is playing", optImgs: ["⚽", "🚫", "❌", "❓"], q: "Look! 'She _____ soccer now.'", opts: ["is playing", "plays", "play", "am playing"], ans: 0, exp: "Acción en progreso ahora: 'is playing'." },
+    { tema: "Present Continuous & Wh-", img: "🙋‍♂️✍️", imgLabel: "I am writing", optImgs: ["✍️", "🚫", "❌", "❓"], q: "At this moment: 'I _____ in my notebook.'", opts: ["am writing", "is writing", "are writing", "writes"], ans: 0, exp: "Con 'I' en Present Continuous usamos 'am + -ing'." },
+    { tema: "Present Continuous & Wh-", img: "👦👧🏃", imgLabel: "They are running", optImgs: ["🏃", "🚫", "❌", "❓"], q: "Look at them! 'They _____ in the park.'", opts: ["are running", "is running", "am running", "runs"], ans: 0, exp: "Con 'They' usamos 'are + -ing'." },
+    { tema: "Present Continuous & Wh-", img: "🐶😴", imgLabel: "It is sleeping", optImgs: ["😴", "🚫", "❌", "❓"], q: "Be quiet! 'The dog _____ on the sofa.'", opts: ["is sleeping", "are sleeping", "am sleeping", "sleep"], ans: 0, exp: "The dog = It -> 'is sleeping'." },
+    { tema: "Present Continuous & Wh-", img: "👩‍🍳🍲", imgLabel: "She is cooking", optImgs: ["🍲", "🚫", "❌", "❓"], q: "Right now: 'My mom _____ dinner.'", opts: ["is cooking", "cooks", "cook", "are cooking"], ans: 0, exp: "Acción ocurriendo ahora: 'is cooking'." },
+    { tema: "Present Continuous & Wh-", img: "🏊‍♂️💦", imgLabel: "We are swimming", optImgs: ["🏊‍♂️", "🚫", "❌", "❓"], q: "Look at us! 'We _____ in the pool.'", opts: ["are swimming", "is swimming", "am swimming", "swims"], ans: 0, exp: "Con 'We' usamos 'are + -ing'." },
+    { tema: "Present Continuous & Wh-", img: "🎶💃", imgLabel: "She is dancing", optImgs: ["💃", "🚫", "❌", "❓"], q: "Listen to the music! 'She _____.'", opts: ["is dancing", "dances", "dance", "are dancing"], ans: 0, exp: "En este instante: 'is dancing'." },
+    { tema: "Present Continuous & Wh-", img: "🍎🍽️", imgLabel: "He is eating", optImgs: ["🍎", "🚫", "❌", "❓"], q: "Right now: 'Pedro _____ an apple.'", opts: ["is eating", "eats", "eat", "are eating"], ans: 0, exp: "Pedro = He -> 'is eating'." },
+    { tema: "Present Continuous & Wh-", img: "🎨🖌️", imgLabel: "You are painting", optImgs: ["🎨", "🚫", "❌", "❓"], q: "Look! 'You _____ a nice picture.'", opts: ["are painting", "is painting", "am painting", "paints"], ans: 0, exp: "Con 'You' usamos 'are painting'." },
+    { tema: "Present Continuous & Wh-", img: "🙋‍♂️🎒", imgLabel: "My (mi)", optImgs: ["🎒", "🚫", "❌", "❓"], q: "Possessive: 'I have a backpack. It is _____ backpack.'", opts: ["my", "your", "his", "her"], ans: 0, exp: "El posesivo de 'I' es 'my' (mi)." },
+    { tema: "Present Continuous & Wh-", img: "👉📘", imgLabel: "Your (tu)", optImgs: ["📘", "🚫", "❌", "❓"], q: "Possessive: 'You have a book. It is _____ book.'", opts: ["your", "my", "his", "their"], ans: 0, exp: "El posesivo de 'You' es 'your' (tu)." },
+    { tema: "Present Continuous & Wh-", img: "👦🚲", imgLabel: "His (su - de él)", optImgs: ["🚲", "🚫", "❌", "❓"], q: "Possessive: 'Carlos has a bike. It is _____ bike.'", opts: ["his", "her", "my", "our"], ans: 0, exp: "Para un varón (Carlos) usamos 'his'." },
+    { tema: "Present Continuous & Wh-", img: "👧👗", imgLabel: "Her (su - de ella)", optImgs: ["👗", "🚫", "❌", "❓"], q: "Possessive: 'Maria has a dress. It is _____ dress.'", opts: ["her", "his", "my", "their"], ans: 0, exp: "Para una mujer (Maria) usamos 'her'." },
+    { tema: "Present Continuous & Wh-", img: "👫🏫", imgLabel: "Our (nuestro)", optImgs: ["🏫", "🚫", "❌", "❓"], q: "Possessive: 'We study here. This is _____ school.'", opts: ["our", "their", "his", "her"], ans: 0, exp: "El posesivo de 'We' es 'our' (nuestra)." },
+    { tema: "Present Continuous & Wh-", img: "👦👧🐶", imgLabel: "Their (su - de ellos)", optImgs: ["🐶", "🚫", "❌", "❓"], q: "Possessive: 'They have a dog. It is _____ dog.'", opts: ["their", "our", "his", "my"], ans: 0, exp: "El posesivo de 'They' es 'their' (su de ellos)." },
+    { tema: "Present Continuous & Wh-", img: "❓📦", imgLabel: "What (Qué)", optImgs: ["📦", "📍", "👤", "⏰"], q: "Wh- question: '_____ is your name?' - 'My name is Luis.'", opts: ["What", "Where", "Who", "When"], ans: 0, exp: "'What' significa Qué o Cuál." },
+    { tema: "Present Continuous & Wh-", img: "❓📍", imgLabel: "Where (Dónde)", optImgs: ["📍", "👤", "⏰", "📦"], q: "Wh- question: '_____ do you live?' - 'I live in Ecuador.'", opts: ["Where", "Who", "When", "What"], ans: 0, exp: "'Where' pregunta por un lugar (Dónde)." },
+    { tema: "Present Continuous & Wh-", img: "❓👤", imgLabel: "Who (Quién)", optImgs: ["👤", "📍", "⏰", "📦"], q: "Wh- question: '_____ is your English teacher?' - 'Miss Ana.'", opts: ["Who", "Where", "When", "What"], ans: 0, exp: "'Who' pregunta por una persona (Quién)." },
+    { tema: "Present Continuous & Wh-", img: "❓⏰", imgLabel: "When (Cuándo)", optImgs: ["⏰", "📍", "👤", "📦"], q: "Wh- question: '_____ is your birthday?' - 'In May.'", opts: ["When", "Where", "Who", "What"], ans: 0, exp: "'When' pregunta por tiempo o fecha (Cuándo)." },
+    { tema: "Present Continuous & Wh-", img: "❓🏥", imgLabel: "Where is the hospital?", optImgs: ["📍", "👤", "⏰", "🎨"], q: "'_____ is the hospital?' - 'Next to the park.'", opts: ["Where", "Who", "When", "What"], ans: 0, exp: "Pregunta por ubicación: 'Where'." },
+    { tema: "Present Continuous & Wh-", img: "❓👩‍⚕️", imgLabel: "Who is she?", optImgs: ["👤", "📍", "⏰", "🍎"], q: "'_____ is she?' - 'She is my aunt.'", opts: ["Who", "Where", "When", "What"], ans: 0, exp: "Pregunta por identidad de persona: 'Who'." },
+    { tema: "Present Continuous & Wh-", img: "❓🕖", imgLabel: "When do you wake up?", optImgs: ["⏰", "📍", "👤", "🚗"], q: "'_____ do you wake up?' - 'At 6:30 AM.'", opts: ["When", "Where", "Who", "What"], ans: 0, exp: "Pregunta por hora/tiempo: 'When'." },
+    { tema: "Present Continuous & Wh-", img: "❓⚽", imgLabel: "What is your hobby?", optImgs: ["⚽", "📍", "👤", "⏰"], q: "'_____ is your favorite sport?' - 'Basketball.'", opts: ["What", "Where", "Who", "When"], ans: 0, exp: "Pregunta por cosa/actividad: 'What'." },
+    { tema: "Present Continuous & Wh-", img: "👦🧢", imgLabel: "His cap", optImgs: ["🧢", "👗", "🎀", "👜"], q: "Juan is wearing a cap. It is _____ cap.", opts: ["his", "her", "our", "their"], ans: 0, exp: "Juan es masculino -> 'his'." },
+    { tema: "Present Continuous & Wh-", img: "👧🎒", imgLabel: "Her backpack", optImgs: ["🎒", "👔", "🧔", "👨"], q: "Lucia has a pink backpack. It is _____ backpack.", opts: ["her", "his", "my", "your"], ans: 0, exp: "Lucia es femenino -> 'her'." },
+    { tema: "Present Continuous & Wh-", img: "🐦🎶", imgLabel: "Birds are singing", optImgs: ["🐦", "🚫", "❌", "❓"], q: "Listen! The birds _____ in the trees.", opts: ["are singing", "is singing", "am singing", "sings"], ans: 0, exp: "The birds (plural) -> 'are singing'." },
+    { tema: "Present Continuous & Wh-", img: "🌧️☔", imgLabel: "It is raining", optImgs: ["🌧️", "☀️", "🔥", "🏜️"], q: "Take your umbrella! It _____ outside right now.", opts: ["is raining", "rains", "rain", "are raining"], ans: 0, exp: "Clima ocurriendo ahora: 'It is raining'." },
+    { tema: "Present Continuous & Wh-", img: "🙋‍♂️🏠", imgLabel: "My house", optImgs: ["🏠", "🚫", "❌", "❓"], q: "I live here with my family. This is _____ house.", opts: ["my", "his", "her", "their"], ans: 0, exp: "De mí -> 'my house'." },
+    { tema: "Present Continuous & Wh-", img: "👦👧🏫", imgLabel: "Their teacher", optImgs: ["👩‍🏫", "🚫", "❌", "❓"], q: "Ana and Luis are in 4th grade. Miss Rosa is _____ teacher.", opts: ["their", "his", "her", "my"], ans: 0, exp: "De ellos (Ana y Luis) -> 'their teacher'." },
+    { tema: "Present Continuous & Wh-", img: "❓🏫", imgLabel: "Where do you study?", optImgs: ["🏫", "👤", "⏰", "🍎"], q: "'_____ do you study?' - 'At Simón Bolívar School.'", opts: ["Where", "Who", "When", "What"], ans: 0, exp: "Pregunta por el lugar de estudio: 'Where'." },
+    { tema: "Present Continuous & Wh-", img: "❓🎂", imgLabel: "When is the party?", optImgs: ["🎂", "📍", "👤", "🐶"], q: "'_____ is the party?' - 'On Saturday at 4:00.'", opts: ["When", "Where", "Who", "What"], ans: 0, exp: "Pregunta por el momento del evento: 'When'." }
   ],
-  "5.º Grado": [
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning.",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli.",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%).",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine?",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning.",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli.",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%).",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine?",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 2)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 2)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 2)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 2)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 3)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 3)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 3)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 3)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 4)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 4)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 4)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 4)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 5)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 5)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 5)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 5)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 6)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 6)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 6)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 6)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 7)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 7)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 7)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 7)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 8)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 8)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 8)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 8)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 9)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 9)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 9)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 9)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 10)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 10)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 10)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 10)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 11)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 11)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Frequency",
-      "pregunta": "I ___ brush my teeth every day (100%). (Practice 11)",
-      "traduccion": "Siempre me cepillo los dientes (100%).",
-      "respuesta": "always",
-      "opciones": [
-        "always",
-        "never",
-        "sometimes",
-        "rarely"
-      ],
-      "explicacion": "'Always' significa siempre."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What is your morning routine? (Practice 11)",
-      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
-      "respuesta": "I wake up at six and have breakfast.",
-      "opciones": [
-        "I wake up at six and have breakfast.",
-        "I am sleeping now.",
-        "She went yesterday.",
-        "There are two books."
-      ],
-      "explicacion": "Las rutinas usan Presente Simple."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple",
-      "pregunta": "She ___ to school every morning. (Practice 12)",
-      "traduccion": "Ella camina a la escuela cada mañana.",
-      "respuesta": "walks",
-      "opciones": [
-        "walks",
-        "walk",
-        "walking",
-        "is walk"
-      ],
-      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Simple Negative",
-      "pregunta": "He ___ like broccoli. (Practice 12)",
-      "traduccion": "A él no le gusta el brócoli.",
-      "respuesta": "doesn't",
-      "opciones": [
-        "doesn't",
-        "don't",
-        "isn't",
-        "aren't"
-      ],
-      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
-    }
+    grado5: [
+    // --- TEMA 1: NÚMEROS HASTA EL 1,000 (15 preguntas) ---
+    { tema: "Numbers up to 1,000", img: "💯🔢", imgLabel: "One hundred", q: "100 in English is written...", opts: ["One hundred", "One thousand", "Ten", "One million"], ans: 0, exp: "100 se escribe One hundred." },
+    { tema: "Numbers up to 1,000", img: "2️⃣5️⃣0️⃣", imgLabel: "Two hundred fifty", q: "How do you write 250 in English?", opts: ["Two hundred fifty", "Twenty-five", "Two thousand fifty", "Two hundred fifteen"], ans: 0, exp: "250 es Two hundred fifty." },
+    { tema: "Numbers up to 1,000", img: "3️⃣0️⃣0️⃣", imgLabel: "Three hundred", q: "150 + 150 = ?", opts: ["Three hundred", "Three thousand", "Thirty", "Two hundred"], ans: 0, exp: "150 + 150 = 300 (Three hundred)." },
+    { tema: "Numbers up to 1,000", img: "4️⃣1️⃣2️⃣", imgLabel: "Four hundred twelve", q: "How do you write 412?", opts: ["Four hundred twelve", "Four hundred twenty", "Forty-twelve", "Four thousand twelve"], ans: 0, exp: "412 es Four hundred twelve." },
+    { tema: "Numbers up to 1,000", img: "5️⃣0️⃣0️⃣", imgLabel: "Five hundred", q: "Half of one thousand (1,000) is...", opts: ["Five hundred", "Fifty", "Five thousand", "One hundred"], ans: 0, exp: "La mitad de 1,000 es 500 (Five hundred)." },
+    { tema: "Numbers up to 1,000", img: "6️⃣8️⃣0️⃣", imgLabel: "Six hundred eighty", q: "600 + 80 = ?", opts: ["Six hundred eighty", "Six hundred eighteen", "Sixty-eight", "Six thousand eighty"], ans: 0, exp: "680 es Six hundred eighty." },
+    { tema: "Numbers up to 1,000", img: "7️⃣0️⃣5️⃣", imgLabel: "Seven hundred five", q: "How do you write 705?", opts: ["Seven hundred five", "Seven hundred fifty", "Seventy-five", "Seven thousand five"], ans: 0, exp: "705 es Seven hundred five." },
+    { tema: "Numbers up to 1,000", img: "8️⃣9️⃣0️⃣", imgLabel: "Eight hundred ninety", q: "800 + 90 = ?", opts: ["Eight hundred ninety", "Eight hundred nineteen", "Eighty-nine", "Eight thousand"], ans: 0, exp: "890 es Eight hundred ninety." },
+    { tema: "Numbers up to 1,000", img: "9️⃣9️⃣9️⃣", imgLabel: "Nine hundred ninety-nine", q: "What number comes right before 1,000?", opts: ["Nine hundred ninety-nine", "Nine hundred nine", "Ninety-nine", "Nine thousand"], ans: 0, exp: "Antes de 1,000 está 999 (Nine hundred ninety-nine)." },
+    { tema: "Numbers up to 1,000", img: "1️⃣0️⃣0️⃣0️⃣", imgLabel: "One thousand", q: "500 + 500 = ?", opts: ["One thousand", "One hundred", "Ten thousand", "Five hundred"], ans: 0, exp: "500 + 500 = 1,000 (One thousand)." },
+    { tema: "Numbers up to 1,000", img: "🔢3️⃣4️⃣5️⃣", imgLabel: "345", q: "Which number is 'Three hundred forty-five'?", opts: ["345", "354", "435", "305"], ans: 0, exp: "Three hundred (300) + forty-five (45) = 345." },
+    { tema: "Numbers up to 1,000", img: "🔢6️⃣1️⃣9️⃣", imgLabel: "619", q: "Which number is 'Six hundred nineteen'?", opts: ["619", "690", "916", "609"], ans: 0, exp: "Six hundred (600) + nineteen (19) = 619." },
+    { tema: "Numbers up to 1,000", img: "🔢8️⃣2️⃣0️⃣", imgLabel: "820", q: "Which number is 'Eight hundred twenty'?", opts: ["820", "802", "280", "812"], ans: 0, exp: "Eight hundred (800) + twenty (20) = 820." },
+    { tema: "Numbers up to 1,000", img: "🔢9️⃣5️⃣0️⃣", imgLabel: "950", q: "900 + 50 = ?", opts: ["Nine hundred fifty", "Nine hundred fifteen", "Ninety-five", "Nine thousand fifty"], ans: 0, exp: "950 es Nine hundred fifty." },
+    { tema: "Numbers up to 1,000", img: "🔢1️⃣7️⃣5️⃣", imgLabel: "175", q: "100 + 75 = ?", opts: ["One hundred seventy-five", "One hundred fifty-seven", "Seventy-five", "One thousand seventy-five"], ans: 0, exp: "175 es One hundred seventy-five." },
+
+    // --- TEMA 2: PAÍSES Y NACIONALIDADES (15 preguntas) ---
+    { tema: "Countries & Nationalities", img: "🇪🇨🏔️", imgLabel: "Ecuador - Ecuadorian", q: "People born in Ecuador are...", opts: ["Ecuadorian", "Colombian", "Peruvian", "Spanish"], ans: 0, exp: "De Ecuador -> Ecuadorian." },
+    { tema: "Countries & Nationalities", img: "🇺🇸🗽", imgLabel: "USA - American", q: "People from the United States are...", opts: ["American", "Canadian", "Mexican", "British"], ans: 0, exp: "De Estados Unidos -> American." },
+    { tema: "Countries & Nationalities", img: "🇪🇸💃", imgLabel: "Spain - Spanish", q: "People from Spain are...", opts: ["Spanish", "French", "Italian", "German"], ans: 0, exp: "De España -> Spanish." },
+    { tema: "Countries & Nationalities", img: "🇫🇷🗼", imgLabel: "France - French", q: "People from France speak French and are...", opts: ["French", "Spanish", "English", "Italian"], ans: 0, exp: "De Francia -> French." },
+    { tema: "Countries & Nationalities", img: "🇯🇵🗾", imgLabel: "Japan - Japanese", q: "Tokyo is the capital of Japan. People there are...", opts: ["Japanese", "Chinese", "Korean", "Brazilian"], ans: 0, exp: "De Japón -> Japanese." },
+    { tema: "Countries & Nationalities", img: "🇧🇷⚽", imgLabel: "Brazil - Brazilian", q: "People from Brazil speak Portuguese and are...", opts: ["Brazilian", "Argentinian", "Colombian", "Chilean"], ans: 0, exp: "De Brasil -> Brazilian." },
+    { tema: "Countries & Nationalities", img: "🇮🇹🍕", imgLabel: "Italy - Italian", q: "Pizza and pasta come from Italy. People there are...", opts: ["Italian", "French", "German", "Greek"], ans: 0, exp: "De Italia -> Italian." },
+    { tema: "Countries & Nationalities", img: "🇲🇽🌮", imgLabel: "Mexico - Mexican", q: "Tacos come from Mexico. People there are...", opts: ["Mexican", "Spanish", "Peruvian", "Cuban"], ans: 0, exp: "De México -> Mexican." },
+    { tema: "Countries & Nationalities", img: "🇨🇴☕", imgLabel: "Colombia - Colombian", q: "Bogotá is the capital of Colombia. People there are...", opts: ["Colombian", "Ecuadorian", "Venezuelan", "Peruvian"], ans: 0, exp: "De Colombia -> Colombian." },
+    { tema: "Countries & Nationalities", img: "🇵🇪🦙", imgLabel: "Peru - Peruvian", q: "Machu Picchu is in Peru. People there are...", opts: ["Peruvian", "Bolivian", "Chilean", "Ecuadorian"], ans: 0, exp: "De Perú -> Peruvian." },
+    { tema: "Countries & Nationalities", img: "🇬🇧🎡", imgLabel: "UK - British", q: "London is in the United Kingdom. People there are...", opts: ["British", "American", "Australian", "Canadian"], ans: 0, exp: "Del Reino Unido -> British." },
+    { tema: "Countries & Nationalities", img: "🇨🇦🍁", imgLabel: "Canada - Canadian", q: "Ottawa is the capital of Canada. People there are...", opts: ["Canadian", "American", "British", "French"], ans: 0, exp: "De Canadá -> Canadian." },
+    { tema: "Countries & Nationalities", img: "🇨🇳🐼", imgLabel: "China - Chinese", q: "Beijing is in China. People there are...", opts: ["Chinese", "Japanese", "Korean", "Indian"], ans: 0, exp: "De China -> Chinese." },
+    { tema: "Countries & Nationalities", img: "🇩🇪🏰", imgLabel: "Germany - German", q: "Berlin is the capital of Germany. People there are...", opts: ["German", "French", "Dutch", "Polish"], ans: 0, exp: "De Alemania -> German." },
+    { tema: "Countries & Nationalities", img: "🇦🇷🧉", imgLabel: "Argentina - Argentinian", q: "Buenos Aires is in Argentina. People there are...", opts: ["Argentinian", "Brazilian", "Uruguayan", "Chilean"], ans: 0, exp: "De Argentina -> Argentinian." },
+
+    // --- TEMA 3: COMIDA SALUDABLE, ECOSISTEMAS Y EMOCIONES (20 preguntas) ---
+    { tema: "Food, Nature & Emotions", img: "🥗🥦", imgLabel: "Healthy food", q: "Which food is healthy and full of vitamins?", opts: ["Broccoli and apples", "Soda and candy", "Chips and donuts", "Fried sugar"], ans: 0, exp: "Las verduras y frutas son comida saludable (Healthy)." },
+    { tema: "Food, Nature & Emotions", img: "🍩🥤", imgLabel: "Unhealthy food", q: "Soda, candy, and too many fries are...", opts: ["unhealthy food", "healthy vegetables", "fresh fruits", "vitamins"], ans: 0, exp: "Los dulces y refrescos en exceso son comida no saludable (Unhealthy)." },
+    { tema: "Food, Nature & Emotions", img: "🌲🦌", imgLabel: "Forest", q: "An ecosystem with thousands of trees and wild animals:", opts: ["Forest", "Ocean", "Desert", "City"], ans: 0, exp: "Forest significa Bosque." },
+    { tema: "Food, Nature & Emotions", img: "🏞️💧", imgLabel: "River", q: "Fresh water flowing from the mountains to the sea:", opts: ["River", "Mountain", "Forest", "Island"], ans: 0, exp: "River significa Río." },
+    { tema: "Food, Nature & Emotions", img: "🏔️❄️", imgLabel: "Mountain", q: "Chimborazo and Cotopaxi are very high...", opts: ["mountains", "oceans", "rivers", "deserts"], ans: 0, exp: "Mountain significa Montaña/Volcán." },
+    { tema: "Food, Nature & Emotions", img: "🌊🐋", imgLabel: "Ocean", q: "A huge body of salt water where whales live:", opts: ["Ocean", "River", "Lake", "Pond"], ans: 0, exp: "Ocean significa Océano." },
+    { tema: "Food, Nature & Emotions", img: "🌵🐪", imgLabel: "Desert", q: "A very dry ecosystem with little rain and cacti:", opts: ["Desert", "Rainforest", "Ocean", "River"], ans: 0, exp: "Desert significa Desierto." },
+    { tema: "Food, Nature & Emotions", img: "🏝️🐢", imgLabel: "Island", q: "Galápagos is a group of _____ surrounded by water.", opts: ["islands", "mountains", "deserts", "forests"], ans: 0, exp: "Island significa Isla." },
+    { tema: "Food, Nature & Emotions", img: "😊🏆", imgLabel: "Happy / Proud", q: "When you get a great grade, you feel...", opts: ["happy and proud", "angry", "scared", "bored"], ans: 0, exp: "Happy significa feliz y proud orgulloso." },
+    { tema: "Food, Nature & Emotions", img: "😢💧", imgLabel: "Sad", q: "When you lose your favorite toy, you feel...", opts: ["sad", "excited", "hungry", "thirsty"], ans: 0, exp: "Sad significa triste." },
+    { tema: "Food, Nature & Emotions", img: "😡💢", imgLabel: "Angry", q: "When someone breaks your things on purpose, you feel...", opts: ["angry", "sleepy", "calm", "funny"], ans: 0, exp: "Angry significa enojado." },
+    { tema: "Food, Nature & Emotions", img: "😱👻", imgLabel: "Scared", q: "When you watch a scary movie in the dark, you feel...", opts: ["scared", "bored", "hungry", "proud"], ans: 0, exp: "Scared significa asustado." },
+    { tema: "Food, Nature & Emotions", img: "😴💤", imgLabel: "Tired", q: "After running for two hours, you feel...", opts: ["tired", "angry", "scared", "surprised"], ans: 0, exp: "Tired significa cansado." },
+    { tema: "Food, Nature & Emotions", img: "😲🎉", imgLabel: "Surprised", q: "When friends throw you a secret party, you feel...", opts: ["surprised", "bored", "angry", "sick"], ans: 0, exp: "Surprised significa sorprendido." },
+    { tema: "Food, Nature & Emotions", img: "🥱🕰️", imgLabel: "Bored", q: "When there is nothing fun to do, you feel...", opts: ["bored", "excited", "scared", "hungry"], ans: 0, exp: "Bored significa aburrido." },
+    { tema: "Food, Nature & Emotions", img: "😰📝", imgLabel: "Nervous", q: "Before an important exam, some students feel...", opts: ["nervous", "sleepy", "hungry", "cold"], ans: 0, exp: "Nervous significa nervioso." },
+    { tema: "Food, Nature & Emotions", img: "🥑🥗", imgLabel: "Avocado", q: "A healthy green fruit rich in good fats:", opts: ["Avocado", "Candy", "Soda", "Cookie"], ans: 0, exp: "Avocado significa Aguacate." },
+    { tema: "Food, Nature & Emotions", img: "💧🚰", imgLabel: "Water", q: "To stay healthy, you should drink plenty of...", opts: ["water", "soda", "energy drinks", "syrup"], ans: 0, exp: "Beber agua (water) es esencial para la salud." },
+    { tema: "Food, Nature & Emotions", img: "🌴🦜", imgLabel: "Rainforest", q: "The Amazon _____ in Ecuador has amazing biodiversity.", opts: ["rainforest", "desert", "glacier", "tundra"], ans: 0, exp: "Rainforest significa selva tropical." },
+    { tema: "Food, Nature & Emotions", img: "🏞️🌋", imgLabel: "Lake", q: "Cuicocha and Quilotoa are famous crater _____ in Ecuador.", opts: ["lakes", "deserts", "oceans", "islands"], ans: 0, exp: "Lake significa lago/laguna." },
+
+    // --- TEMA 4: GRAMÁTICA A1 (SIMPLE VS CONTINUOUS, ADVERBIOS FRECUENCIA, CONTABLES/INCONTABLES, IMPERATIVOS) (40 preguntas) ---
+    { tema: "Grammar A1", img: "🔄☕", imgLabel: "Routine vs Now", q: "Routine vs Now: 'She usually _____ tea, but today she _____ coffee.'", opts: ["drinks / is drinking", "is drinking / drinks", "drink / drinking", "drank / drinks"], ans: 0, exp: "Rutina habitual = Present Simple (drinks); hoy/ahora = Present Continuous (is drinking)." },
+    { tema: "Grammar A1", img: "🔄🏫", imgLabel: "Every day vs Now", q: "'I _____ to school every day, but right now I _____ at home.'", opts: ["go / am staying", "am going / stay", "goes / staying", "going / stay"], ans: 0, exp: "'Every day' usa Present Simple (go); 'right now' usa Present Continuous (am staying)." },
+    { tema: "Grammar A1", img: "🔄⚽", imgLabel: "Look! Now", q: "'Look! Carlos _____ soccer now. He _____ every Saturday.'", opts: ["is playing / plays", "plays / is playing", "play / playing", "played / plays"], ans: 0, exp: "'Look!' indica ahora (is playing); 'every Saturday' es rutina (plays)." },
+    { tema: "Grammar A1", img: "🎶🎤", imgLabel: "At this moment", q: "'Listen! They _____ English songs at this moment.'", opts: ["are singing", "sing", "sings", "is singing"], ans: 0, exp: "'At this moment' requiere Present Continuous: are singing." },
+    { tema: "Grammar A1", img: "🏦💼", imgLabel: "Fixed schedule", q: "'My dad _____ in a bank from Monday to Friday.'", opts: ["works", "is working", "work", "are working"], ans: 0, exp: "Horario fijo de lunes a viernes = Present Simple: works." },
+    { tema: "Grammar A1", img: "💯📊", imgLabel: "Always (100%)", q: "Frequency: 100% of the time = ...", opts: ["always", "never", "sometimes", "rarely"], ans: 0, exp: "Always significa siempre (100%)." },
+    { tema: "Grammar A1", img: "📊8️⃣0️⃣", imgLabel: "Usually (80%)", q: "Frequency: Most days (80%) = ...", opts: ["usually", "never", "always", "seldom"], ans: 0, exp: "Usually significa usualmente/generalmente." },
+    { tema: "Grammar A1", img: "📊5️⃣0️⃣", imgLabel: "Sometimes (50%)", q: "Frequency: 50% of the time = ...", opts: ["sometimes", "always", "never", "every"], ans: 0, exp: "Sometimes significa a veces." },
+    { tema: "Grammar A1", img: "🚫0️⃣", imgLabel: "Never (0%)", q: "Frequency: 0% of the time = ...", opts: ["never", "always", "usually", "often"], ans: 0, exp: "Never significa nunca (0%)." },
+    { tema: "Grammar A1", img: "🪥✨", imgLabel: "Adverb position", q: "Choose the correct sentence:", opts: ["I always brush my teeth.", "I brush always my teeth.", "Always I brush teeth my.", "I am always brush."], ans: 0, exp: "El adverbio de frecuencia va antes del verbo principal: 'I always brush...'" },
+    { tema: "Grammar A1", img: "😊⭐", imgLabel: "Adverb + To Be", q: "With the verb TO BE, the adverb goes AFTER:", opts: ["She is always happy.", "She always is happy.", "Always she is happy.", "She is happy alwaysly."], ans: 0, exp: "Con el verbo To Be, el adverbio va después: 'She is always happy.'" },
+    { tema: "Grammar A1", img: "🍎🍌", imgLabel: "a / an", q: "'I eat _____ apple and _____ banana every morning.'", opts: ["an / a", "a / an", "some / an", "any / a"], ans: 0, exp: "Antes de sonido vocal usamos 'an' (an apple); antes de consonante 'a' (a banana)." },
+    { tema: "Grammar A1", img: "🥛❄️", imgLabel: "Some (Uncountable)", q: "Affirmative: 'There is _____ milk in the fridge.'", opts: ["some", "a", "an", "many"], ans: 0, exp: "'Milk' es incontable; en afirmativo usamos 'some'." },
+    { tema: "Grammar A1", img: "🚫🧂", imgLabel: "Any (Negative)", q: "Negative: 'There isn't _____ sugar left.'", opts: ["any", "some", "a", "an"], ans: 0, exp: "En oraciones negativas e interrogativas usamos 'any'." },
+    { tema: "Grammar A1", img: "❓🍊", imgLabel: "Any (Question)", q: "Question: 'Are there _____ oranges on the table?'", opts: ["any", "some", "a", "much"], ans: 0, exp: "En preguntas con plurales usamos 'any'." },
+    { tema: "Grammar A1", img: "🔢🍎", imgLabel: "How many", q: "Countable plural: '_____ apples do you want?'", opts: ["How many", "How much", "How old", "How long"], ans: 0, exp: "'How many' se usa con sustantivos contables en plural (apples)." },
+    { tema: "Grammar A1", img: "💧❓", imgLabel: "How much", q: "Uncountable: '_____ water do you drink a day?'", opts: ["How much", "How many", "How few", "How tall"], ans: 0, exp: "'How much' se usa con sustantivos incontables (water, milk, money)." },
+    { tema: "Grammar A1", img: "💰❓", imgLabel: "How much money", q: "'_____ money do you have in your pocket?'", opts: ["How much", "How many", "How are", "How do"], ans: 0, exp: "'Money' es incontable en inglés -> How much money." },
+    { tema: "Grammar A1", img: "📚❓", imgLabel: "How many books", q: "'_____ books are in your backpack?'", opts: ["How many", "How much", "How is", "How often"], ans: 0, exp: "'Books' es contable -> How many books." },
+    { tema: "Grammar A1", img: "🍚🍲", imgLabel: "Some rice", q: "'We need _____ rice to make lunch.'", opts: ["some", "a", "an", "many"], ans: 0, exp: "'Rice' (arroz) es incontable -> some rice." },
+    { tema: "Grammar A1", img: "👨‍🍳🥣", imgLabel: "Imperative: Mix", q: "Recipe instruction: '_____ the eggs and milk in a bowl.'", opts: ["Mix", "Mixing", "To mix", "Mixes"], ans: 0, exp: "El imperativo usa el verbo en forma base sin sujeto: 'Mix...'" },
+    { tema: "Grammar A1", img: "🧭⬅️", imgLabel: "Imperative: Turn", q: "Giving directions: '_____ left at the corner.'", opts: ["Turn", "Turning", "Turns", "Turned"], ans: 0, exp: "Para dar indicaciones usamos el verbo base: 'Turn left'." },
+    { tema: "Grammar A1", img: "🛑🏃", imgLabel: "Negative Imperative", q: "Classroom rule: '_____ run in the hallways!'", opts: ["Don't", "Doesn't", "Not", "No to"], ans: 0, exp: "El imperativo negativo empieza con 'Don't + verbo base'." },
+    { tema: "Grammar A1", img: "🔪🍅", imgLabel: "Imperative: Cut", q: "Recipe: '_____ the tomatoes into small pieces.'", opts: ["Cut", "Cuts", "Cutting", "To cut"], ans: 0, exp: "Instrucción directa: 'Cut...' (Corta)." },
+    { tema: "Grammar A1", img: "💧🥤", imgLabel: "Imperative: Drink", q: "'_____ eight glasses of water every day!'", opts: ["Drink", "Drinks", "Drinking", "Drank"], ans: 0, exp: "Consejo directo en imperativo: 'Drink...'" },
+    { tema: "Grammar A1", img: "📺🚫", imgLabel: "Aren't watching", q: "'They _____ watching TV; they are studying.'", opts: ["aren't", "isn't", "don't", "doesn't"], ans: 0, exp: "Negación de 'They are' -> 'aren't'." },
+    { tema: "Grammar A1", img: "🍬🚫", imgLabel: "Doesn't like", q: "'He _____ like junk food.'", opts: ["doesn't", "don't", "isn't", "aren't"], ans: 0, exp: "Negación en Present Simple con 'He' -> 'doesn't'." },
+    { tema: "Grammar A1", img: "🍭🚫", imgLabel: "Don't eat", q: "'We _____ eat candy for breakfast.'", opts: ["don't", "doesn't", "aren't", "isn't"], ans: 0, exp: "Negación en Present Simple con 'We' -> 'don't'." },
+    { tema: "Grammar A1", img: "🥚🍳", imgLabel: "An egg", q: "'Would you like _____ egg for breakfast?'", opts: ["an", "a", "some", "much"], ans: 0, exp: "'Egg' empieza con sonido vocal y es singular contable: 'an egg'." },
+    { tema: "Grammar A1", img: "🍞🥖", imgLabel: "Some bread", q: "'Please buy _____ bread at the bakery.'", opts: ["some", "a", "an", "many"], ans: 0, exp: "'Bread' es incontable en inglés -> 'some bread'." },
+    { tema: "Grammar A1", img: "🏃‍♂️📅", imgLabel: "How often", q: "'_____ do you exercise?' - 'Three times a week.'", opts: ["How often", "How much", "How many", "Who"], ans: 0, exp: "'How often' pregunta con qué frecuencia haces algo." },
+    { tema: "Grammar A1", img: "⬆️🛣️", imgLabel: "Go straight", q: "'_____ straight ahead for two blocks.'", opts: ["Go", "Goes", "Going", "Went"], ans: 0, exp: "Indicaciones: 'Go straight ahead'." },
+    { tema: "Grammar A1", img: "👂👩‍🏫", imgLabel: "Listen", q: "'_____ to the teacher carefully!'", opts: ["Listen", "Listens", "Listening", "Listened"], ans: 0, exp: "Imperativo: 'Listen...'" },
+    { tema: "Grammar A1", img: "❓✍️", imgLabel: "What are you doing?", q: "'What _____ you doing right now?'", opts: ["are", "is", "do", "does"], ans: 0, exp: "Pregunta en Present Continuous con 'you': 'What are you doing?'" },
+    { tema: "Grammar A1", img: "⏰👧", imgLabel: "What time does she...", q: "'What time _____ she wake up?'", opts: ["does", "do", "is", "are"], ans: 0, exp: "Pregunta en Present Simple con 'she': 'does she wake up'." },
+    { tema: "Grammar A1", img: "🍌🧺", imgLabel: "How many bananas", q: "'_____ bananas are in the basket?'", opts: ["How many", "How much", "How is", "How old"], ans: 0, exp: "Bananas es contable plural -> How many." },
+    { tema: "Grammar A1", img: "🧀🍕", imgLabel: "How much cheese", q: "'_____ cheese do we need for the pizza?'", opts: ["How much", "How many", "How are", "How few"], ans: 0, exp: "Cheese es incontable -> How much." },
+    { tema: "Grammar A1", img: "📓🚫", imgLabel: "Don't forget", q: "'_____ forget your English notebook!'", opts: ["Don't", "Doesn't", "Isn't", "Aren't"], ans: 0, exp: "Imperativo negativo: 'Don't forget...'" },
+    { tema: "Grammar A1", img: "⏰🏫", imgLabel: "Always on time", q: "'Good students are _____ on time for class.'", opts: ["always", "never", "rarely", "hardly"], ans: 0, exp: "Siempre puntuales = 'always on time'." },
+    { tema: "Grammar A1", img: "🍎💧", imgLabel: "Wash the fruits", q: "'_____ the fruits before eating them.'", opts: ["Wash", "Washes", "Washing", "Washed"], ans: 0, exp: "Instrucción en imperativo: 'Wash...'"}
   ],
-  "6.º Grado": [
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse.",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day?",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library.",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday?",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse.",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day?",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library.",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday?",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 2)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 2)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 2)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 2)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 3)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 3)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 3)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 3)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 4)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 4)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 4)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 4)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 5)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 5)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 5)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 5)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 6)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 6)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 6)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 6)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 7)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 7)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 7)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 7)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 8)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 8)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 8)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 8)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 9)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 9)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 9)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 9)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 10)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 10)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 10)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 10)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 11)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 11)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past of To Be",
-      "pregunta": "Yesterday I ___ at the library. (Practice 11)",
-      "traduccion": "Ayer estuve en la biblioteca.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "is"
-      ],
-      "explicacion": "El pasado de 'am' para 'I' es 'was'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: Where were you yesterday? (Practice 11)",
-      "traduccion": "Responde: ¿Dónde estuviste ayer?",
-      "respuesta": "I was at home doing my homework.",
-      "opciones": [
-        "I was at home doing my homework.",
-        "I am at school now.",
-        "We will go tomorrow.",
-        "She has a cat."
-      ],
-      "explicacion": "'I was...' indica ubicación en el pasado."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Comparatives",
-      "pregunta": "An elephant is ___ than a mouse. (Practice 12)",
-      "traduccion": "Un elefante es más grande que un ratón.",
-      "respuesta": "bigger",
-      "opciones": [
-        "bigger",
-        "big",
-        "biggest",
-        "more big"
-      ],
-      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Quantifiers",
-      "pregunta": "How ___ water do you drink a day? (Practice 12)",
-      "traduccion": "¿Cuánta agua bebes al día?",
-      "respuesta": "much",
-      "opciones": [
-        "much",
-        "many",
-        "any",
-        "few"
-      ],
-      "explicacion": "'Water' es incontable, usamos 'How much'."
-    }
+  grado6: [
+    // --- TEMA 1: TECNOLOGÍA Y DISPOSITIVOS (15 preguntas) ---
+    { tema: "Technology & Devices", img: "💻🔋", imgLabel: "Laptop", q: "A portable computer you can carry in a backpack:", opts: ["Laptop", "Desktop", "Printer", "Mouse"], ans: 0, exp: "Laptop significa computadora portátil." },
+    { tema: "Technology & Devices", img: "📱🌐", imgLabel: "Smartphone", q: "A mobile phone with internet and apps:", opts: ["Smartphone", "Keyboard", "Screen", "Cable"], ans: 0, exp: "Smartphone es teléfono inteligente." },
+    { tema: "Technology & Devices", img: "🎧🎶", imgLabel: "Headphones", q: "You wear these over your ears to listen to audio privately:", opts: ["Headphones", "Speakers", "Microphone", "Webcam"], ans: 0, exp: "Headphones significa audífonos/auriculares." },
+    { tema: "Technology & Devices", img: "⌨️✍️", imgLabel: "Keyboard", q: "You use this device with keys to type words:", opts: ["Keyboard", "Mouse", "Monitor", "Battery"], ans: 0, exp: "Keyboard significa teclado." },
+    { tema: "Technology & Devices", img: "🖱️👆", imgLabel: "Mouse", q: "You click and move the cursor on screen with a...", opts: ["mouse", "printer", "charger", "tablet"], ans: 0, exp: "Mouse es el ratón de computadora." },
+    { tema: "Technology & Devices", img: "🖨️📄", imgLabel: "Printer", q: "A machine that puts digital documents onto paper:", opts: ["Printer", "Scanner", "Speaker", "Router"], ans: 0, exp: "Printer significa impresora." },
+    { tema: "Technology & Devices", img: "🔌⚡", imgLabel: "Charger", q: "When your tablet has 1% power, you need a...", opts: ["charger", "keyboard", "mouse", "camera"], ans: 0, exp: "Charger significa cargador." },
+    { tema: "Technology & Devices", img: "📶🌍", imgLabel: "Wi-Fi", q: "To search information online, your device needs...", opts: ["Wi-Fi connection", "paper", "scissors", "glue"], ans: 0, exp: "Wi-Fi permite conectarse a internet." },
+    { tema: "Technology & Devices", img: "🔒🔑", imgLabel: "Password", q: "A secret code to protect your account:", opts: ["Password", "Username", "Screen", "File"], ans: 0, exp: "Password significa contraseña." },
+    { tema: "Technology & Devices", img: "📷💻", imgLabel: "Webcam", q: "A small camera used for video calls:", opts: ["Webcam", "Keyboard", "Mouse", "Printer"], ans: 0, exp: "Webcam es cámara web." },
+    { tema: "Technology & Devices", img: "💾✅", imgLabel: "Save a file", q: "Before closing your document, remember to _____ it.", opts: ["save", "delete", "break", "drop"], ans: 0, exp: "Save significa guardar." },
+    { tema: "Technology & Devices", img: "📧📨", imgLabel: "Email", q: "An electronic message sent over the internet:", opts: ["Email", "Letter", "Postcard", "Book"], ans: 0, exp: "Email es correo electrónico." },
+    { tema: "Technology & Devices", img: "🔊🎵", imgLabel: "Speakers", q: "Devices that play sound loud for the whole class:", opts: ["Speakers", "Headphones", "Mouse", "Keyboard"], ans: 0, exp: "Speakers son parlantes/altavoces." },
+    { tema: "Technology & Devices", img: "📲⬇️", imgLabel: "Download", q: "To get an app or file from the internet onto your phone:", opts: ["Download", "Upload", "Print", "Erase"], ans: 0, exp: "Download significa descargar." },
+    { tema: "Technology & Devices", img: "🖥️👀", imgLabel: "Screen", q: "The part of the computer where you see images and text:", opts: ["Screen", "Keyboard", "Cable", "Battery"], ans: 0, exp: "Screen significa pantalla." },
+
+    // --- TEMA 2: SALUD, ENFERMEDADES Y SHOULD / MUST (25 preguntas) ---
+    { tema: "Health & Modals", img: "🤒🌡️", imgLabel: "Fever", q: "When your body temperature is very high (39°C), you have a...", opts: ["fever", "toothache", "broken leg", "cut"], ans: 0, exp: "Fever significa fiebre." },
+    { tema: "Health & Modals", img: "🤕💫", imgLabel: "Headache", q: "Pain inside your head is called a...", opts: ["headache", "stomachache", "earache", "cough"], ans: 0, exp: "Headache significa dolor de cabeza." },
+    { tema: "Health & Modals", img: "🦷😣", imgLabel: "Toothache", q: "When a tooth hurts a lot, you have a _____ and visit the dentist.", opts: ["toothache", "headache", "cold", "fever"], ans: 0, exp: "Toothache es dolor de muela/diente." },
+    { tema: "Health & Modals", img: "🤢🍵", imgLabel: "Stomachache", q: "When you eat too much candy and your tummy hurts, you have a...", opts: ["stomachache", "earache", "sore throat", "sunburn"], ans: 0, exp: "Stomachache es dolor de estómago." },
+    { tema: "Health & Modals", img: "🤧🧣", imgLabel: "Cold / Flu", q: "When you sneeze and have a runny nose, you have a...", opts: ["cold", "broken arm", "toothache", "burn"], ans: 0, exp: "Cold significa resfriado." },
+    { tema: "Health & Modals", img: "🗣️🔥", imgLabel: "Sore throat", q: "When it hurts to swallow or speak, you have a...", opts: ["sore throat", "headache", "stomachache", "fever"], ans: 0, exp: "Sore throat es dolor de garganta." },
+    { tema: "Health & Modals", img: "😷💨", imgLabel: "Cough", q: "A sudden noisy expulsion of air from your lungs:", opts: ["Cough", "Sneeze", "Yawn", "Smile"], ans: 0, exp: "Cough significa tos." },
+    { tema: "Health & Modals", img: "👂💢", imgLabel: "Earache", q: "Pain inside your ear is an...", opts: ["earache", "headache", "toothache", "backache"], ans: 0, exp: "Earache es dolor de oído." },
+    { tema: "Health & Modals", img: "🩺💊", imgLabel: "Should (Advice)", q: "Advice: 'You have a fever. You _____ see a doctor.'", opts: ["should", "shouldn't", "mustn't", "can't"], ans: 0, exp: "'Should' se usa para dar consejos saludables (deberías)." },
+    { tema: "Health & Modals", img: "🍬🚫", imgLabel: "Shouldn't (Advice)", q: "Advice: 'You have a toothache. You _____ eat sweets.'", opts: ["shouldn't", "should", "must", "can"], ans: 0, exp: "'Shouldn't' significa no deberías." },
+    { tema: "Health & Modals", img: "🍵💧", imgLabel: "Should drink", q: "Advice: 'When you have a cold, you _____ drink warm tea and water.'", opts: ["should", "shouldn't", "mustn't", "never"], ans: 0, exp: "Consejo: deberías beber agua y té tibio ('should')." },
+    { tema: "Health & Modals", img: "🛌💤", imgLabel: "Should rest", q: "Advice: 'You look exhausted. You _____ get some rest.'", opts: ["should", "shouldn't", "mustn't", "won't"], ans: 0, exp: "Consejo: deberías descansar ('should')." },
+    { tema: "Health & Modals", img: "🚦🛑", imgLabel: "Must (Obligation)", q: "Strong rule: 'You _____ stop at a red traffic light.'", opts: ["must", "mustn't", "shouldn't", "can't"], ans: 0, exp: "'Must' expresa obligación fuerte o regla estricta." },
+    { tema: "Health & Modals", img: "📵📝", imgLabel: "Mustn't (Prohibition)", q: "Prohibition: 'You _____ use your phone during an exam.'", opts: ["mustn't", "must", "should", "can"], ans: 0, exp: "'Mustn't' expresa prohibición (no debes)." },
+    { tema: "Health & Modals", img: "🏥🤫", imgLabel: "Mustn't shout", q: "Hospital rule: 'Visitors _____ make loud noises in the hospital.'", opts: ["mustn't", "must", "should", "are"], ans: 0, exp: "Está prohibido hacer ruido en el hospital: 'mustn't'." },
+    { tema: "Health & Modals", img: "🚗🦺", imgLabel: "Must wear seatbelt", q: "Safety rule: 'Passengers _____ wear a seatbelt in the car.'", opts: ["must", "mustn't", "shouldn't", "aren't"], ans: 0, exp: "Obligación de seguridad: 'must'." },
+    { tema: "Health & Modals", img: "🪥🦷", imgLabel: "Should brush teeth", q: "Dental advice: 'You _____ brush your teeth three times a day.'", opts: ["should", "shouldn't", "mustn't", "can't"], ans: 0, exp: "Buen consejo: 'should'." },
+    { tema: "Health & Modals", img: "🎮🌙", imgLabel: "Shouldn't stay up", q: "Advice: 'You _____ play video games late on school nights.'", opts: ["shouldn't", "should", "must", "have"], ans: 0, exp: "Consejo negativo: 'shouldn't'." },
+    { tema: "Health & Modals", img: "🚮🌳", imgLabel: "Mustn't litter", q: "Park rule: 'You _____ throw trash on the ground.'", opts: ["mustn't", "must", "should", "can"], ans: 0, exp: "Prohibición ambiental: 'mustn't'." },
+    { tema: "Health & Modals", img: "🧼🖐️", imgLabel: "Must wash hands", q: "Hygiene rule: 'Doctors _____ wash their hands before surgery.'", opts: ["must", "mustn't", "shouldn't", "don't"], ans: 0, exp: "Obligación estricta: 'must'." },
+    { tema: "Health & Modals", img: "🩹👆", imgLabel: "Bandage", q: "You put a _____ on a small cut on your finger.", opts: ["bandage", "pill", "thermometer", "syrup"], ans: 0, exp: "Bandage es curita/venda." },
+    { tema: "Health & Modals", img: "🌡️👩‍⚕️", imgLabel: "Thermometer", q: "A nurse uses a _____ to check your temperature.", opts: ["thermometer", "stethoscope", "bandage", "scale"], ans: 0, exp: "Thermometer es termómetro." },
+    { tema: "Health & Modals", img: "🚑🚨", imgLabel: "Ambulance", q: "In a medical emergency, call an...", opts: ["ambulance", "taxi", "bus", "airplane"], ans: 0, exp: "Ambulance es ambulancia." },
+    { tema: "Health & Modals", img: "🥦🍎", imgLabel: "Should eat healthy", q: "Advice: 'Everyone _____ eat fruits and vegetables daily.'", opts: ["should", "shouldn't", "mustn't", "can't"], ans: 0, exp: "Consejo saludable: 'should'." },
+    { tema: "Health & Modals", img: "🔥🚫", imgLabel: "Mustn't play with fire", q: "Safety rule: 'Children _____ play with matches or fire.'", opts: ["mustn't", "must", "should", "can"], ans: 0, exp: "Prohibición por peligro: 'mustn't'." },
+
+    // --- TEMA 3: VACACIONES, ROPA Y PAST SIMPLE (WAS/WERE, REGULARES E IRREGULARES) (35 preguntas) ---
+    { tema: "Past Simple & Vacations", img: "🏖️🏊", imgLabel: "Swim", q: "At the beach, tourists love to _____ in the ocean.", opts: ["swim", "ski", "skate", "climb snow"], ans: 0, exp: "Swim significa nadar." },
+    { tema: "Past Simple & Vacations", img: "⛺🌲", imgLabel: "Camping", q: "Sleeping in a tent in the mountains is called...", opts: ["camping", "surfing", "shopping", "bowling"], ans: 0, exp: "Camping es acampar." },
+    { tema: "Past Simple & Vacations", img: "📸🏛️", imgLabel: "Take photos", q: "Tourists use their cameras to _____ photos.", opts: ["take", "do", "make", "cook"], ans: 0, exp: "La expresión correcta es 'take photos'." },
+    { tema: "Past Simple & Vacations", img: "🧳✈️", imgLabel: "Suitcase", q: "You pack your clothes in a _____ before traveling.", opts: ["suitcase", "fridge", "desk", "oven"], ans: 0, exp: "Suitcase significa maleta." },
+    { tema: "Past Simple & Vacations", img: "🕶️☀️", imgLabel: "Sunglasses", q: "You wear _____ to protect your eyes from bright sun.", opts: ["sunglasses", "gloves", "scarf", "boots"], ans: 0, exp: "Sunglasses son gafas de sol." },
+    { tema: "Past Simple & Vacations", img: "🕰️🏠", imgLabel: "Past To Be: was", q: "Singular past: 'I _____ at home yesterday.'", opts: ["was", "were", "am", "are"], ans: 0, exp: "Con 'I' en pasado usamos 'was'." },
+    { tema: "Past Simple & Vacations", img: "🕰️🏙️", imgLabel: "Past To Be: were", q: "Plural past: 'We _____ in Cuenca last week.'", opts: ["were", "was", "are", "is"], ans: 0, exp: "Con 'We' en pasado usamos 'were'." },
+    { tema: "Past Simple & Vacations", img: "🎂😊", imgLabel: "She was", q: "'Maria _____ very happy at her birthday party.'", opts: ["was", "were", "is", "are"], ans: 0, exp: "Con 'She' en pasado usamos 'was'." },
+    { tema: "Past Simple & Vacations", img: "😴✈️", imgLabel: "They were", q: "'My parents _____ tired after the long trip.'", opts: ["were", "was", "are", "is"], ans: 0, exp: "Con 'They' en pasado usamos 'were'." },
+    { tema: "Past Simple & Vacations", img: "🚫🤒", imgLabel: "Wasn't", q: "'He _____ at school yesterday because he was sick.'", opts: ["wasn't", "weren't", "isn't", "aren't"], ans: 0, exp: "Negación de 'was' -> 'wasn't'." },
+    { tema: "Past Simple & Vacations", img: "⏰✅", imgLabel: "Weren't", q: "'You _____ late for class; you arrived early!'", opts: ["weren't", "wasn't", "aren't", "isn't"], ans: 0, exp: "Negación de 'were' -> 'weren't'." },
+    { tema: "Past Simple & Vacations", img: "⚽🌳", imgLabel: "Played (-ed)", q: "Past Simple: 'Yesterday, we _____ soccer in the park.'", opts: ["played", "play", "plays", "playing"], ans: 0, exp: "Verbo regular: play -> played." },
+    { tema: "Past Simple & Vacations", img: "🏛️🖼️", imgLabel: "Visited (-ed)", q: "Past Simple: 'Last summer, my family _____ a museum.'", opts: ["visited", "visit", "visits", "visiting"], ans: 0, exp: "Verbo regular: visit -> visited." },
+    { tema: "Past Simple & Vacations", img: "📺🍿", imgLabel: "Watched (-ed)", q: "Past Simple: 'She _____ a great movie last night.'", opts: ["watched", "watch", "watches", "watching"], ans: 0, exp: "Verbo regular: watch -> watched." },
+    { tema: "Past Simple & Vacations", img: "📚📝", imgLabel: "Studied (-ied)", q: "Past Simple: 'Pedro _____ hard for his English test.'", opts: ["studied", "studyed", "study", "studies"], ans: 0, exp: "Consonante + y cambia a -ied: study -> studied." },
+    { tema: "Past Simple & Vacations", img: "🚗🌋", imgLabel: "Go -> Went", q: "Past Simple: 'Last weekend, we _____ to Baños.'", opts: ["went", "goed", "go", "goes"], ans: 0, exp: "'Go' es irregular: su pasado es 'went'." },
+    { tema: "Past Simple & Vacations", img: "🦜🌴", imgLabel: "See -> Saw", q: "Past Simple: 'I _____ colorful birds in the Amazon.'", opts: ["saw", "seed", "see", "sees"], ans: 0, exp: "'See' es irregular: su pasado es 'saw'." },
+    { tema: "Past Simple & Vacations", img: "🍤🍋", imgLabel: "Eat -> Ate", q: "Past Simple: 'Yesterday, they _____ delicious ceviche.'", opts: ["ate", "eated", "eat", "eats"], ans: 0, exp: "'Eat' es irregular: su pasado es 'ate'." },
+    { tema: "Past Simple & Vacations", img: "🎒☀️", imgLabel: "Have -> Had", q: "Past Simple: 'We _____ a wonderful vacation!'", opts: ["had", "haved", "have", "has"], ans: 0, exp: "'Have' es irregular: su pasado es 'had'." },
+    { tema: "Past Simple & Vacations", img: "✍️📓", imgLabel: "Do -> Did", q: "Past Simple: 'She _____ her homework before dinner.'", opts: ["did", "doed", "do", "does"], ans: 0, exp: "'Do' es irregular: su pasado es 'did'." },
+    { tema: "Past Simple & Vacations", img: "🧃🥤", imgLabel: "Drink -> Drank", q: "Past Simple: 'He _____ two glasses of juice.'", opts: ["drank", "drinked", "drink", "drinks"], ans: 0, exp: "'Drink' es irregular: su pasado es 'drank'." },
+    { tema: "Past Simple & Vacations", img: "🛍️🎁", imgLabel: "Buy -> Bought", q: "Past Simple: 'Mom _____ souvenirs at the market.'", opts: ["bought", "buyed", "buy", "buys"], ans: 0, exp: "'Buy' es irregular: su pasado es 'bought'." },
+    { tema: "Past Simple & Vacations", img: "📅⬅️", imgLabel: "Yesterday", q: "Which word refers to the day before today?", opts: ["Yesterday", "Tomorrow", "Next week", "Soon"], ans: 0, exp: "Yesterday significa ayer." },
+    { tema: "Past Simple & Vacations", img: "🐢⏳", imgLabel: "Ago", q: "'I visited Galápagos two years _____.'", opts: ["ago", "yesterday", "last", "next"], ans: 0, exp: "'Ago' significa hace (two years ago = hace dos años)." },
+    { tema: "Past Simple & Vacations", img: "🗓️⬅️", imgLabel: "Last month", q: "'We traveled to Quito _____ month.'", opts: ["last", "ago", "next", "tomorrow"], ans: 0, exp: "'Last month' significa el mes pasado." },
+    { tema: "Past Simple & Vacations", img: "❓🏖️", imgLabel: "Were you...?", q: "'_____ you at the beach last Sunday?'", opts: ["Were", "Was", "Are", "Did"], ans: 0, exp: "Pregunta con 'you' en pasado del verbo To Be: 'Were you...?'" },
+    { tema: "Past Simple & Vacations", img: "❓☀️", imgLabel: "Was it...?", q: "'_____ the weather sunny yesterday?'", opts: ["Was", "Were", "Is", "Does"], ans: 0, exp: "The weather = It -> 'Was the weather...?'" },
+    { tema: "Past Simple & Vacations", img: "🧥🌧️", imgLabel: "Raincoat", q: "When you visit a rainy forest, pack a...", opts: ["raincoat", "swimsuit", "shorts", "sandals"], ans: 0, exp: "Raincoat es impermeable/poncho de lluvia." },
+    { tema: "Past Simple & Vacations", img: "🥾🏔️", imgLabel: "Hiking boots", q: "For walking up mountain trails, wear strong...", opts: ["hiking boots", "slippers", "high heels", "socks only"], ans: 0, exp: "Hiking boots son botas de caminata." },
+    { tema: "Past Simple & Vacations", img: "🗺️🧭", imgLabel: "Map", q: "Tourists use a _____ to find streets and landmarks.", opts: ["map", "menu", "ticket", "pillow"], ans: 0, exp: "Map significa mapa." },
+    { tema: "Past Simple & Vacations", img: "🏨🛎️", imgLabel: "Hotel", q: "A place where travelers pay to sleep during vacation:", opts: ["Hotel", "School", "Factory", "Bank"], ans: 0, exp: "Hotel significa hotel." },
+    { tema: "Past Simple & Vacations", img: "🎫✈️", imgLabel: "Ticket", q: "You need a _____ to enter a museum or board a plane.", opts: ["ticket", "passport photo", "towel", "coin"], ans: 0, exp: "Ticket significa boleto/entrada." },
+    { tema: "Past Simple & Vacations", img: "🧹🛏️", imgLabel: "Cleaned (-ed)", q: "Past Simple: 'Yesterday, I _____ my bedroom.'", opts: ["cleaned", "clean", "cleans", "cleaning"], ans: 0, exp: "Clean -> cleaned." },
+    { tema: "Past Simple & Vacations", img: "🍝👨‍🍳", imgLabel: "Cooked (-ed)", q: "Past Simple: 'Dad _____ pasta last night.'", opts: ["cooked", "cook", "cooks", "cooking"], ans: 0, exp: "Cook -> cooked." },
+    { tema: "Past Simple & Vacations", img: "🏊‍♂️💦", imgLabel: "Swam", q: "Past Simple: 'The kids _____ in the pool all afternoon.'", opts: ["swam", "swimmed", "swim", "swims"], ans: 0, exp: "Swim -> swam." },
+
+    // --- TEMA 4: COMPARATIVOS (15 preguntas) ---
+    { tema: "Comparatives", img: "🦒🐎", imgLabel: "Taller than", q: "A giraffe is _____ a horse.", opts: ["taller than", "more tall than", "tallest than", "tall than"], ans: 0, exp: "Adjetivo corto (tall) agrega -er + than: taller than." },
+    { tema: "Comparatives", img: "🐆🐢", imgLabel: "Faster than", q: "A cheetah is _____ a turtle.", opts: ["faster than", "more fast than", "fastest than", "fast than"], ans: 0, exp: "Fast -> faster than." },
+    { tema: "Comparatives", img: "🐘🐕", imgLabel: "Bigger than", q: "An elephant is _____ a dog.", opts: ["bigger than", "biger than", "more big than", "biggest than"], ans: 0, exp: "Consonante-vocal-consonante duplica la g: bigger than." },
+    { tema: "Comparatives", img: "☀️❄️", imgLabel: "Hotter than", q: "Summer is _____ winter.", opts: ["hotter than", "hoter than", "more hot than", "hottest than"], ans: 0, exp: "Hot -> hotter than." },
+    { tema: "Comparatives", img: "😄🙂", imgLabel: "Happier than", q: "Today I am _____ yesterday.", opts: ["happier than", "happyer than", "more happy than", "happy than"], ans: 0, exp: "Terminado en -y cambia a -ier: happier than." },
+    { tema: "Comparatives", img: "📖🎬", imgLabel: "More interesting than", q: "This book is _____ that movie.", opts: ["more interesting than", "interestinger than", "most interesting than", "interesting than"], ans: 0, exp: "Adjetivo largo usa 'more + adjetivo + than'." },
+    { tema: "Comparatives", img: "💻✏️", imgLabel: "More expensive than", q: "A laptop is _____ a pencil.", opts: ["more expensive than", "expensiver than", "most expensive than", "expensive than"], ans: 0, exp: "Expensive es largo -> more expensive than." },
+    { tema: "Comparatives", img: "🍎🍬", imgLabel: "Better than", q: "Eating fruit is _____ eating candy.", opts: ["better than", "gooder than", "more good than", "best than"], ans: 0, exp: "El comparativo irregular de 'good' es 'better than'." },
+    { tema: "Comparatives", img: "⛈️🌦️", imgLabel: "Worse than", q: "A storm is _____ light rain.", opts: ["worse than", "badder than", "more bad than", "worst than"], ans: 0, exp: "El comparativo irregular de 'bad' es 'worse than'." },
+    { tema: "Comparatives", img: "🏔️⛰️", imgLabel: "Higher than", q: "Chimborazo is _____ Pichincha.", opts: ["higher than", "more high than", "highest than", "high than"], ans: 0, exp: "High -> higher than (más alto que)." },
+    { tema: "Comparatives", img: "🧊🌴", imgLabel: "Colder than", q: "Antarctica is _____ Ecuador.", opts: ["colder than", "more cold than", "coldest than", "cold than"], ans: 0, exp: "Cold -> colder than." },
+    { tema: "Comparatives", img: "1️⃣🔟", imgLabel: "Easier than", q: "Level 1 is _____ Level 10.", opts: ["easier than", "easyer than", "more easy than", "easiest than"], ans: 0, exp: "Easy -> easier than." },
+    { tema: "Comparatives", img: "🦁🐇", imgLabel: "More dangerous than", q: "A lion is _____ a rabbit.", opts: ["more dangerous than", "dangerouser than", "most dangerous than", "dangerous than"], ans: 0, exp: "Dangerous es largo -> more dangerous than." },
+    { tema: "Comparatives", img: "🏙️🏡", imgLabel: "Noisier than", q: "A big city is _____ a quiet village.", opts: ["noisier than", "noisyer than", "more noisy than", "noisy than"], ans: 0, exp: "Noisy -> noisier than." },
+    { tema: "Comparatives", img: "🚲🚗", imgLabel: "Cheaper than", q: "A bicycle is _____ a car.", opts: ["cheaper than", "more cheap than", "cheapest than", "cheap than"], ans: 0, exp: "Cheap -> cheaper than." }
   ],
-  "7.º Grado": [
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night.",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world.",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist.",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend?",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night.",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world.",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist.",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend?",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 2)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 2)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 2)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 2)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 3)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 3)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 3)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 3)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 4)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 4)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 4)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 4)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 5)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 5)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 5)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 5)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 6)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 6)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 6)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 6)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 7)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 7)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 7)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 7)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 8)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 8)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 8)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 8)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 9)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 9)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 9)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 9)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 10)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 10)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 10)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 10)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 11)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 11)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Advice",
-      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 11)",
-      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
-      "respuesta": "should",
-      "opciones": [
-        "should",
-        "shouldn't",
-        "mustn't",
-        "can't"
-      ],
-      "explicacion": "'Should' se usa para dar consejos."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What did you do last weekend? (Practice 11)",
-      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
-      "respuesta": "I visited my grandparents and played soccer.",
-      "opciones": [
-        "I visited my grandparents and played soccer.",
-        "I visit them tomorrow.",
-        "She is playing now.",
-        "You should rest."
-      ],
-      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Simple",
-      "pregunta": "She ___ for the English test last night. (Practice 12)",
-      "traduccion": "Ella estudió para el examen anoche.",
-      "respuesta": "studied",
-      "opciones": [
-        "studied",
-        "study",
-        "studies",
-        "studying"
-      ],
-      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Superlatives",
-      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 12)",
-      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
-      "respuesta": "highest",
-      "opciones": [
-        "highest",
-        "higher",
-        "high",
-        "most high"
-      ],
-      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
-    }
-  ],
-  "8.º Grado": [
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum.",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying.",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___.",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home?",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum.",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying.",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___.",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home?",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 2)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 2)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 2)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 2)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 3)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 3)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 3)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 3)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 4)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 4)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 4)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 4)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 5)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 5)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 5)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 5)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 6)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 6)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 6)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 6)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 7)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 7)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 7)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 7)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 8)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 8)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 8)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 8)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 9)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 9)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 9)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 9)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 10)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 10)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 10)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 10)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 11)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 11)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Adverbs",
-      "pregunta": "She speaks English very ___. (Practice 11)",
-      "traduccion": "Ella habla inglés muy bien.",
-      "respuesta": "well",
-      "opciones": [
-        "well",
-        "good",
-        "goodly",
-        "best"
-      ],
-      "explicacion": "El adverbio de modo de 'good' es 'well'."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What rules do you have at home? (Practice 11)",
-      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
-      "respuesta": "I have to clean my room and do my homework.",
-      "opciones": [
-        "I have to clean my room and do my homework.",
-        "I went to the beach.",
-        "It is raining heavily.",
-        "She speaks very well."
-      ],
-      "explicacion": "'Have to' expresa obligaciones."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Irregular Past",
-      "pregunta": "Yesterday I ___ to the museum. (Practice 12)",
-      "traduccion": "Ayer fui al museo.",
-      "respuesta": "went",
-      "opciones": [
-        "went",
-        "go",
-        "goed",
-        "going"
-      ],
-      "explicacion": "El pasado irregular de 'go' es 'went'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Continuous",
-      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 12)",
-      "traduccion": "Ayer a las 8 PM estaba estudiando.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "were",
-        "am",
-        "did"
-      ],
-      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
-    }
-  ],
-  "9.º Grado": [
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador.",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home.",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018.",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school?",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador.",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home.",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018.",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school?",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 2)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 2)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 2)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 2)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 3)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 3)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 3)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 3)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 4)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 4)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 4)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 4)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 5)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 5)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 5)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 5)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 6)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 6)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 6)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 6)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 7)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 7)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 7)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 7)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 8)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 8)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 8)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 8)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 9)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 9)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 9)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 9)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 10)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 10)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 10)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 10)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 11)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 11)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "For / Since",
-      "pregunta": "We have lived here ___ 2018. (Practice 11)",
-      "traduccion": "Hemos vivido aquí desde 2018.",
-      "respuesta": "since",
-      "opciones": [
-        "since",
-        "for",
-        "ago",
-        "from"
-      ],
-      "explicacion": "'Since' indica el punto exacto de inicio."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: How long have you studied at your school? (Practice 11)",
-      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
-      "respuesta": "I have studied here for three years.",
-      "opciones": [
-        "I have studied here for three years.",
-        "I study tomorrow.",
-        "If it rains, I stay.",
-        "It is too hot."
-      ],
-      "explicacion": "'For' indica duración de tiempo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Present Perfect",
-      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 12)",
-      "traduccion": "He visitado tres provincias en Ecuador.",
-      "respuesta": "have",
-      "opciones": [
-        "have",
-        "has",
-        "am",
-        "was"
-      ],
-      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "First Conditional",
-      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 12)",
-      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
-      "respuesta": "will",
-      "opciones": [
-        "will",
-        "would",
-        "did",
-        "are"
-      ],
-      "explicacion": "First Conditional: If + Present Simple, will + verbo."
-    }
-  ],
-  "10.º Grado": [
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel.",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador.",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys.",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country?",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel.",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador.",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys.",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country?",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 2)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 2)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 2)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 2)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 3)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 3)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 3)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 3)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 4)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 4)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 4)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 4)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 5)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 5)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 5)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 5)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 6)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 6)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 6)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 6)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 7)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 7)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 7)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 7)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 8)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 8)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 8)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 8)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 9)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 9)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 9)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 9)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 10)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 10)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 10)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 10)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 11)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 11)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Used to",
-      "pregunta": "When I was a child, I ___ play with toys. (Practice 11)",
-      "traduccion": "Cuando era niño, solía jugar con juguetes.",
-      "respuesta": "used to",
-      "opciones": [
-        "used to",
-        "use to",
-        "am used to",
-        "using to"
-      ],
-      "explicacion": "'Used to' expresa hábitos del pasado."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: What would you do if you could visit any country? (Practice 11)",
-      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
-      "respuesta": "If I could visit any country, I would go to Japan.",
-      "opciones": [
-        "If I could visit any country, I would go to Japan.",
-        "I used to play soccer.",
-        "Coffee is grown here.",
-        "Turn off the lights."
-      ],
-      "explicacion": "Second Conditional usa 'could' y 'would'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Second Conditional",
-      "pregunta": "If I ___ a million dollars, I would travel. (Practice 12)",
-      "traduccion": "Si tuviera un millón de dólares, viajaría.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "will have",
-        "would have"
-      ],
-      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Passive Voice",
-      "pregunta": "Coffee ___ grown in Ecuador. (Practice 12)",
-      "traduccion": "El café es cultivado en Ecuador.",
-      "respuesta": "is",
-      "opciones": [
-        "is",
-        "are",
-        "has",
-        "did"
-      ],
-      "explicacion": "Voz pasiva presente singular: 'is + participio'."
-    }
-  ],
-  "1.º Bachillerato": [
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left.",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired.",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English.",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important?",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left.",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired.",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English.",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important?",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 2)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 2)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 2)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 2)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 3)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 3)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 3)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 3)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 4)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 4)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 4)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 4)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 5)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 5)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 5)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 5)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 6)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 6)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 6)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 6)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 7)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 7)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 7)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 7)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 8)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 8)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 8)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 8)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 9)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 9)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 9)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 9)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 10)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 10)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 10)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 10)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 11)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 11)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Gerund vs Infinitive",
-      "pregunta": "He enjoys ___ podcasts in English. (Practice 11)",
-      "traduccion": "Él disfruta escuchar podcasts en inglés.",
-      "respuesta": "listening to",
-      "opciones": [
-        "listening to",
-        "to listen",
-        "listen",
-        "listened"
-      ],
-      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Interview",
-      "pregunta": "Answer: Why is learning English important? (Practice 11)",
-      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
-      "respuesta": "It opens opportunities for university and international jobs.",
-      "opciones": [
-        "It opens opportunities for university and international jobs.",
-        "The train had left.",
-        "She enjoys listening to music.",
-        "Despite the rain, we went."
-      ],
-      "explicacion": "Argumentación clara en nivel B1."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Past Perfect",
-      "pregunta": "When we arrived, the train ___ already left. (Practice 12)",
-      "traduccion": "Cuando llegamos, el tren ya había salido.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "has",
-        "was",
-        "did"
-      ],
-      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Reported Speech",
-      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 12)",
-      "traduccion": "Ella dijo que estaba cansada.",
-      "respuesta": "was",
-      "opciones": [
-        "was",
-        "is",
-        "will be",
-        "has"
-      ],
-      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
-    }
-  ],
-  "2.º Bachillerato": [
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed.",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school.",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy.",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media?",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed.",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school.",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy.",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media?",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 2)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 2)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 2)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 2)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 3)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 3)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 3)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 3)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 4)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 4)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 4)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 4)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 5)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 5)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 5)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 5)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 6)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 6)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 6)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 6)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 7)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 7)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 7)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 7)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 8)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 8)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 8)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 8)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 9)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 9)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 9)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 9)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 10)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 10)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 10)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 10)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 11)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 11)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Idioms",
-      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 11)",
-      "traduccion": "¡Aprobar el examen fue pan comido!",
-      "respuesta": "piece of cake",
-      "opciones": [
-        "piece of cake",
-        "break a leg",
-        "under the weather",
-        "once in a blue moon"
-      ],
-      "explicacion": "'A piece of cake' significa algo muy fácil."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis",
-      "pregunta": "Answer: What are the pros and cons of social media? (Practice 11)",
-      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
-      "respuesta": "They keep us connected, however they can be a distraction.",
-      "opciones": [
-        "They keep us connected, however they can be a distraction.",
-        "If I had studied, I would have passed.",
-        "I wish I could fly.",
-        "It was a piece of cake."
-      ],
-      "explicacion": "'However' introduce un contraste formal."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Third Conditional",
-      "pregunta": "If I ___ studied harder, I would have passed. (Practice 12)",
-      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
-      "respuesta": "had",
-      "opciones": [
-        "had",
-        "have",
-        "would",
-        "did"
-      ],
-      "explicacion": "Third Conditional: If + had + participio, would have + participio."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Be used to",
-      "pregunta": "I am used to ___ early for school. (Practice 12)",
-      "traduccion": "Estoy acostumbrado a despertarme temprano.",
-      "respuesta": "waking up",
-      "opciones": [
-        "waking up",
-        "wake up",
-        "woke up",
-        "waken"
-      ],
-      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
-    }
-  ],
-  "3.º Bachillerato": [
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school.",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health.",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution.",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years?",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school.",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health.",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution.",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years?",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 2)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 2)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 2)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 2)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 3)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 3)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 3)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 3)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 4)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 4)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 4)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 4)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 5)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 5)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 5)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 5)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 6)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 6)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 6)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 6)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 7)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 7)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 7)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 7)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 8)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 8)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 8)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 8)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 9)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 9)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 9)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 9)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 10)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 10)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 10)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 10)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 11)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 11)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Phrasal Verbs",
-      "pregunta": "We need to ___ a creative solution. (Practice 11)",
-      "traduccion": "Necesitamos idear una solución creativa.",
-      "respuesta": "come up with",
-      "opciones": [
-        "come up with",
-        "put up with",
-        "get away with",
-        "run out of"
-      ],
-      "explicacion": "'Come up with' significa proponer o idear."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Job Interview",
-      "pregunta": "Answer: Where do you see yourself in five years? (Practice 11)",
-      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
-      "respuesta": "In five years, I will have completed my university degree.",
-      "opciones": [
-        "In five years, I will have completed my university degree.",
-        "I graduated yesterday.",
-        "What I need is rest.",
-        "Notwithstanding the cost, we bought it."
-      ],
-      "explicacion": "Respuesta profesional usando Future Perfect."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Future Perfect",
-      "pregunta": "By next July, I ___ graduated from high school. (Practice 12)",
-      "traduccion": "Para el próximo julio, me habré graduado.",
-      "respuesta": "will have",
-      "opciones": [
-        "will have",
-        "will be",
-        "have",
-        "am going"
-      ],
-      "explicacion": "Future Perfect: 'will have + participio pasado'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Academic Reporting",
-      "pregunta": "It is ___ that exercise improves mental health. (Practice 12)",
-      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
-      "respuesta": "believed",
-      "opciones": [
-        "believed",
-        "believe",
-        "believing",
-        "to believe"
-      ],
-      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
-    }
+
+  grado7: [
+    // --- TEMA 1: MEDIO AMBIENTE Y RECICLAJE (15 preguntas) ---
+    { tema: "Environment & Recycling", img: "♻️📦", imgLabel: "Recycle", q: "Using paper, plastic, and glass again to make new things:", opts: ["Recycle", "Pollute", "Burn", "Waste"], ans: 0, exp: "Recycle significa reciclar." },
+    { tema: "Environment & Recycling", img: "🌍🛡️", imgLabel: "Protect", q: "We must _____ our planet from pollution.", opts: ["protect", "destroy", "pollute", "ignore"], ans: 0, exp: "Protect significa proteger." },
+    { tema: "Environment & Recycling", img: "🌱🌲", imgLabel: "Plant trees", q: "To help forests grow, students can _____ trees.", opts: ["plant", "cut down", "burn", "trash"], ans: 0, exp: "Plant trees es plantar árboles." },
+    { tema: "Environment & Recycling", img: "💡🔌", imgLabel: "Save energy", q: "Turn off the lights when you leave a room to _____ energy.", opts: ["save", "waste", "lose", "spend"], ans: 0, exp: "Save energy es ahorrar energía." },
+    { tema: "Environment & Recycling", img: "🚰🪥", imgLabel: "Turn off", q: "While brushing your teeth, _____ the water tap.", opts: ["turn off", "turn on", "break", "open"], ans: 0, exp: "Turn off es cerrar/apagar el grifo." },
+    { tema: "Environment & Recycling", img: "🛍️♻️", imgLabel: "Reusable bags", q: "Use _____ shopping bags instead of single-use plastic.", opts: ["reusable", "disposable", "broken", "dirty"], ans: 0, exp: "Reusable significa reutilizable." },
+    { tema: "Environment & Recycling", img: "🏭💨", imgLabel: "Air pollution", q: "Smoke from factories and cars causes _____.", opts: ["air pollution", "clean air", "fresh water", "recycling"], ans: 0, exp: "Air pollution es contaminación del aire." },
+    { tema: "Environment & Recycling", img: "🐢🌊", imgLabel: "Marine life", q: "Plastic in the ocean hurts turtles and _____ life.", opts: ["marine", "desert", "space", "city"], ans: 0, exp: "Marine life es vida marina." },
+    { tema: "Environment & Recycling", img: "☀️🔋", imgLabel: "Solar energy", q: "Clean electricity made from sunlight is _____ energy.", opts: ["solar", "coal", "oil", "gas"], ans: 0, exp: "Solar energy es energía solar." },
+    { tema: "Environment & Recycling", img: "🗑️🎨", imgLabel: "Sort bins", q: "Put plastic, paper, and organic waste in different _____.", opts: ["bins", "beds", "books", "shoes"], ans: 0, exp: "Bins son contenedores/basureros." },
+    { tema: "Environment & Recycling", img: "💧🚫", imgLabel: "Don't waste water", q: "Fresh water is precious; we shouldn't _____ it.", opts: ["waste", "save", "protect", "clean"], ans: 0, exp: "Waste significa desperdiciar." },
+    { tema: "Environment & Recycling", img: "🪓🌲", imgLabel: "Deforestation", q: "Cutting down too many trees in a forest is called...", opts: ["deforestation", "reforestation", "recycling", "gardening"], ans: 0, exp: "Deforestation es deforestación." },
+    { tema: "Environment & Recycling", img: "🚲🌿", imgLabel: "Eco-friendly", q: "Riding a bike instead of driving a car is _____.", opts: ["eco-friendly", "polluting", "harmful", "wasteful"], ans: 0, exp: "Eco-friendly significa amigable con el ambiente." },
+    { tema: "Environment & Recycling", img: "🔋🔄", imgLabel: "Rechargeable", q: "Use _____ batteries to reduce toxic waste.", opts: ["rechargeable", "single-use", "broken", "old"], ans: 0, exp: "Rechargeable es recargable." },
+    { tema: "Environment & Recycling", img: "🌎♻️", imgLabel: "Three R's", q: "What are the Three R's of the environment?", opts: ["Reduce, Reuse, Recycle", "Run, Read, Rest", "Red, Round, Right", "Rain, River, Rock"], ans: 0, exp: "Las 3 R: Reducir, Reutilizar y Reciclar." },
+
+    // --- TEMA 2: BIOGRAFÍAS, PROFESIONES DEL FUTURO, CULTURA Y CONECTORES DE SECUENCIA (20 preguntas) ---
+    { tema: "Culture, Jobs & Connectors", img: "📖👤", imgLabel: "Biography", q: "A true story written about a real person's life:", opts: ["Biography", "Fairy tale", "Recipe", "Dictionary"], ans: 0, exp: "Biography significa biografía." },
+    { tema: "Culture, Jobs & Connectors", img: "🔬🧪", imgLabel: "Scientist", q: "Marie Curie and Albert Einstein were famous _____.", opts: ["scientists", "chefs", "pilots", "athletes"], ans: 0, exp: "Scientists son científicos." },
+    { tema: "Culture, Jobs & Connectors", img: "🎨🖼️", imgLabel: "Painter", q: "Oswaldo Guayasamín was a famous Ecuadorian _____.", opts: ["painter", "astronaut", "soccer player", "singer"], ans: 0, exp: "Oswaldo Guayasamín fue un gran pintor ecuatoriano." },
+    { tema: "Culture, Jobs & Connectors", img: "🤖⚙️", imgLabel: "Robotics engineer", q: "A future job designing intelligent machines:", opts: ["Robotics engineer", "Blacksmith", "Carriage driver", "Telegraph operator"], ans: 0, exp: "Robotics engineer es ingeniero en robótica." },
+    { tema: "Culture, Jobs & Connectors", img: "💻🎮", imgLabel: "Software developer", q: "A person who creates apps, games, and websites:", opts: ["Software developer", "Farmer", "Baker", "Carpenter"], ans: 0, exp: "Software developer es desarrollador de software." },
+    { tema: "Culture, Jobs & Connectors", img: "🌱🌍", imgLabel: "Environmental scientist", q: "A specialist who studies climate and protects ecosystems:", opts: ["Environmental scientist", "Actor", "Magician", "Clown"], ans: 0, exp: "Environmental scientist es científico ambiental." },
+    { tema: "Culture, Jobs & Connectors", img: "☀️🎉", imgLabel: "Festival", q: "Inti Raymi is a traditional Andean _____ in Ecuador.", opts: ["festival", "sport", "planet", "device"], ans: 0, exp: "Inti Raymi es una festividad tradicional." },
+    { tema: "Culture, Jobs & Connectors", img: "1️⃣🧼", imgLabel: "Connector: First", q: "Sequence: '_____, wash your hands. Then, prepare the food.'", opts: ["First", "Finally", "Yesterday", "Never"], ans: 0, exp: "'First' (Primero) inicia una secuencia de pasos." },
+    { tema: "Culture, Jobs & Connectors", img: "2️⃣🍝", imgLabel: "Connector: Next", q: "Sequence: 'First, boil the water. _____, add the pasta.'", opts: ["Next", "First", "Finally", "Before"], ans: 0, exp: "'Next' o 'Then' (Luego/A continuación) indica el paso siguiente." },
+    { tema: "Culture, Jobs & Connectors", img: "🏁🍲", imgLabel: "Connector: Finally", q: "Sequence: '_____, serve the hot soup and enjoy!'", opts: ["Finally", "First", "Next", "Second"], ans: 0, exp: "'Finally' (Finalmente) cierra la secuencia." },
+    { tema: "Culture, Jobs & Connectors", img: "💡⚡", imgLabel: "Inventor", q: "Thomas Edison and Nikola Tesla were famous _____.", opts: ["inventors", "dancers", "farmers", "tailors"], ans: 0, exp: "Inventors son inventores." },
+    { tema: "Culture, Jobs & Connectors", img: "🚀🌕", imgLabel: "Space tourism guide", q: "In the future, a _____ might lead trips to the Moon!", opts: ["space tourism guide", "bus driver", "librarian", "postman"], ans: 0, exp: "Profesión del futuro: guía de turismo espacial." },
+    { tema: "Culture, Jobs & Connectors", img: "🎭🎶", imgLabel: "Culture", q: "Music, food, language, and traditions of a country:", opts: ["Culture", "Weather", "Math", "Traffic"], ans: 0, exp: "Culture significa cultura." },
+    { tema: "Culture, Jobs & Connectors", img: "👶📅", imgLabel: "Born in", q: "Biography: 'Matilde Hidalgo was _____ in Loja in 1889.'", opts: ["born", "lived", "went", "made"], ans: 0, exp: "'Was born' significa nació." },
+    { tema: "Culture, Jobs & Connectors", img: "🎓🩺", imgLabel: "Graduated", q: "Biography: 'She _____ from university as a medical doctor.'", opts: ["graduated", "played", "slept", "ate"], ans: 0, exp: "Graduated significa se graduó." },
+    { tema: "Culture, Jobs & Connectors", img: "3️⃣📝", imgLabel: "After that", q: "Sequence: 'First, read the text. _____, answer the questions.'", opts: ["After that", "First", "Finally", "Once"], ans: 0, exp: "'After that' significa después de eso." },
+    { tema: "Culture, Jobs & Connectors", img: "🌐🤝", imgLabel: "Global citizen", q: "Someone who respects all cultures and cares for the world:", opts: ["Global citizen", "Tourist", "Stranger", "Competitor"], ans: 0, exp: "Global citizen es ciudadano global." },
+    { tema: "Culture, Jobs & Connectors", img: "🏆✨", imgLabel: "Achievement", q: "Winning a Nobel Prize is a great _____.", opts: ["achievement", "mistake", "accident", "problem"], ans: 0, exp: "Achievement significa logro." },
+    { tema: "Culture, Jobs & Connectors", img: "🧬🏥", imgLabel: "Biomedical engineer", q: "A future career creating artificial organs and medical tech:", opts: ["Biomedical engineer", "Chef", "Painter", "Driver"], ans: 0, exp: "Biomedical engineer es ingeniero biomédico." },
+    { tema: "Culture, Jobs & Connectors", img: "🎊🎆", imgLabel: "Celebrate", q: "People around the world _____ New Year's Eve with fireworks.", opts: ["celebrate", "forget", "cancel", "hide"], ans: 0, exp: "Celebrate significa celebrar." },
+
+    // --- TEMA 3: PAST SIMPLE CONSOLIDADO (AFIRMATIVO, NEGATIVO DIDN'T, PREGUNTAS DID) (20 preguntas) ---
+    { tema: "Past Simple Full", img: "🚫🏫", imgLabel: "Didn't + base", q: "Past negative: 'I _____ go to school yesterday because it was Sunday.'", opts: ["didn't", "don't", "wasn't", "not"], ans: 0, exp: "En pasado negativo usamos 'didn't' + verbo en forma base." },
+    { tema: "Past Simple Full", img: "🍕🚫", imgLabel: "Base verb after didn't", q: "Choose the correct sentence:", opts: ["She didn't eat pizza.", "She didn't ate pizza.", "She didn't eats pizza.", "She not ate pizza."], ans: 0, exp: "Después de 'didn't', el verbo principal vuelve a su forma base ('eat', no 'ate')." },
+    { tema: "Past Simple Full", img: "❓⚽", imgLabel: "Did + subject + base", q: "Past question: '_____ you watch the soccer match last night?'", opts: ["Did", "Do", "Does", "Were"], ans: 0, exp: "Las preguntas en Past Simple empiezan con 'Did'." },
+    { tema: "Past Simple Full", img: "✈️❓", imgLabel: "Base verb after Did", q: "Complete: 'Where did they _____ on vacation?'", opts: ["go", "went", "gone", "going"], ans: 0, exp: "Con el auxiliar 'did', el verbo va en forma base: 'go'." },
+    { tema: "Past Simple Full", img: "✅👍", imgLabel: "Yes, I did", q: "'Did you finish your project?' - 'Yes, I _____.'", opts: ["did", "do", "was", "have"], ans: 0, exp: "Respuesta corta afirmativa con Did: 'Yes, I did.'" },
+    { tema: "Past Simple Full", img: "❌📱", imgLabel: "No, she didn't", q: "'Did Maria call you?' - 'No, she _____.'", opts: ["didn't", "doesn't", "wasn't", "isn't"], ans: 0, exp: "Respuesta corta negativa con Did: 'No, she didn't.'" },
+    { tema: "Past Simple Full", img: "✍️📚", imgLabel: "Write -> Wrote", q: "Past Simple: 'Gabriel García Márquez _____ famous novels.'", opts: ["wrote", "writed", "write", "written"], ans: 0, exp: "Write -> wrote." },
+    { tema: "Past Simple Full", img: "🥇🚴", imgLabel: "Win -> Won", q: "Past Simple: 'Richard Carapaz _____ an Olympic gold medal!'", opts: ["won", "winned", "win", "wins"], ans: 0, exp: "Win -> won." },
+    { tema: "Past Simple Full", img: "🗣️🌐", imgLabel: "Speak -> Spoke", q: "Past Simple: 'The guide _____ English and Spanish.'", opts: ["spoke", "speaked", "speak", "speaks"], ans: 0, exp: "Speak -> spoke." },
+    { tema: "Past Simple Full", img: "🎁🚲", imgLabel: "Give -> Gave", q: "Past Simple: 'My parents _____ me a bike for my birthday.'", opts: ["gave", "gived", "give", "gives"], ans: 0, exp: "Give -> gave." },
+    { tema: "Past Simple Full", img: "🦈🚫", imgLabel: "Didn't see", q: "'They _____ see any sharks at the beach.'", opts: ["didn't", "weren't", "don't", "haven't"], ans: 0, exp: "Negación de 'saw' -> 'didn't see'." },
+    { tema: "Past Simple Full", img: "🎬⏰", imgLabel: "Did start", q: "'What time _____ the movie start?'", opts: ["did", "was", "does", "is"], ans: 0, exp: "Pregunta en pasado con verbo de acción (start): 'did'." },
+    { tema: "Past Simple Full", img: "🏃‍♂️🏅", imgLabel: "Run -> Ran", q: "Past Simple: 'The athlete _____ 10 kilometers yesterday.'", opts: ["ran", "runned", "run", "runs"], ans: 0, exp: "Run -> ran." },
+    { tema: "Past Simple Full", img: "♻️🎨", imgLabel: "Make -> Made", q: "Past Simple: 'We _____ a poster about recycling.'", opts: ["made", "maked", "make", "makes"], ans: 0, exp: "Make -> made." },
+    { tema: "Past Simple Full", img: "📖✨", imgLabel: "Read -> Read", q: "Past Simple: 'Yesterday, I _____ three chapters of my book.'", opts: ["read", "readed", "reads", "reading"], ans: 0, exp: "El pasado de 'read' se escribe igual ('read', pronunciado /red/)." },
+    { tema: "Past Simple Full", img: "🏖️🚫", imgLabel: "Didn't have", q: "'We _____ classes yesterday because of the holiday.'", opts: ["didn't have", "didn't had", "hadn't", "don't had"], ans: 0, exp: "Negación en pasado de 'have' -> 'didn't have'." },
+    { tema: "Past Simple Full", img: "❓📝", imgLabel: "Did Carlos study?", q: "'_____ Carlos study for the test?'", opts: ["Did", "Was", "Is", "Has"], ans: 0, exp: "Pregunta en pasado -> 'Did Carlos study...?'" },
+    { tema: "Past Simple Full", img: "✈️☁️", imgLabel: "Fly -> Flew", q: "Past Simple: 'The plane _____ from Quito to Guayaquil.'", opts: ["flew", "flied", "fly", "flies"], ans: 0, exp: "Fly -> flew." },
+    { tema: "Past Simple Full", img: "🤝🏫", imgLabel: "Meet -> Met", q: "Past Simple: 'I _____ my new classmates on Monday.'", opts: ["met", "meeted", "meet", "meets"], ans: 0, exp: "Meet -> met." },
+    { tema: "Past Simple Full", img: "👶💤", imgLabel: "Sleep -> Slept", q: "Past Simple: 'The baby _____ for ten hours last night.'", opts: ["slept", "sleeped", "sleep", "sleeps"], ans: 0, exp: "Sleep -> slept." },
+
+    // --- TEMA 4: SUPERLATIVES, GOING TO, WILL & OBJECT PRONOUNS (35 preguntas) ---
+    { tema: "Superlatives & Future", img: "🦒👑", imgLabel: "The tallest", q: "The giraffe is _____ land animal in the world.", opts: ["the tallest", "taller than", "the most tall", "tallest"], ans: 0, exp: "Superlativo corto: 'the + adjetivo-est' -> the tallest." },
+    { tema: "Superlatives & Future", img: "🐋🌊", imgLabel: "The biggest", q: "The blue whale is _____ animal on Earth.", opts: ["the biggest", "bigger than", "the most big", "biggest"], ans: 0, exp: "Big -> the biggest." },
+    { tema: "Superlatives & Future", img: "🏔️☁️", imgLabel: "The highest", q: "Mount Everest is _____ mountain in the world.", opts: ["the highest", "higher than", "the most high", "high"], ans: 0, exp: "High -> the highest." },
+    { tema: "Superlatives & Future", img: "💎💰", imgLabel: "The most expensive", q: "That diamond ring is _____ item in the store.", opts: ["the most expensive", "the expensivest", "more expensive", "most expensive"], ans: 0, exp: "Adjetivo largo: 'the most + adjetivo'." },
+    { tema: "Superlatives & Future", img: "🔬⭐", imgLabel: "The most interesting", q: "Science is _____ subject for me!", opts: ["the most interesting", "the interestingest", "more interesting", "interesting"], ans: 0, exp: "Interesting -> the most interesting." },
+    { tema: "Superlatives & Future", img: "🍫🏆", imgLabel: "The best", q: "Ecuadorian chocolate is _____ in the world!", opts: ["the best", "the goodest", "the better", "best"], ans: 0, exp: "Superlativo irregular de 'good' -> 'the best'." },
+    { tema: "Superlatives & Future", img: "⛈️⚠️", imgLabel: "The worst", q: "Yesterday's storm was _____ weather of the year.", opts: ["the worst", "the baddest", "the worse", "worst"], ans: 0, exp: "Superlativo irregular de 'bad' -> 'the worst'." },
+    { tema: "Superlatives & Future", img: "😂📺", imgLabel: "The funniest", q: "That cartoon is _____ show on TV!", opts: ["the funniest", "the funnyest", "the most funny", "funnier"], ans: 0, exp: "Funny -> the funniest." },
+    { tema: "Superlatives & Future", img: "👵👴", imgLabel: "Going to (Plan)", q: "Plan: 'I _____ visit my grandparents this weekend.'", opts: ["am going to", "will to", "going to", "am go to"], ans: 0, exp: "Planes e intenciones: 'am/is/are + going to + verbo'." },
+    { tema: "Superlatives & Future", img: "🎓🩺", imgLabel: "Is going to", q: "Plan: 'Maria _____ study medicine at university.'", opts: ["is going to", "are going to", "am going to", "going to"], ans: 0, exp: "Con 'Maria' (She) usamos 'is going to'." },
+    { tema: "Superlatives & Future", img: "⚽🏆", imgLabel: "Are going to", q: "Plan: 'They _____ play a championship match tomorrow.'", opts: ["are going to", "is going to", "am going to", "will to"], ans: 0, exp: "Con 'They' usamos 'are going to'." },
+    { tema: "Superlatives & Future", img: "📺🚫", imgLabel: "Aren't going to", q: "'We _____ watch TV tonight; we have to study.'", opts: ["aren't going to", "isn't going to", "not going to", "won't to"], ans: 0, exp: "Negación con 'We': 'aren't going to'." },
+    { tema: "Superlatives & Future", img: "❓☀️", imgLabel: "Going to Question", q: "'What _____ you going to do next summer?'", opts: ["are", "is", "do", "will"], ans: 0, exp: "Pregunta con 'you': 'What are you going to do?'" },
+    { tema: "Superlatives & Future", img: "🚀🔴", imgLabel: "Will (Prediction)", q: "Prediction: 'In 2050, people _____ live on Mars.'", opts: ["will", "are go", "going", "did"], ans: 0, exp: "Para predicciones simples usamos 'will + verbo base'." },
+    { tema: "Superlatives & Future", img: "🤝📚", imgLabel: "Will (Promise)", q: "Promise: 'Don't worry, I _____ help you with your homework!'", opts: ["will", "am going", "did", "was"], ans: 0, exp: "Para promesas espontáneas usamos 'will'." },
+    { tema: "Superlatives & Future", img: "🤖👩‍🏫", imgLabel: "Won't", q: "'Robots _____ replace good teachers!'", opts: ["won't", "willn't", "not will", "aren't will"], ans: 0, exp: "La forma negativa de 'will' es 'won't'." },
+    { tema: "Superlatives & Future", img: "🌌❓", imgLabel: "Will Question", q: "'_____ humans travel to other galaxies in the future?'", opts: ["Will", "Are", "Do", "Did"], ans: 0, exp: "Pregunta con 'Will': 'Will humans travel...?'" },
+    { tema: "Superlatives & Future", img: "📦🙋‍♂️", imgLabel: "Object Pronoun: me", q: "'Can you help _____ with this heavy box?'", opts: ["me", "I", "my", "mine"], ans: 0, exp: "Después del verbo va el pronombre objeto: 'me'." },
+    { tema: "Superlatives & Future", img: "📞👉", imgLabel: "Object Pronoun: you", q: "'I will call _____ tonight at 7:00.'", opts: ["you", "your", "yours", "he"], ans: 0, exp: "El pronombre objeto de 'you' es 'you'." },
+    { tema: "Superlatives & Future", img: "👦🪑", imgLabel: "Object Pronoun: him", q: "'Carlos is my friend. I always sit next to _____.'", opts: ["him", "he", "his", "she"], ans: 0, exp: "Para un varón (Carlos) después de verbo/preposición usamos 'him'." },
+    { tema: "Superlatives & Future", img: "👧📘", imgLabel: "Object Pronoun: her", q: "'Where is Sofia? I have a book for _____.'", opts: ["her", "she", "hers", "him"], ans: 0, exp: "Para una mujer (Sofia) usamos 'her'." },
+    { tema: "Superlatives & Future", img: "🐶🦴", imgLabel: "Object Pronoun: it", q: "'Look at that cute puppy! Let's feed _____.'", opts: ["it", "he", "she", "them"], ans: 0, exp: "Para un animal u objeto usamos 'it'." },
+    { tema: "Superlatives & Future", img: "👩‍🏫👫", imgLabel: "Object Pronoun: us", q: "'Our teacher tells _____ interesting stories.'", opts: ["us", "we", "our", "they"], ans: 0, exp: "El pronombre objeto de 'we' es 'us'." },
+    { tema: "Superlatives & Future", img: "🍌😋", imgLabel: "Object Pronoun: them", q: "'I love bananas! I eat _____ every morning.'", opts: ["them", "they", "their", "it"], ans: 0, exp: "Para plural (bananas) usamos 'them'." },
+    { tema: "Superlatives & Future", img: "🎁👨", imgLabel: "Object Pronoun: him", q: "'It's Dad's birthday. Let's buy a gift for _____.'", opts: ["him", "he", "his", "her"], ans: 0, exp: "Para Dad (masculino) usamos 'him'." },
+    { tema: "Superlatives & Future", img: "📱🔍", imgLabel: "Object Pronoun: it", q: "'I lost my phone. Can you help me find _____?'", opts: ["it", "them", "him", "her"], ans: 0, exp: "My phone = singular objeto -> 'it'." },
+    { tema: "Superlatives & Future", img: "⚡🏃", imgLabel: "The fastest", q: "Usain Bolt was _____ runner in the world.", opts: ["the fastest", "faster than", "the most fast", "fast"], ans: 0, exp: "Fast -> the fastest." },
+    { tema: "Superlatives & Future", img: "🌊🤿", imgLabel: "The deepest", q: "The Pacific Ocean is _____ ocean on Earth.", opts: ["the deepest", "deeper than", "the most deep", "deep"], ans: 0, exp: "Deep -> the deepest." },
+    { tema: "Superlatives & Future", img: "☀️🌤️", imgLabel: "Will be", q: "'Look at the clear sky! Tomorrow _____ sunny.'", opts: ["will be", "going be", "is go", "was"], ans: 0, exp: "Predicción: 'will be'." },
+    { tema: "Superlatives & Future", img: "🎫🚌", imgLabel: "Is going to travel", q: "'Ana already bought her ticket. She _____ travel to Loja.'", opts: ["is going to", "will to", "are going to", "am going to"], ans: 0, exp: "Plan ya decidido con boleto comprado: 'is going to'." },
+    { tema: "Superlatives & Future", img: "👩‍🏫💖", imgLabel: "Respect her", q: "'Miss Elena is great. All students respect _____.'", opts: ["her", "she", "him", "them"], ans: 0, exp: "Miss Elena (ella) -> 'her'." },
+    { tema: "Superlatives & Future", img: "👵🏡", imgLabel: "Visited us", q: "'Grandma visited _____ last Sunday.'", opts: ["us", "we", "our", "I"], ans: 0, exp: "A nosotros -> 'us'." },
+    { tema: "Superlatives & Future", img: "⭐🌌", imgLabel: "The brightest", q: "Sirius is _____ star in the night sky.", opts: ["the brightest", "brighter than", "the most bright", "bright"], ans: 0, exp: "Bright -> the brightest." },
+    { tema: "Superlatives & Future", img: "💖🤝", imgLabel: "Won't forget", q: "'Thank you for everything! We _____ forget you.'", opts: ["won't", "aren't going", "didn't", "don't"], ans: 0, exp: "Promesa negativa: 'won't'." },
+    { tema: "Superlatives & Future", img: "📚🪑", imgLabel: "Put them", q: "'These books are heavy. Put _____ on the desk.'", opts: ["them", "it", "they", "us"], ans: 0, exp: "These books (plural) -> 'them'." }
   ]
 };
+// =========================================================================
+// BANCO EXPANDIDO DE EJERCICIOS EXTRAS (8.º EGB A 3.º BACHILLERATO)
+// =========================================================================
+
+const BANCO_PREGUNTAS_EXTRA = {
+  grado8: [
+    // --- TEMA 1: PERSONALIDAD, VIDA DIGITAL Y DEPORTES (25 preguntas) ---
+    { tema: "Personality & Digital Life", img: "🤝😊", imgLabel: "Friendly", q: "Someone who is kind, warm, and easy to talk to is...", opts: ["friendly", "selfish", "rude", "lazy"], ans: 0, exp: "Friendly significa amigable." },
+    { tema: "Personality & Digital Life", img: "📚💪", imgLabel: "Hard-working", q: "A student who puts a lot of effort into studying is...", opts: ["hard-working", "lazy", "shy", "careless"], ans: 0, exp: "Hard-working significa trabajador/esforzado." },
+    { tema: "Personality & Digital Life", img: "😳🙈", imgLabel: "Shy", q: "Someone who feels nervous talking to new people is...", opts: ["shy", "talkative", "brave", "loud"], ans: 0, exp: "Shy significa tímido." },
+    { tema: "Personality & Digital Life", img: "🎁❤️", imgLabel: "Generous", q: "Someone who likes sharing and helping others is...", opts: ["generous", "greedy", "selfish", "mean"], ans: 0, exp: "Generous significa generoso." },
+    { tema: "Personality & Digital Life", img: "🗣️💬", imgLabel: "Talkative", q: "A person who loves chatting all the time is...", opts: ["talkative", "quiet", "shy", "silent"], ans: 0, exp: "Talkative significa conversador." },
+    { tema: "Personality & Digital Life", img: "😴🛋️", imgLabel: "Lazy", q: "Someone who avoids work or exercise is...", opts: ["lazy", "active", "energetic", "diligent"], ans: 0, exp: "Lazy significa perezoso." },
+    { tema: "Personality & Digital Life", img: "🔒🛡️", imgLabel: "Privacy settings", q: "On social media, adjust your _____ to control who sees your posts.", opts: ["privacy settings", "screen brightness", "volume", "battery"], ans: 0, exp: "Privacy settings son los ajustes de privacidad." },
+    { tema: "Personality & Digital Life", img: "🚫👤", imgLabel: "Cyberbullying", q: "Sending mean or hurtful messages online is called...", opts: ["cyberbullying", "networking", "streaming", "coding"], ans: 0, exp: "Cyberbullying es ciberacoso." },
+    { tema: "Personality & Digital Life", img: "🔑🔐", imgLabel: "Strong password", q: "Never share your _____ with strangers online.", opts: ["password", "favorite color", "hobby", "music taste"], ans: 0, exp: "Password es contraseña." },
+    { tema: "Personality & Digital Life", img: "📰🔍", imgLabel: "Fake news", q: "Always verify sources before sharing _____ on social media.", opts: ["fake news", "verified facts", "textbooks", "homework"], ans: 0, exp: "Fake news son noticias falsas." },
+    { tema: "Personality & Digital Life", img: "🏊‍♀️🏅", imgLabel: "Go swimming", q: "Sports collocation: We _____ swimming every Saturday.", opts: ["go", "play", "do", "make"], ans: 0, exp: "Con deportes terminados en -ing usamos 'go' (go swimming)." },
+    { tema: "Personality & Digital Life", img: "🥋🧘", imgLabel: "Do karate", q: "Sports collocation: She _____ karate after school.", opts: ["does", "plays", "goes", "makes"], ans: 0, exp: "Con artes marciales o ejercicios individuales usamos 'do' (do karate)." },
+    { tema: "Personality & Digital Life", img: "🏀⚽", imgLabel: "Play basketball", q: "Sports collocation: They _____ basketball on the court.", opts: ["play", "go", "do", "have"], ans: 0, exp: "Con deportes de pelota y equipo usamos 'play'." },
+    { tema: "Personality & Digital Life", img: "🚴‍♂️🏔️", imgLabel: "Go cycling", q: "Sports collocation: Ecuadorians love to _____ cycling.", opts: ["go", "play", "do", "take"], ans: 0, exp: "Go cycling (andar en bicicleta/ciclismo)." },
+    { tema: "Personality & Digital Life", img: "🤸‍♀️🏅", imgLabel: "Do gymnastics", q: "Sports collocation: My sister _____ gymnastics.", opts: ["does", "plays", "goes", "runs"], ans: 0, exp: "Do gymnastics (hacer gimnasia)." },
+    { tema: "Personality & Digital Life", img: "🧠💡", imgLabel: "Creative", q: "Someone who has original and imaginative ideas is...", opts: ["creative", "boring", "clumsy", "stubborn"], ans: 0, exp: "Creative significa creativo." },
+    { tema: "Personality & Digital Life", img: "⚖️🤝", imgLabel: "Honest", q: "A person who always tells the truth is...", opts: ["honest", "dishonest", "fake", "rude"], ans: 0, exp: "Honest significa honesto." },
+    { tema: "Personality & Digital Life", img: "📱👣", imgLabel: "Digital footprint", q: "Everything you post online leaves a permanent _____.", opts: ["digital footprint", "paper trail", "shoe print", "shadow"], ans: 0, exp: "Digital footprint es la huella digital." },
+    { tema: "Personality & Digital Life", img: "⚠️🎣", imgLabel: "Phishing", q: "Suspicious emails asking for bank data are a _____ scam.", opts: ["phishing", "fishing", "gaming", "streaming"], ans: 0, exp: "Phishing es suplantación de identidad/estafa digital." },
+    { tema: "Personality & Digital Life", img: "🏐🏖️", imgLabel: "Play volleyball", q: "Sports collocation: Let's _____ volleyball at the beach!", opts: ["play", "do", "go", "make"], ans: 0, exp: "Play volleyball." },
+    { tema: "Personality & Digital Life", img: "🥾🌲", imgLabel: "Go hiking", q: "Sports collocation: We _____ hiking in Cajas National Park.", opts: ["go", "play", "do", "make"], ans: 0, exp: "Go hiking (hacer senderismo)." },
+    { tema: "Personality & Digital Life", img: "🦁🛡️", imgLabel: "Brave", q: "Someone who faces danger or challenges without fear is...", opts: ["brave", "coward", "shy", "sleepy"], ans: 0, exp: "Brave significa valiente." },
+    { tema: "Personality & Digital Life", img: "🧘‍♂️🕰️", imgLabel: "Patient", q: "Someone who waits calmly without getting angry is...", opts: ["patient", "impatient", "rude", "nervous"], ans: 0, exp: "Patient significa paciente." },
+    { tema: "Personality & Digital Life", img: "📲💬", imgLabel: "Upload / Post", q: "To publish a photo or video on social media:", opts: ["Upload / Post", "Delete", "Erase", "Unplug"], ans: 0, exp: "Upload/Post significa subir o publicar contenido." },
+    { tema: "Personality & Digital Life", img: "🤝🌐", imgLabel: "Respectful", q: "Good digital citizens are always _____ in comments.", opts: ["respectful", "aggressive", "toxic", "abusive"], ans: 0, exp: "Respectful significa respetuoso." },
+
+    // --- TEMA 2: PAST CONTINUOUS & PAST SIMPLE + WHEN / WHILE (25 preguntas) ---
+    { tema: "Past Continuous & When/While", img: "📖🌧️", imgLabel: "Was reading", q: "At 8 PM last night, I _____ a book.", opts: ["was reading", "were reading", "am reading", "readed"], ans: 0, exp: "Past Continuous con 'I': was + verbo-ing (was reading)." },
+    { tema: "Past Continuous & When/While", img: "⚽🌤️", imgLabel: "Were playing", q: "Yesterday afternoon, they _____ soccer in the rain.", opts: ["were playing", "was playing", "are playing", "played"], ans: 0, exp: "Past Continuous con 'They': were + verbo-ing." },
+    { tema: "Past Continuous & When/While", img: "📞🍳", imgLabel: "Was cooking", q: "'Mom _____ dinner when the phone rang.'", opts: ["was cooking", "cooked", "is cooking", "were cooking"], ans: 0, exp: "Acción larga en progreso (was cooking) interrumpida por acción corta (when the phone rang)." },
+    { tema: "Past Continuous & When/While", img: "⚡💻", imgLabel: "When", q: "'I was doing my homework _____ the lights went out.'", opts: ["when", "while", "during", "for"], ans: 0, exp: "'When' suele introducir la acción corta en Past Simple que interrumpe." },
+    { tema: "Past Continuous & When/While", img: "🎧🚶", imgLabel: "While", q: "'_____ she was walking to school, she saw a rainbow.'", opts: ["While", "When", "Ago", "Last"], ans: 0, exp: "'While' (mientras) introduce la acción continua en progreso (was walking)." },
+    { tema: "Past Continuous & When/While", img: "🎶📚", imgLabel: "Was listening", q: "'While I was studying, my brother _____ to music.'", opts: ["was listening", "listened", "is listening", "listens"], ans: 0, exp: "Dos acciones largas simultáneas con 'while' usan Past Continuous en ambas cláusulas." },
+    { tema: "Past Continuous & When/While", img: "🚫😴", imgLabel: "Weren't", q: "'We _____ sleeping at midnight; we were watching the fireworks.'", opts: ["weren't", "wasn't", "didn't", "aren't"], ans: 0, exp: "Negación de 'We were' -> 'weren't sleeping'." },
+    { tema: "Past Continuous & When/While", img: "🚫📺", imgLabel: "Wasn't", q: "'Carlos _____ watching TV when I arrived.'", opts: ["wasn't", "weren't", "didn't", "isn't"], ans: 0, exp: "Negación con 'Carlos' (He) -> 'wasn't watching'." },
+    { tema: "Past Continuous & When/While", img: "❓🕵️", imgLabel: "Were you doing?", q: "'What _____ you doing yesterday at 5:00 PM?'", opts: ["were", "was", "did", "are"], ans: 0, exp: "Pregunta en Past Continuous con 'you': 'What were you doing?'" },
+    { tema: "Past Continuous & When/While", img: "🌧️🚗", imgLabel: "Was raining", q: "'It _____ heavily when we left the house.'", opts: ["was raining", "were raining", "rains", "is raining"], ans: 0, exp: "It -> was raining." },
+    { tema: "Past Continuous & When/While", img: "🚴💥", imgLabel: "Fell", q: "'He was riding his bike fast when he _____.'", opts: ["fell", "was falling", "falls", "falling"], ans: 0, exp: "La caída es una acción puntual que interrumpe: Past Simple ('fell')." },
+    { tema: "Past Continuous & When/While", img: "📸🦁", imgLabel: "Took", q: "'While the lion was sleeping, the tourist _____ a photo.'", opts: ["took", "was taking", "takes", "taken"], ans: 0, exp: "Acción puntual durante otra en progreso: Past Simple ('took')." },
+    { tema: "Past Continuous & When/While", img: "✍️👩‍🏫", imgLabel: "Was explaining", q: "'The teacher _____ the lesson while students were taking notes.'", opts: ["was explaining", "explained", "explains", "were explaining"], ans: 0, exp: "Acciones paralelas en progreso: 'was explaining'." },
+    { tema: "Past Continuous & When/While", img: "🐕🏃", imgLabel: "Were running", q: "'The dogs _____ in the yard when it started to rain.'", opts: ["were running", "was running", "ran", "run"], ans: 0, exp: "The dogs (plural) -> 'were running'." },
+    { tema: "Past Continuous & When/While", img: "❓👧", imgLabel: "Was Ana studying?", q: "'_____ Ana studying when you called her?'", opts: ["Was", "Were", "Did", "Does"], ans: 0, exp: "Ana (She) -> 'Was Ana studying...?'" },
+    { tema: "Past Continuous & When/While", img: "🍽️🔔", imgLabel: "Arrived", q: "'We were having dinner when our cousins _____.'", opts: ["arrived", "were arriving", "arrive", "arrives"], ans: 0, exp: "Llegada puntual -> Past Simple ('arrived')." },
+    { tema: "Past Continuous & When/While", img: "🚌🎧", imgLabel: "While", q: "'_____ I was riding the bus, I lost my wallet.'", opts: ["While", "When", "After", "Before"], ans: 0, exp: "Antes de Past Continuous ('was riding') usamos 'While'." },
+    { tema: "Past Continuous & When/While", img: "💤⏰", imgLabel: "Rang", q: "'She was dreaming when the alarm clock _____.'", opts: ["rang", "was ringing", "rings", "ringed"], ans: 0, exp: "El sonido de la alarma interrumpe: Past Simple ('rang')." },
+    { tema: "Past Continuous & When/While", img: "🏊‍♂️☀️", imgLabel: "Were swimming", q: "'At noon yesterday, we _____ in the ocean.'", opts: ["were swimming", "was swimming", "swam", "swim"], ans: 0, exp: "Acción en progreso en una hora exacta del pasado: 'were swimming'." },
+    { tema: "Past Continuous & When/While", img: "🚗🛑", imgLabel: "Wasn't", q: "'Dad _____ driving fast when the police stopped him.'", opts: ["wasn't", "weren't", "didn't", "isn't"], ans: 0, exp: "Dad -> 'wasn't driving'." },
+    { tema: "Past Continuous & When/While", img: "🎨🖌️", imgLabel: "Was painting", q: "'My sister _____ a portrait all Sunday morning.'", opts: ["was painting", "were painting", "paints", "painted"], ans: 0, exp: "Acción continua durante toda la mañana: 'was painting'." },
+    { tema: "Past Continuous & When/While", img: "📱💬", imgLabel: "Were texting", q: "'You _____ texting in class when the principal walked in!'", opts: ["were", "was", "did", "are"], ans: 0, exp: "Con 'You' -> 'were texting'." },
+    { tema: "Past Continuous & When/While", img: "⚡🌳", imgLabel: "Were hiding", q: "'Lightning struck a tree while we _____ inside.'", opts: ["were hiding", "hid", "hide", "was hiding"], ans: 0, exp: "Después de 'while' -> Past Continuous ('were hiding')." },
+    { tema: "Past Continuous & When/While", img: "🍳🔥", imgLabel: "Burned", q: "'He wasn't paying attention, so he _____ the toast.'", opts: ["burned", "was burning", "burns", "burn"], ans: 0, exp: "Resultado puntual en pasado: 'burned'." },
+    { tema: "Past Continuous & When/While", img: "🎤🎶", imgLabel: "Were singing", q: "'The fans _____ along while the band was playing.'", opts: ["were singing", "was singing", "sang", "sing"], ans: 0, exp: "Acción simultánea -> 'were singing'." },
+
+    // --- TEMA 3: VERBOS MODALES A2 (HAVE TO, CAN, COULD, MAY, MIGHT) (20 preguntas) ---
+    { tema: "Modals A2", img: "👔🏫", imgLabel: "Have to", q: "School rule: 'Students _____ wear a uniform at this school.'", opts: ["have to", "has to", "don't have", "might"], ans: 0, exp: "Obligación externa con 'Students' (plural): 'have to'." },
+    { tema: "Modals A2", img: "🩺⏰", imgLabel: "Has to", q: "'A doctor _____ work long hours at the hospital.'", opts: ["has to", "have to", "having to", "must to"], ans: 0, exp: "Con tercera persona singular ('A doctor') usamos 'has to'." },
+    { tema: "Modals A2", img: "🆓🏖️", imgLabel: "Don't have to", q: "'Tomorrow is Saturday! We _____ wake up early.'", opts: ["don't have to", "mustn't", "hasn't to", "can't"], ans: 0, exp: "'Don't have to' significa que no es necesario/obligatorio." },
+    { tema: "Modals A2", img: "🚫🚌", imgLabel: "Doesn't have to", q: "'She lives next to the school, so she _____ take the bus.'", opts: ["doesn't have to", "don't have to", "mustn't", "haven't to"], ans: 0, exp: "Falta de obligación en 3.ª persona singular: 'doesn't have to'." },
+    { tema: "Modals A2", img: "🏊‍♂️✅", imgLabel: "Can", q: "Present ability: 'My little brother _____ swim very well.'", opts: ["can", "could to", "cans", "canning"], ans: 0, exp: "'Can' expresa habilidad en el presente + verbo base." },
+    { tema: "Modals A2", img: "👶🚲", imgLabel: "Could", q: "Past ability: 'When I was five, I _____ ride a bike.'", opts: ["could", "can", "may", "must"], ans: 0, exp: "'Could' expresa habilidad en el pasado." },
+    { tema: "Modals A2", img: "🚫🎹", imgLabel: "Couldn't", q: "'Mozart could play piano at age 4, but I _____ play at all!'", opts: ["couldn't", "can't to", "didn't could", "not could"], ans: 0, exp: "Incapacidad en el pasado: 'couldn't'." },
+    { tema: "Modals A2", img: "🙋‍♂️🚪", imgLabel: "May I...?", q: "Polite classroom request: '_____ I go to the restroom, please?'", opts: ["May", "Must", "Have", "Will to"], ans: 0, exp: "'May I...?' es la forma formal y educada de pedir permiso." },
+    { tema: "Modals A2", img: "☁️🌂", imgLabel: "Might", q: "Possibility (50%): 'Take an umbrella; it _____ rain later.'", opts: ["might", "must to", "has to", "can't to"], ans: 0, exp: "'Might' expresa posibilidad incierta en el futuro." },
+    { tema: "Modals A2", img: "🤝🙏", imgLabel: "Could you...?", q: "Polite request: '_____ you pass me the salt, please?'", opts: ["Could", "Must", "Shouldn't", "Have"], ans: 0, exp: "'Could you...?' es una petición amable." },
+    { tema: "Modals A2", img: "❓📚", imgLabel: "Do we have to...?", q: "Question: '_____ we have to finish this essay today?'", opts: ["Do", "Does", "Are", "Have"], ans: 0, exp: "Pregunta con 'have to' y 'we': 'Do we have to...?'" },
+    { tema: "Modals A2", img: "❓👩", imgLabel: "Does she have to...?", q: "Question: '_____ Maria have to wear glasses?'", opts: ["Does", "Do", "Is", "Has"], ans: 0, exp: "Pregunta con 'Maria' (she): 'Does Maria have to...?'" },
+    { tema: "Modals A2", img: "🤔🎬", imgLabel: "Might", q: "'We haven't decided yet. We _____ go to the cinema tonight.'", opts: ["might", "must", "have to", "had to"], ans: 0, exp: "Plan no confirmado = posibilidad -> 'might'." },
+    { tema: "Modals A2", img: "🗣️🇬🇧", imgLabel: "Can speak", q: "'She _____ speak three languages: Spanish, English, and Kichwa.'", opts: ["can", "cans", "can to", "is can"], ans: 0, exp: "'Can' no lleva -s en tercera persona y va seguido del verbo base." },
+    { tema: "Modals A2", img: "🛂✈️", imgLabel: "Have to", q: "'Travelers _____ show their passport at the airport.'", opts: ["have to", "might", "couldn't", "don't have to"], ans: 0, exp: "Requisito obligatorio: 'have to'." },
+    { tema: "Modals A2", img: "🏛️📵", imgLabel: "May not", q: "'Visitors _____ take flash photographs inside the museum.'", opts: ["may not", "have to", "could to", "cans"], ans: 0, exp: "'May not' indica que no está permitido." },
+    { tema: "Modals A2", img: "🏃‍♂️💨", imgLabel: "Could", q: "'My grandfather _____ run very fast when he was young.'", opts: ["could", "can", "must", "may"], ans: 0, exp: "Habilidad en la juventud (pasado): 'could'." },
+    { tema: "Modals A2", img: "🩺💊", imgLabel: "Had to", q: "'Yesterday I had a toothache, so I _____ go to the dentist.'", opts: ["had to", "have to", "must", "can"], ans: 0, exp: "El pasado de 'have to' y 'must' es 'had to'." },
+    { tema: "Modals A2", img: "🎁❓", imgLabel: "Might", q: "'Buy her a book; she _____ like mystery stories.'", opts: ["might", "has to", "mustn't", "couldn't"], ans: 0, exp: "Posibilidad -> 'might'." },
+    { tema: "Modals A2", img: "📝✅", imgLabel: "Can", q: "'If you don't understand, I _____ explain it again.'", opts: ["can", "am can", "coulds", "must to"], ans: 0, exp: "Ofrecimiento de capacidad: 'can'." },
+
+    // --- TEMA 4: ZERO & FIRST CONDITIONAL, CUANTIFICADORES Y PREPOSICIONES (20 preguntas) ---
+    { tema: "Conditionals & Quantifiers", img: "🧊🔥", imgLabel: "Zero Conditional", q: "Scientific fact: 'If you heat ice, it _____.'", opts: ["melts", "will melt", "melted", "melting"], ans: 0, exp: "Zero Conditional (hechos científicos): If + Present Simple, Present Simple ('melts')." },
+    { tema: "Conditionals & Quantifiers", img: "💧🌡️", imgLabel: "Zero Conditional", q: "'If water reaches 100°C, it _____.'", opts: ["boils", "boiled", "boiling", "would boil"], ans: 0, exp: "Verdad general: If + Present Simple, Present Simple ('boils')." },
+    { tema: "Conditionals & Quantifiers", img: "🌧️🌱", imgLabel: "Zero Conditional", q: "'If it rains, the grass _____ wet.'", opts: ["gets", "got", "getting", "would get"], ans: 0, exp: "Zero Conditional: 'gets'." },
+    { tema: "Conditionals & Quantifiers", img: "📚🎓", imgLabel: "First Conditional", q: "Real future possibility: 'If you study hard, you _____ the exam.'", opts: ["will pass", "passed", "passing", "would pass"], ans: 0, exp: "First Conditional: If + Present Simple, will + verbo base ('will pass')." },
+    { tema: "Conditionals & Quantifiers", img: "☔🚶", imgLabel: "First Conditional", q: "'If it rains tomorrow, we _____ at home.'", opts: ["will stay", "stayed", "staying", "would stay"], ans: 0, exp: "First Conditional: If + Present Simple ('rains'), will + verbo ('will stay')." },
+    { tema: "Conditionals & Quantifiers", img: "⏰🏃", imgLabel: "First Conditional", q: "'If she doesn't hurry, she _____ the bus.'", opts: ["will miss", "misses", "missed", "miss"], ans: 0, exp: "First Conditional: 'will miss'." },
+    { tema: "Conditionals & Quantifiers", img: "🍎🧺", imgLabel: "A few", q: "Small positive quantity (countable): 'There are _____ apples in the bowl.'", opts: ["a few", "a little", "much", "any"], ans: 0, exp: "'A few' se usa con sustantivos contables en plural (apples)." },
+    { tema: "Conditionals & Quantifiers", img: "🥛☕", imgLabel: "A little", q: "Small positive quantity (uncountable): 'I want _____ milk in my coffee.'", opts: ["a little", "a few", "many", "several"], ans: 0, exp: "'A little' se usa con sustantivos incontables (milk)." },
+    { tema: "Conditionals & Quantifiers", img: "🎉👥", imgLabel: "A lot of", q: "'There were _____ people at the concert last night!'", opts: ["a lot of", "much", "a little", "any"], ans: 0, exp: "'A lot of' funciona con contables e incontables en afirmativo." },
+    { tema: "Conditionals & Quantifiers", img: "⏳🚫", imgLabel: "Much", q: "'Hurry up! We don't have _____ time.'", opts: ["much", "many", "a few", "several"], ans: 0, exp: "'Time' es incontable; en negativo usamos 'much'." },
+    { tema: "Conditionals & Quantifiers", img: "📚🚫", imgLabel: "Many", q: "'How _____ pages did you read yesterday?'", opts: ["many", "much", "little", "lot"], ans: 0, exp: "'Pages' es contable plural -> 'How many'." },
+    { tema: "Conditionals & Quantifiers", img: "🌉🚶", imgLabel: "Across", q: "Preposition of movement: 'We walked _____ the bridge to the other side.'", opts: ["across", "into", "under", "between"], ans: 0, exp: "'Across' significa cruzar de un lado al otro." },
+    { tema: "Conditionals & Quantifiers", img: "🚇🏔️", imgLabel: "Through", q: "Preposition of movement: 'The train went _____ the dark tunnel.'", opts: ["through", "on", "above", "beside"], ans: 0, exp: "'Through' significa a través de (un espacio cerrado como un túnel)." },
+    { tema: "Conditionals & Quantifiers", img: "🏊‍♂️💦", imgLabel: "Into", q: "Preposition of movement: 'She jumped _____ the swimming pool.'", opts: ["into", "on", "between", "under"], ans: 0, exp: "'Into' indica movimiento hacia el interior." },
+    { tema: "Conditionals & Quantifiers", img: "🏦🏫", imgLabel: "Between", q: "Preposition of place: 'The bank is _____ the school and the pharmacy.'", opts: ["between", "among", "through", "into"], ans: 0, exp: "'Between' significa entre dos lugares." },
+    { tema: "Conditionals & Quantifiers", img: "🏥⬅️➡️", imgLabel: "Across from", q: "'The park is right _____ the museum, on the other side of the street.'", opts: ["across from", "inside", "under", "through"], ans: 0, exp: "'Across from' (o opposite) significa enfrente de." },
+    { tema: "Conditionals & Quantifiers", img: "🎨🖌️", imgLabel: "Zero Conditional", q: "'If you mix red and blue, you _____ purple.'", opts: ["get", "will got", "getting", "got"], ans: 0, exp: "Regla general de colores: Zero Conditional -> 'get'." },
+    { tema: "Conditionals & Quantifiers", img: "🏆💰", imgLabel: "First Conditional", q: "'What _____ you do if you win the science fair?'", opts: ["will", "do", "did", "would"], ans: 0, exp: "Pregunta en First Conditional: 'What will you do if...?'" },
+    { tema: "Conditionals & Quantifiers", img: "🍪🫙", imgLabel: "A few cookies", q: "'I'm not very hungry; I'll just eat _____ cookies.'", opts: ["a few", "a little", "much", "any"], ans: 0, exp: "Cookies es contable -> 'a few cookies'." },
+    { tema: "Conditionals & Quantifiers", img: "🧂🍲", imgLabel: "A little salt", q: "'The soup needs _____ salt.'", opts: ["a little", "a few", "many", "several"], ans: 0, exp: "Salt es incontable -> 'a little salt'." }
+  ],
+
+  grado9: [
+    // --- TEMA 1: EXPERIENCIAS DE VIDA, VOLUNTARIADO Y PRIMEROS AUXILIOS (20 preguntas) ---
+    { tema: "Experiences & Volunteering", img: "🤝🌍", imgLabel: "Volunteering", q: "Working without pay to help your community or protect nature:", opts: ["Volunteering", "Shopping", "Competing", "Gambling"], ans: 0, exp: "Volunteering significa voluntariado." },
+    { tema: "Experiences & Volunteering", img: "🩹🦵", imgLabel: "Sprained ankle", q: "When you twist your ankle while running, you have a...", opts: ["sprained ankle", "sunburn", "headache", "cold"], ans: 0, exp: "Sprained ankle es esguince de tobillo." },
+    { tema: "Experiences & Volunteering", img: "☀️🧴", imgLabel: "Sunburn", q: "Red, painful skin from staying too long in the sun without sunscreen:", opts: ["Sunburn", "Frostbite", "Bruise", "Cough"], ans: 0, exp: "Sunburn es quemadura solar." },
+    { tema: "Experiences & Volunteering", img: "🪂🏔️", imgLabel: "Extreme sports", q: "Paragliding, rafting, and rock climbing are _____ sports.", opts: ["extreme", "indoor", "board", "quiet"], ans: 0, exp: "Deportes extremos = extreme sports." },
+    { tema: "Experiences & Volunteering", img: "🧳🛂", imgLabel: "Boarding pass", q: "The document that lets you get onto an airplane:", opts: ["Boarding pass", "Recipe", "Receipt", "Diploma"], ans: 0, exp: "Boarding pass es tarjeta de embarque." },
+    { tema: "Experiences & Volunteering", img: "♻️🏖️", imgLabel: "Beach cleanup", q: "Volunteers organize a _____ to remove plastic from the coast.", opts: ["beach cleanup", "traffic jam", "video game", "concert"], ans: 0, exp: "Beach cleanup es limpieza de playa." },
+    { tema: "Experiences & Volunteering", img: "🐕🏠", imgLabel: "Animal shelter", q: "A place that rescues and cares for homeless dogs and cats:", opts: ["Animal shelter", "Zoo", "Circus", "Aquarium"], ans: 0, exp: "Animal shelter es refugio de animales." },
+    { tema: "Experiences & Volunteering", img: "🦴🏥", imgLabel: "Cast", q: "When someone breaks an arm, the doctor puts it in a...", opts: ["cast", "hat", "glove", "shoe"], ans: 0, exp: "Cast significa yeso/férula." },
+    { tema: "Experiences & Volunteering", img: "🩸🩹", imgLabel: "First aid kit", q: "A box with bandages, antiseptic, and gauze for emergencies:", opts: ["First aid kit", "Lunchbox", "Toolbox", "Pencil case"], ans: 0, exp: "First aid kit es botiquín de primeros auxilios." },
+    { tema: "Experiences & Volunteering", img: "🏕️🧭", imgLabel: "Adventure", q: "An exciting and unusual experience or journey:", opts: ["Adventure", "Routine", "Chore", "Boredom"], ans: 0, exp: "Adventure significa aventura." },
+    { tema: "Experiences & Volunteering", img: "🎓💛", imgLabel: "Donate", q: "To give money, food, or clothes to help people in need:", opts: ["Donate", "Borrow", "Steal", "Waste"], ans: 0, exp: "Donate significa donar." },
+    { tema: "Experiences & Volunteering", img: "🗺️🎒", imgLabel: "Backpacking", q: "Traveling on a low budget carrying everything in a backpack:", opts: ["Backpacking", "Cruising", "Driving", "Commuting"], ans: 0, exp: "Backpacking es viajar de mochilero." },
+    { tema: "Experiences & Volunteering", img: "🐝😣", imgLabel: "Bee sting", q: "When a bee hurts your skin, you get a...", opts: ["bee sting", "sunburn", "toothache", "fever"], ans: 0, exp: "Bee sting es picadura de abeja." },
+    { tema: "Experiences & Volunteering", img: "💜🦵", imgLabel: "Bruise", q: "A dark purple mark on your skin after bumping into something:", opts: ["Bruise", "Cut", "Burn", "Rash"], ans: 0, exp: "Bruise significa moretón." },
+    { tema: "Experiences & Volunteering", img: "🌱🤝", imgLabel: "Community service", q: "Activities that benefit local neighbors and public spaces:", opts: ["Community service", "Private business", "Online shopping", "Solo gaming"], ans: 0, exp: "Community service es servicio comunitario." },
+    { tema: "Experiences & Volunteering", img: "🌋🥾", imgLabel: "Landmark", q: "A famous natural or historical place that tourists visit:", opts: ["Landmark", "Sidewalk", "Basement", "Closet"], ans: 0, exp: "Landmark es monumento o punto de referencia emblemático." },
+    { tema: "Experiences & Volunteering", img: "🧳✈️", imgLabel: "Luggage", q: "Bags and suitcases you take when you travel:", opts: ["Luggage", "Furniture", "Groceries", "Stationery"], ans: 0, exp: "Luggage es equipaje." },
+    { tema: "Experiences & Volunteering", img: "🗣️🌐", imgLabel: "Local customs", q: "Traditional ways of behaving in a specific country:", opts: ["Local customs", "Traffic rules", "Math formulas", "Weather reports"], ans: 0, exp: "Local customs son costumbres locales." },
+    { tema: "Experiences & Volunteering", img: "🤒🤧", imgLabel: "Allergic reaction", q: "Sneezing or getting a rash after eating peanuts is an...", opts: ["allergic reaction", "exercise", "improvement", "achievement"], ans: 0, exp: "Allergic reaction es reacción alérgica." },
+    { tema: "Experiences & Volunteering", img: "🌟🏆", imgLabel: "Memorable", q: "An experience so special that you will never forget it:", opts: ["Memorable", "Forgettable", "Dull", "Ordinary"], ans: 0, exp: "Memorable significa inolvidable/memorable." },
+
+    // --- TEMA 2: PRESENT PERFECT SIMPLE (EVER, NEVER, JUST, ALREADY, YET, FOR, SINCE) (35 preguntas) ---
+    { tema: "Present Perfect", img: "🐢✈️", imgLabel: "Have visited", q: "Present Perfect: 'I _____ visited the Galápagos Islands twice.'", opts: ["have", "has", "was", "did"], ans: 0, exp: "Present Perfect con 'I': have + participio pasado ('have visited')." },
+    { tema: "Present Perfect", img: "🏆🇪🇨", imgLabel: "Has won", q: "Present Perfect: 'She _____ won three science medals.'", opts: ["has", "have", "is", "did"], ans: 0, exp: "Present Perfect con 'She': has + participio pasado ('has won')." },
+    { tema: "Present Perfect", img: "❓🏔️", imgLabel: "Ever", q: "Life experience question: 'Have you _____ climbed Cotopaxi?'", opts: ["ever", "never", "yet", "since"], ans: 0, exp: "'Ever' (alguna vez) se usa en preguntas de experiencia de vida." },
+    { tema: "Present Perfect", img: "🚫🍣", imgLabel: "Never", q: "'He has _____ eaten raw fish in his life.'", opts: ["never", "ever", "yet", "for"], ans: 0, exp: "'Never' (nunca) va entre have/has y el participio pasado." },
+    { tema: "Present Perfect", img: "🆕📧", imgLabel: "Just", q: "'Look! The teacher has _____ sent the exam results.'", opts: ["just", "yet", "ever", "since"], ans: 0, exp: "'Just' indica una acción que acaba de ocurrir hace un momento." },
+    { tema: "Present Perfect", img: "✅📝", imgLabel: "Already", q: "'I don't need help; I have _____ finished my homework!'", opts: ["already", "yet", "ever", "since"], ans: 0, exp: "'Already' (ya) se usa en oraciones afirmativas cuando algo ocurrió antes de lo esperado." },
+    { tema: "Present Perfect", img: "⏳❌", imgLabel: "Yet (Negative)", q: "Negative at the end: 'They haven't arrived at the airport _____.'", opts: ["yet", "already", "just", "never"], ans: 0, exp: "'Yet' (todavía/aún) va al final de oraciones negativas y preguntas." },
+    { tema: "Present Perfect", img: "❓🍽️", imgLabel: "Yet (Question)", q: "Question at the end: 'Have you had lunch _____?'", opts: ["yet", "already", "just", "never"], ans: 0, exp: "'Yet' (ya) se coloca al final de preguntas en Present Perfect." },
+    { tema: "Present Perfect", img: "⏱️5️⃣", imgLabel: "For", q: "Duration: 'We have lived in Quito _____ five years.'", opts: ["for", "since", "ago", "yet"], ans: 0, exp: "'For' indica duración de tiempo (five years, two hours)." },
+    { tema: "Present Perfect", img: "📅2️⃣0️⃣2️⃣0️⃣", imgLabel: "Since", q: "Starting point: 'Maria has played the violin _____ 2020.'", opts: ["since", "for", "ago", "already"], ans: 0, exp: "'Since' (desde) indica el punto exacto de inicio (2020, Monday, I was a child)." },
+    { tema: "Present Perfect", img: "✍️📖", imgLabel: "Written", q: "Past Participle: 'She has _____ two short stories.'", opts: ["written", "wrote", "writed", "writing"], ans: 0, exp: "Write - wrote - written." },
+    { tema: "Present Perfect", img: "👀🎬", imgLabel: "Seen", q: "Past Participle: 'Have you _____ that new documentary?'", opts: ["seen", "saw", "seed", "seeing"], ans: 0, exp: "See - saw - seen." },
+    { tema: "Present Perfect", img: "🗣️🇬🇧", imgLabel: "Spoken", q: "Past Participle: 'We have _____ to the principal about the event.'", opts: ["spoken", "spoke", "speaked", "speaking"], ans: 0, exp: "Speak - spoke - spoken." },
+    { tema: "Present Perfect", img: "📸🏞️", imgLabel: "Taken", q: "Past Participle: 'He has _____ hundreds of photos of Ecuador.'", opts: ["taken", "took", "taked", "taking"], ans: 0, exp: "Take - took - taken." },
+    { tema: "Present Perfect", img: "✈️🌍", imgLabel: "Gone", q: "'Carlos isn't here right now; he has _____ to Cuenca.'", opts: ["gone", "been", "went", "going"], ans: 0, exp: "'Has gone' significa que fue allá y todavía no regresa." },
+    { tema: "Present Perfect", img: "🏠📸", imgLabel: "Been", q: "'I have _____ to Peru three times, and I love its food!'", opts: ["been", "gone", "went", "go"], ans: 0, exp: "'Have been' expresa experiencia de haber ido y regresado." },
+    { tema: "Present Perfect", img: "⏱️🗓️", imgLabel: "For a long time", q: "'I haven't seen my cousin _____ a long time.'", opts: ["for", "since", "yet", "ever"], ans: 0, exp: "Duración ('a long time') -> 'for'." },
+    { tema: "Present Perfect", img: "👶📅", imgLabel: "Since childhood", q: "'They have been best friends _____ childhood.'", opts: ["since", "for", "ago", "already"], ans: 0, exp: "Punto de inicio ('childhood') -> 'since'." },
+    { tema: "Present Perfect", img: "❓⏱️", imgLabel: "How long", q: "'_____ have you studied English?' - 'For four years.'", opts: ["How long", "How many", "How often", "When"], ans: 0, exp: "'How long' pregunta por la duración en Present Perfect." },
+    { tema: "Present Perfect", img: "🍕😋", imgLabel: "Eaten", q: "'Have you ever _____ Cuy in Cuenca?'", opts: ["eaten", "ate", "eated", "eating"], ans: 0, exp: "Eat - ate - eaten." },
+    { tema: "Present Perfect", img: "💔🦴", imgLabel: "Broken", q: "'Poor Leo! He has _____ his leg playing soccer.'", opts: ["broken", "broke", "breaked", "breaking"], ans: 0, exp: "Break - broke - broken." },
+    { tema: "Present Perfect", img: "🎁🎉", imgLabel: "Given", q: "'The school has _____ awards to the top students.'", opts: ["given", "gave", "gived", "giving"], ans: 0, exp: "Give - gave - given." },
+    { tema: "Present Perfect", img: "🔄📅", imgLabel: "Past Simple vs Present Perfect", q: "Specific past time: 'I _____ to Loja last year.'", opts: ["went", "have gone", "have been", "go"], ans: 0, exp: "Con tiempo pasado específico ('last year') se usa Past Simple ('went'), no Present Perfect." },
+    { tema: "Present Perfect", img: "🌍✨", imgLabel: "Have been", q: "Unspecified experience: 'I _____ to Loja many times.'", opts: ["have been", "went", "was go", "go"], ans: 0, exp: "Experiencia sin fecha específica -> Present Perfect ('have been')." },
+    { tema: "Present Perfect", img: "🚫📧", imgLabel: "Hasn't", q: "'I sent her an email, but she _____ replied yet.'", opts: ["hasn't", "haven't", "didn't", "isn't"], ans: 0, exp: "Con 'she' en negativo -> 'hasn't'." },
+    { tema: "Present Perfect", img: "🏃‍♂️🏁", imgLabel: "Run", q: "'She has _____ two marathons this year.'", opts: ["run", "ran", "runned", "running"], ans: 0, exp: "Run - ran - run." },
+    { tema: "Present Perfect", img: "💧🥤", imgLabel: "Drunk", q: "'We have already _____ all the orange juice.'", opts: ["drunk", "drank", "drinked", "drinking"], ans: 0, exp: "Drink - drank - drunk." },
+    { tema: "Present Perfect", img: "🎶🎤", imgLabel: "Sung", q: "'The choir has _____ that song beautifully.'", opts: ["sung", "sang", "singed", "singing"], ans: 0, exp: "Sing - sang - sung." },
+    { tema: "Present Perfect", img: "🏊‍♀️🏅", imgLabel: "Swum", q: "'Have you ever _____ in the Pacific Ocean?'", opts: ["swum", "swam", "swimmed", "swimming"], ans: 0, exp: "Swim - swam - swum." },
+    { tema: "Present Perfect", img: "📅🕘", imgLabel: "Since 9:00 AM", q: "'It has rained _____ 9:00 AM this morning.'", opts: ["since", "for", "ago", "yet"], ans: 0, exp: "Hora exacta de inicio -> 'since 9:00 AM'." },
+    { tema: "Present Perfect", img: "⏱️3️⃣", imgLabel: "For three hours", q: "'They have practiced basketball _____ three hours.'", opts: ["for", "since", "already", "just"], ans: 0, exp: "Cantidad de horas -> 'for three hours'." },
+    { tema: "Present Perfect", img: "🆕🚌", imgLabel: "Just", q: "'Run! The bus has _____ left the station.'", opts: ["just", "yet", "ever", "since"], ans: 0, exp: "Acción recién ocurrida -> 'just'." },
+    { tema: "Present Perfect", img: "🎬✅", imgLabel: "Already", q: "'Let's watch another movie; I've _____ seen this one.'", opts: ["already", "yet", "ever", "for"], ans: 0, exp: "Ya la vi -> 'already'." },
+    { tema: "Present Perfect", img: "❓📚", imgLabel: "Yet", q: "'Have you finished reading the novel _____?'", opts: ["yet", "just", "already", "never"], ans: 0, exp: "Al final de pregunta -> 'yet'." },
+    { tema: "Present Perfect", img: "🤝🌟", imgLabel: "Met", q: "'Have you ever _____ a famous athlete?'", opts: ["met", "meet", "meeted", "meeting"], ans: 0, exp: "Meet - met - met." },
+
+    // --- TEMA 3: RELATIVE CLAUSES, USED TO, PASSIVE VOICE Y TAG QUESTIONS (35 preguntas) ---
+    { tema: "Grammar B1 Intro", img: "👩‍⚕️🏥", imgLabel: "Who", q: "Relative pronoun for people: 'A doctor is a person _____ treats sick people.'", opts: ["who", "which", "where", "whose"], ans: 0, exp: "'Who' (o 'that') se usa para referirse a personas." },
+    { tema: "Grammar B1 Intro", img: "📱💡", imgLabel: "Which", q: "Relative pronoun for things: 'A smartphone is a device _____ connects us to the world.'", opts: ["which", "who", "where", "whom"], ans: 0, exp: "'Which' (o 'that') se usa para objetos, animales o ideas." },
+    { tema: "Grammar B1 Intro", img: "🏛️📍", imgLabel: "Where", q: "Relative adverb for places: 'A library is a quiet place _____ students read and study.'", opts: ["where", "who", "which", "when"], ans: 0, exp: "'Where' se usa para lugares." },
+    { tema: "Grammar B1 Intro", img: "🎒👦", imgLabel: "Whose", q: "Possession: 'That is the boy _____ backpack was found in the yard.'", opts: ["whose", "who", "which", "where"], ans: 0, exp: "'Whose' indica posesión (cuyo/a)." },
+    { tema: "Grammar B1 Intro", img: "🧸👶", imgLabel: "Used to", q: "Past habit: 'When I was a child, I _____ play with toy cars.'", opts: ["used to", "use to", "am used to", "using to"], ans: 0, exp: "'Used to + verbo base' expresa hábitos pasados que ya no ocurren." },
+    { tema: "Grammar B1 Intro", img: "🚫🥦", imgLabel: "Didn't use to", q: "Negative past habit: 'I _____ like broccoli, but now I love it!'", opts: ["didn't use to", "didn't used to", "not used to", "wasn't use to"], ans: 0, exp: "Con 'didn't', 'use to' pierde la -d final: 'didn't use to'." },
+    { tema: "Grammar B1 Intro", img: "❓🚲", imgLabel: "Did you use to...?", q: "Question: '_____ you use to ride a tricycle?'", opts: ["Did", "Do", "Were", "Have"], ans: 0, exp: "Pregunta con hábitos pasados: 'Did you use to...?'" },
+    { tema: "Grammar B1 Intro", img: "🍫🇪🇨", imgLabel: "Present Passive", q: "Present Passive: 'Fine cacao _____ grown in Ecuador.'", opts: ["is", "are", "was grow", "has"], ans: 0, exp: "Voz pasiva presente: am/is/are + participio pasado ('is grown')." },
+    { tema: "Grammar B1 Intro", img: "🚗🏭", imgLabel: "Present Passive", q: "Present Passive: 'Millions of cars _____ made every year.'", opts: ["are", "is", "was", "have"], ans: 0, exp: "Sujeto plural ('cars') -> 'are made'." },
+    { tema: "Grammar B1 Intro", img: "🗣️🌎", imgLabel: "Present Passive", q: "Present Passive: 'Spanish _____ spoken in twenty-one countries.'", opts: ["is", "are", "were", "did"], ans: 0, exp: "'Spanish' (singular) -> 'is spoken'." },
+    { tema: "Grammar B1 Intro", img: "📱💡", imgLabel: "Past Passive", q: "Past Passive: 'The telephone _____ invented by Alexander Graham Bell.'", opts: ["was", "were", "is", "has"], ans: 0, exp: "Voz pasiva pasada singular: 'was invented'." },
+    { tema: "Grammar B1 Intro", img: "🏛️🇪🇬", imgLabel: "Past Passive", q: "Past Passive: 'The Pyramids _____ built thousands of years ago.'", opts: ["were", "was", "are", "have"], ans: 0, exp: "Voz pasiva pasada plural: 'were built'." },
+    { tema: "Grammar B1 Intro", img: "📖✍️", imgLabel: "Past Passive", q: "Past Passive: 'Don Quixote _____ written by Miguel de Cervantes.'", opts: ["was", "were", "is", "did"], ans: 0, exp: "'was written'." },
+    { tema: "Grammar B1 Intro", img: "🖼️🎨", imgLabel: "Past Passive", q: "Past Passive: 'The Mona Lisa _____ painted by Leonardo da Vinci.'", opts: ["was", "were", "are", "has"], ans: 0, exp: "'was painted'." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Tag Question", q: "Tag question: 'You are from Ecuador, _____?'", opts: ["aren't you", "are you", "isn't it", "don't you"], ans: 0, exp: "Oración afirmativa ('You are') -> tag negativa ('aren't you?')." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Tag Question", q: "Tag question: 'She doesn't like coffee, _____?'", opts: ["does she", "doesn't she", "is she", "did she"], ans: 0, exp: "Oración negativa ('doesn't') -> tag afirmativa ('does she?')." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Tag Question", q: "Tag question: 'Carlos can swim very well, _____?'", opts: ["can't he", "can he", "doesn't he", "isn't he"], ans: 0, exp: "'Carlos can' -> 'can't he?'." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Tag Question", q: "Tag question: 'They went to the party, _____?'", opts: ["didn't they", "did they", "weren't they", "don't they"], ans: 0, exp: "Past Simple afirmativo ('went') -> 'didn't they?'." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Tag Question", q: "Tag question: 'You won't forget to call me, _____?'", opts: ["will you", "won't you", "do you", "are you"], ans: 0, exp: "Negativo ('won't') -> afirmativo ('will you?')." },
+    { tema: "Grammar B1 Intro", img: "🧑‍🚀🚀", imgLabel: "Who", q: "'An astronaut is someone _____ travels into space.'", opts: ["who", "which", "where", "whose"], ans: 0, exp: "Persona -> 'who'." },
+    { tema: "Grammar B1 Intro", img: "🏝️🐢", imgLabel: "Where", q: "'Galápagos is the archipelago _____ Darwin studied giant tortoises.'", opts: ["where", "who", "which", "whose"], ans: 0, exp: "Lugar -> 'where'." },
+    { tema: "Grammar B1 Intro", img: "📚🔍", imgLabel: "Which", q: "'A dictionary is a book _____ explains the meaning of words.'", opts: ["which", "who", "where", "whose"], ans: 0, exp: "Objeto -> 'which'." },
+    { tema: "Grammar B1 Intro", img: "📺⚫⚪", imgLabel: "Used to", q: "'Fifty years ago, TVs _____ be black and white.'", opts: ["used to", "use to", "are used", "using to"], ans: 0, exp: "Estado pasado que cambió: 'used to'." },
+    { tema: "Grammar B1 Intro", img: "🍌🚢", imgLabel: "Present Passive", q: "'Ecuadorian bananas _____ exported all over the world.'", opts: ["are", "is", "was", "has"], ans: 0, exp: "Bananas (plural) -> 'are exported'." },
+    { tema: "Grammar B1 Intro", img: "💉🔬", imgLabel: "Past Passive", q: "'Penicillin _____ discovered by Alexander Fleming in 1928.'", opts: ["was", "were", "is", "are"], ans: 0, exp: "Penicillin (singular, pasado) -> 'was discovered'." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Isn't it?", q: "'It's a beautiful day today, _____?'", opts: ["isn't it", "is it", "doesn't it", "aren't it"], ans: 0, exp: "'It is' -> 'isn't it?'." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Have they?", q: "'They haven't finished yet, _____?'", opts: ["have they", "haven't they", "do they", "did they"], ans: 0, exp: "'They haven't' -> 'have they?'." },
+    { tema: "Grammar B1 Intro", img: "👩‍🎨🎨", imgLabel: "Whose", q: "'She is the artist _____ paintings won first prize.'", opts: ["whose", "who", "which", "where"], ans: 0, exp: "Posesión ('cuyas pinturas') -> 'whose'." },
+    { tema: "Grammar B1 Intro", img: "🏘️🌳", imgLabel: "Used to live", q: "'My grandparents _____ live in a small village in Loja.'", opts: ["used to", "use to", "were use", "using"], ans: 0, exp: "'used to live'." },
+    { tema: "Grammar B1 Intro", img: "♻️📄", imgLabel: "Can be recycled", q: "'Paper and glass can _____ recycled easily.'", opts: ["be", "been", "being", "is"], ans: 0, exp: "Voz pasiva con modal: 'can be + participio' ('can be recycled')." },
+    { tema: "Grammar B1 Intro", img: "⚽🏆", imgLabel: "Was won", q: "'The 2022 World Cup _____ won by Argentina.'", opts: ["was", "were", "is", "has"], ans: 0, exp: "'was won'." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Don't you?", q: "'You speak English and Spanish, _____?'", opts: ["don't you", "do you", "aren't you", "haven't you"], ans: 0, exp: "Present Simple afirmativo ('You speak') -> 'don't you?'." },
+    { tema: "Grammar B1 Intro", img: "🏥🚑", imgLabel: "Where", q: "'A hospital is a building _____ doctors care for patients.'", opts: ["where", "which", "who", "whose"], ans: 0, exp: "Lugar -> 'where'." },
+    { tema: "Grammar B1 Intro", img: "📱🔋", imgLabel: "To be charged", q: "'My phone battery is dead; it needs to _____ charged.'", opts: ["be", "been", "was", "is"], ans: 0, exp: "Infinitivo pasivo: 'to be charged'." },
+    { tema: "Grammar B1 Intro", img: "❓🏷️", imgLabel: "Wasn't she?", q: "'Matilde Hidalgo was a pioneer, _____?'", opts: ["wasn't she", "was she", "didn't she", "isn't she"], ans: 0, exp: "'Matilde Hidalgo was' -> 'wasn't she?'." }
+  ],
+  grado10: [
+    // --- TEMA 1: CARRERAS, EMPRENDIMIENTO, CIENCIA Y PROBLEMAS GLOBALES (25 preguntas) ---
+    { tema: "Careers & Global Issues", img: "💼🚀", imgLabel: "Entrepreneur", q: "Someone who starts and organizes their own innovative business:", opts: ["Entrepreneur", "Customer", "Spectator", "Tourist"], ans: 0, exp: "Entrepreneur significa emprendedor." },
+    { tema: "Careers & Global Issues", img: "🌡️🌍", imgLabel: "Global warming", q: "The gradual increase in Earth's average temperature:", opts: ["Global warming", "Recycling", "Reforestation", "Photosynthesis"], ans: 0, exp: "Global warming es calentamiento global." },
+    { tema: "Careers & Global Issues", img: "☀️💨", imgLabel: "Renewable energy", q: "Solar, wind, and hydroelectric power are types of _____ energy.", opts: ["renewable", "fossil", "nuclear", "polluting"], ans: 0, exp: "Renewable energy es energía renovable." },
+    { tema: "Careers & Global Issues", img: "📄🤝", imgLabel: "Resume / CV", q: "A document summarizing your education and skills when applying for a job:", opts: ["Resume / CV", "Receipt", "Menu", "Novel"], ans: 0, exp: "Resume / CV es la hoja de vida o currículum." },
+    { tema: "Careers & Global Issues", img: "🗣️👔", imgLabel: "Job interview", q: "A formal meeting where an employer asks a candidate questions:", opts: ["Job interview", "Press conference", "Concert", "Rehearsal"], ans: 0, exp: "Job interview es entrevista de trabajo." },
+    { tema: "Careers & Global Issues", img: "🧬🔬", imgLabel: "Biotechnology", q: "Using living organisms and technology to create medicines or crops:", opts: ["Biotechnology", "Astronomy", "Archaeology", "Geography"], ans: 0, exp: "Biotechnology es biotecnología." },
+    { tema: "Careers & Global Issues", img: "🤖🧠", imgLabel: "Artificial Intelligence", q: "Computer systems able to perform tasks requiring human intelligence:", opts: ["Artificial Intelligence", "Manual labor", "Handwriting", "Carpentry"], ans: 0, exp: "Artificial Intelligence (AI) es inteligencia artificial." },
+    { tema: "Careers & Global Issues", img: "🌱♻️", imgLabel: "Sustainability", q: "Meeting today's needs without harming future generations:", opts: ["Sustainability", "Deforestation", "Overconsumption", "Pollution"], ans: 0, exp: "Sustainability es sostenibilidad." },
+    { tema: "Careers & Global Issues", img: "🐾⚠️", imgLabel: "Endangered species", q: "Animals like the Andean condor at risk of disappearing forever:", opts: ["Endangered species", "Domestic pets", "Farm animals", "Invasive weeds"], ans: 0, exp: "Endangered species son especies en peligro de extinción." },
+    { tema: "Careers & Global Issues", img: "💰📊", imgLabel: "Budget", q: "A financial plan estimating income and expenses:", opts: ["Budget", "Recipe", "Schedule", "Map"], ans: 0, exp: "Budget significa presupuesto." },
+    { tema: "Careers & Global Issues", img: "🤝🌐", imgLabel: "Teamwork", q: "Working collaboratively with a group to achieve a common goal:", opts: ["Teamwork", "Isolation", "Rivalry", "Neglect"], ans: 0, exp: "Teamwork es trabajo en equipo." },
+    { tema: "Careers & Global Issues", img: "👣💨", imgLabel: "Carbon footprint", q: "The total amount of greenhouse gases produced by our actions:", opts: ["Carbon footprint", "Shoe size", "Fingerprint", "Water cycle"], ans: 0, exp: "Carbon footprint es la huella de carbono." },
+    { tema: "Careers & Global Issues", img: "🎓📜", imgLabel: "Scholarship", q: "Financial aid awarded to a student to help pay for education:", opts: ["Scholarship", "Fine", "Tax", "Loan shark"], ans: 0, exp: "Scholarship significa beca académica." },
+    { tema: "Careers & Global Issues", img: "💡🛠️", imgLabel: "Innovation", q: "Introducing a new idea, method, or product:", opts: ["Innovation", "Imitation", "Stagnation", "Tradition"], ans: 0, exp: "Innovation significa innovación." },
+    { tema: "Careers & Global Issues", img: "⚖️🌍", imgLabel: "Human rights", q: "Basic freedoms and protections belonging to every person:", opts: ["Human rights", "Traffic laws", "Club rules", "Game scores"], ans: 0, exp: "Human rights son derechos humanos." },
+    { tema: "Careers & Global Issues", img: "🧪🔍", imgLabel: "Hypothesis", q: "A testable prediction made before conducting a scientific experiment:", opts: ["Hypothesis", "Conclusion", "Bibliography", "Index"], ans: 0, exp: "Hypothesis es hipótesis." },
+    { tema: "Careers & Global Issues", img: "🌾🚜", imgLabel: "Agriculture", q: "Farming crops and raising livestock for food:", opts: ["Agriculture", "Mining", "Aviation", "Tourism"], ans: 0, exp: "Agriculture es agricultura." },
+    { tema: "Careers & Global Issues", img: "💧🏜️", imgLabel: "Drought", q: "A long period with little or no rain causing water shortage:", opts: ["Drought", "Flood", "Blizzard", "Tsunami"], ans: 0, exp: "Drought significa sequía." },
+    { tema: "Careers & Global Issues", img: "🌊⛈️", imgLabel: "Flood", q: "An overflow of water covering normally dry land:", opts: ["Flood", "Drought", "Earthquake", "Wildfire"], ans: 0, exp: "Flood significa inundación." },
+    { tema: "Careers & Global Issues", img: "🎯📈", imgLabel: "Leadership", q: "The ability to guide, inspire, and motivate a team:", opts: ["Leadership", "Obedience", "Hesitation", "Passivity"], ans: 0, exp: "Leadership es liderazgo." },
+    { tema: "Careers & Global Issues", img: "🏥💉", imgLabel: "Healthcare", q: "Medical services that maintain and improve people's health:", opts: ["Healthcare", "Entertainment", "Construction", "Retail"], ans: 0, exp: "Healthcare es atención médica / salud." },
+    { tema: "Careers & Global Issues", img: "📱💳", imgLabel: "E-commerce", q: "Buying and selling goods or services over the internet:", opts: ["E-commerce", "Window shopping", "Bartering", "Camping"], ans: 0, exp: "E-commerce es comercio electrónico." },
+    { tema: "Careers & Global Issues", img: "🌳🐒", imgLabel: "Biodiversity", q: "The variety of plant and animal life in an ecosystem:", opts: ["Biodiversity", "Monoculture", "Desertification", "Urbanization"], ans: 0, exp: "Biodiversity es biodiversidad." },
+    { tema: "Careers & Global Issues", img: "⏳📅", imgLabel: "Deadline", q: "The latest time or date by which a task must be completed:", opts: ["Deadline", "Starting line", "Break time", "Holiday"], ans: 0, exp: "Deadline es fecha límite." },
+    { tema: "Careers & Global Issues", img: "🌐🗣️", imgLabel: "Bilingual", q: "Able to speak two languages fluently:", opts: ["Bilingual", "Monolingual", "Silent", "Illiterate"], ans: 0, exp: "Bilingual significa bilingüe." },
+
+    // --- TEMA 2: SECOND CONDITIONAL (SITUACIONES HIPOTÉTICAS) (20 preguntas) ---
+    { tema: "Second Conditional", img: "💰🏝️", imgLabel: "If + Past, Would + Base", q: "Hypothetical situation: 'If I _____ a million dollars, I would travel around the world.'", opts: ["won", "win", "will win", "would win"], ans: 0, exp: "Second Conditional: If + Past Simple ('won'), would + verbo base." },
+    { tema: "Second Conditional", img: "🦸‍♂️✈️", imgLabel: "Would fly", q: "'If humans had wings, we _____ to school instead of taking the bus.'", opts: ["would fly", "will fly", "flew", "fly"], ans: 0, exp: "Resultado hipotético: 'would + verbo base' ('would fly')." },
+    { tema: "Second Conditional", img: "👑💼", imgLabel: "If I were you", q: "Giving advice: 'If I _____ you, I would apply for that scholarship.'", opts: ["were", "am", "was been", "will be"], ans: 0, exp: "En el Second Conditional se prefiere 'If I were you' para dar consejos." },
+    { tema: "Second Conditional", img: "🗣️🇫🇷", imgLabel: "Spoke", q: "'If Sofia _____ French, she would study in Paris.'", opts: ["spoke", "speaks", "will speak", "would speak"], ans: 0, exp: "Cláusula con 'If' va en Past Simple ('spoke')." },
+    { tema: "Second Conditional", img: "⏰🚗", imgLabel: "Wouldn't be", q: "'If he woke up earlier, he _____ late for class.'", opts: ["wouldn't be", "won't be", "wasn't", "isn't"], ans: 0, exp: "Negativo hipotético: 'wouldn't be'." },
+    { tema: "Second Conditional", img: "❓🦸", imgLabel: "What would you do?", q: "'What _____ you do if you met your favorite scientist?'", opts: ["would", "will", "did", "do"], ans: 0, exp: "Pregunta hipotética: 'What would you do if...?'" },
+    { tema: "Second Conditional", img: "🐕🏡", imgLabel: "Had", q: "'If we _____ a bigger house, we would adopt two rescue dogs.'", opts: ["had", "have", "will have", "would have"], ans: 0, exp: "If + Past Simple ('had')." },
+    { tema: "Second Conditional", img: "🌍♻️", imgLabel: "Would be", q: "'The planet _____ much cleaner if everyone recycled.'", opts: ["would be", "will be", "was", "is"], ans: 0, exp: "Resultado hipotético: 'would be'." },
+    { tema: "Second Conditional", img: "🚀🌕", imgLabel: "Could", q: "'If space travel were cheaper, ordinary people _____ visit the Moon.'", opts: ["could", "can", "will", "did"], ans: 0, exp: "'Could' funciona como el pasado/condicional de 'can' en el Second Conditional." },
+    { tema: "Second Conditional", img: "📵😰", imgLabel: "Didn't have", q: "'What would teenagers do if they _____ smartphones?'", opts: ["didn't have", "don't have", "won't have", "haven't"], ans: 0, exp: "Negación en Past Simple dentro de la cláusula 'if': 'didn't have'." },
+    { tema: "Second Conditional", img: "🎸🌟", imgLabel: "Were", q: "'If Carlos _____ a better singer, he would start a band.'", opts: ["were", "is", "will be", "would be"], ans: 0, exp: "Subjuntivo en Second Conditional: 'If Carlos were...'." },
+    { tema: "Second Conditional", img: "⏳📚", imgLabel: "Would read", q: "'I _____ more novels if I had more free time.'", opts: ["would read", "will read", "readed", "am reading"], ans: 0, exp: "Resultado hipotético: 'would read'." },
+    { tema: "Second Conditional", img: "🦁🌳", imgLabel: "Saw", q: "'If you _____ a wild bear in the forest, what would you do?'", opts: ["saw", "see", "will see", "seen"], ans: 0, exp: "If + Past Simple ('saw')." },
+    { tema: "Second Conditional", img: "🧪🏆", imgLabel: "Would win", q: "'If our team worked together, we _____ the competition.'", opts: ["would win", "will win", "won", "win"], ans: 0, exp: "Resultado: 'would win'." },
+    { tema: "Second Conditional", img: "🌧️🚫", imgLabel: "Didn't rain", q: "'We would go camping if it _____ so much.'", opts: ["didn't rain", "doesn't rain", "won't rain", "not rained"], ans: 0, exp: "Cláusula 'if' negativa en pasado: 'didn't rain'." },
+    { tema: "Second Conditional", img: "🐢🏝️", imgLabel: "Would see", q: "'If you visited Galápagos, you _____ giant tortoises.'", opts: ["would see", "will see", "saw", "see"], ans: 0, exp: "'would see'." },
+    { tema: "Second Conditional", img: "💡🤖", imgLabel: "Would build", q: "'If I were an engineer, I _____ robots to clean the oceans.'", opts: ["would build", "will build", "built", "build"], ans: 0, exp: "'would build'." },
+    { tema: "Second Conditional", img: "🎭❓", imgLabel: "Where would you live?", q: "'Where _____ you live if you could choose any country?'", opts: ["would", "will", "do", "did"], ans: 0, exp: "'Where would you live...?'" },
+    { tema: "Second Conditional", img: "🩺💊", imgLabel: "Wouldn't", q: "'If I were you, I _____ ignore that toothache.'", opts: ["wouldn't", "won't", "didn't", "don't"], ans: 0, exp: "Consejo negativo: 'I wouldn't ignore...'." },
+    { tema: "Second Conditional", img: "⚡🚗", imgLabel: "Would reduce", q: "'If more people drove electric cars, cities _____ air pollution.'", opts: ["would reduce", "will reduce", "reduced", "reduce"], ans: 0, exp: "'would reduce'." },
+
+    // --- TEMA 3: PAST PERFECT & REPORTED SPEECH (25 preguntas) ---
+    { tema: "Past Perfect & Reported Speech", img: "🚂💨", imgLabel: "Had left", q: "Earlier past action: 'When we arrived at the station, the train _____ already left.'", opts: ["had", "has", "was", "did"], ans: 0, exp: "Past Perfect (had + participio) indica una acción que ocurrió ANTES de otra en el pasado." },
+    { tema: "Past Perfect & Reported Speech", img: "🍕😋", imgLabel: "Had eaten", q: "'By the time I got home, my brothers _____ all the pizza.'", opts: ["had eaten", "have eaten", "ate", "eat"], ans: 0, exp: "Ocurrió antes de llegar a casa: 'had eaten'." },
+    { tema: "Past Perfect & Reported Speech", img: "📝✅", imgLabel: "Had studied", q: "'She passed the exam easily because she _____ very hard.'", opts: ["had studied", "has studied", "studies", "was study"], ans: 0, exp: "Causa anterior al examen: 'had studied'." },
+    { tema: "Past Perfect & Reported Speech", img: "🚫🎬", imgLabel: "Had seen", q: "'I didn't want to go to the cinema because I _____ the movie twice.'", opts: ["had seen", "have seen", "saw", "see"], ans: 0, exp: "Acción previa a la decisión pasada: 'had seen'." },
+    { tema: "Past Perfect & Reported Speech", img: "🔑🚪", imgLabel: "Had forgotten", q: "'He couldn't open the door because he _____ his keys.'", opts: ["had forgotten", "has forgotten", "forgets", "forgetting"], ans: 0, exp: "Olvidó las llaves antes de intentar abrir: 'had forgotten'." },
+    { tema: "Past Perfect & Reported Speech", img: "🗣️💬", imgLabel: "Reported: Was", q: "Direct: 'I am tired.' -> Reported: 'She said that she _____ tired.'", opts: ["was", "is", "has been", "will be"], ans: 0, exp: "En Reported Speech, el presente simple ('am') retrocede a pasado simple ('was')." },
+    { tema: "Past Perfect & Reported Speech", img: "⚽🗣️", imgLabel: "Reported: Played", q: "Direct: 'We play soccer on Fridays.' -> Reported: 'They said they _____ soccer on Fridays.'", opts: ["played", "play", "are playing", "will play"], ans: 0, exp: "Present Simple ('play') retrocede a Past Simple ('played')." },
+    { tema: "Past Perfect & Reported Speech", img: "📚🗣️", imgLabel: "Reported: Was studying", q: "Direct: 'I am studying English.' -> Reported: 'He said he _____ English.'", opts: ["was studying", "is studying", "studied", "studies"], ans: 0, exp: "Present Continuous ('am studying') retrocede a Past Continuous ('was studying')." },
+    { tema: "Past Perfect & Reported Speech", img: "✈️🗣️", imgLabel: "Reported: Would", q: "Direct: 'I will call you tomorrow.' -> Reported: 'Ana said she _____ call me the next day.'", opts: ["would", "will", "can", "was"], ans: 0, exp: "'Will' cambia a 'would' en Reported Speech." },
+    { tema: "Past Perfect & Reported Speech", img: "🏊‍♂️🗣️", imgLabel: "Reported: Could", q: "Direct: 'I can swim fast.' -> Reported: 'Leo said he _____ swim fast.'", opts: ["could", "can", "will", "may"], ans: 0, exp: "'Can' cambia a 'could' en Reported Speech." },
+    { tema: "Past Perfect & Reported Speech", img: "👩‍🏫📢", imgLabel: "Told us", q: "'The teacher _____ us to open our books.'", opts: ["told", "said", "spoke", "talked"], ans: 0, exp: "'Tell' lleva objeto directo personal ('told us'); 'say' no lleva objeto directo sin 'to'." },
+    { tema: "Past Perfect & Reported Speech", img: "💬✅", imgLabel: "Said that", q: "'Maria _____ that she loved the science museum.'", opts: ["said", "told", "asked to", "explained us"], ans: 0, exp: "Sin objeto personal directo usamos 'said (that)'." },
+    { tema: "Past Perfect & Reported Speech", img: "❓🗣️", imgLabel: "Asked me if", q: "Direct: 'Do you like sushi?' -> Reported: 'He asked me _____ I liked sushi.'", opts: ["if", "that", "what", "which"], ans: 0, exp: "Las preguntas de Sí/No reportadas usan 'if' o 'whether'." },
+    { tema: "Past Perfect & Reported Speech", img: "📍🗣️", imgLabel: "Where I lived", q: "Direct: 'Where do you live?' -> Reported: 'She asked me where I _____.'", opts: ["lived", "live", "did live", "living"], ans: 0, exp: "En preguntas reportadas se usa orden afirmativo (sujeto + verbo en pasado): 'where I lived'." },
+    { tema: "Past Perfect & Reported Speech", img: "🌧️🌱", imgLabel: "Had stopped", q: "'When we went outside, the rain _____.'", opts: ["had stopped", "has stopped", "stops", "stopping"], ans: 0, exp: "La lluvia paró antes de salir: 'had stopped'." },
+    { tema: "Past Perfect & Reported Speech", img: "🏆🎉", imgLabel: "Had never won", q: "'Before 2024, our school _____ the robotics trophy.'", opts: ["had never won", "has never won", "never wins", "was never win"], ans: 0, exp: "Experiencia antes de un punto pasado (2024): 'had never won'." },
+    { tema: "Past Perfect & Reported Speech", img: "🧳✅", imgLabel: "Had packed", q: "'She _____ her suitcase before the taxi arrived.'", opts: ["had packed", "has packed", "packs", "packing"], ans: 0, exp: "'had packed'." },
+    { tema: "Past Perfect & Reported Speech", img: "📅🗣️", imgLabel: "The day before", q: "In Reported Speech, 'yesterday' usually changes to...", opts: ["the day before", "tomorrow", "next week", "now"], ans: 0, exp: "'Yesterday' cambia a 'the day before' o 'the previous day'." },
+    { tema: "Past Perfect & Reported Speech", img: "📅🗣️", imgLabel: "The next day", q: "In Reported Speech, 'tomorrow' usually changes to...", opts: ["the next day", "yesterday", "last night", "ago"], ans: 0, exp: "'Tomorrow' cambia a 'the next day' o 'the following day'." },
+    { tema: "Past Perfect & Reported Speech", img: "📝🗣️", imgLabel: "Told me to study", q: "Direct: 'Study for the test!' -> Reported: 'Mom told me _____ for the test.'", opts: ["to study", "study", "studied", "studying"], ans: 0, exp: "Órdenes reportadas usan infinitivo: 'told + objeto + to + verbo'." },
+    { tema: "Past Perfect & Reported Speech", img: "🚫📱", imgLabel: "Not to run", q: "Direct: 'Don't run in the hall!' -> Reported: 'The teacher told us _____ in the hall.'", opts: ["not to run", "to not ran", "don't run", "no running"], ans: 0, exp: "Orden negativa reportada: 'told + objeto + not to + verbo'." },
+    { tema: "Past Perfect & Reported Speech", img: "🍽️✅", imgLabel: "Had already finished", q: "'When Carlos called, I _____ dinner.'", opts: ["had already finished", "have already finished", "already finish", "was finish"], ans: 0, exp: "'had already finished'." },
+    { tema: "Past Perfect & Reported Speech", img: "📖🗣️", imgLabel: "Had read", q: "Direct: 'I read that book.' -> Reported: 'She said she _____ that book.'", opts: ["had read", "reads", "will read", "is reading"], ans: 0, exp: "Past Simple ('read') retrocede a Past Perfect ('had read')." },
+    { tema: "Past Perfect & Reported Speech", img: "🏥🗣️", imgLabel: "Had to", q: "Direct: 'I must go now.' -> Reported: 'He said he _____ go then.'", opts: ["had to", "must to", "has to", "will"], ans: 0, exp: "'Must' cambia a 'had to' en Reported Speech." },
+    { tema: "Past Perfect & Reported Speech", img: "❓🗣️", imgLabel: "Asked if", q: "'The tourist asked _____ the museum was open.'", opts: ["if", "did", "does", "was"], ans: 0, exp: "'asked if...'." },
+
+    // --- TEMA 4: GERUNDS VS INFINITIVES, PHRASAL VERBS Y CONECTORES (20 preguntas) ---
+    { tema: "Gerunds, Phrasals & Connectors", img: "🏊‍♀️❤️", imgLabel: "Enjoy + -ing", q: "Verb pattern: 'I really enjoy _____ in the ocean.'", opts: ["swimming", "to swim", "swim", "swam"], ans: 0, exp: "El verbo 'enjoy' siempre va seguido de gerundio (-ing): 'enjoy swimming'." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🎓🎯", imgLabel: "Decide + to", q: "Verb pattern: 'She decided _____ environmental engineering.'", opts: ["to study", "studying", "study", "studied"], ans: 0, exp: "El verbo 'decide' va seguido de infinitivo con 'to': 'decided to study'." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🚫🍬", imgLabel: "Avoid + -ing", q: "Verb pattern: 'To stay healthy, avoid _____ too much sugar.'", opts: ["eating", "to eat", "eat", "ate"], ans: 0, exp: "'Avoid' siempre va seguido de gerundio (-ing)." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🌍✈️", imgLabel: "Hope + to", q: "Verb pattern: 'We hope _____ Galápagos next summer.'", opts: ["to visit", "visiting", "visit", "visited"], ans: 0, exp: "'Hope' va seguido de 'to + verbo base'." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "📚🧠", imgLabel: "Keep + -ing", q: "Verb pattern: 'Keep _____ English every day to improve!'", opts: ["practicing", "to practice", "practice", "practiced"], ans: 0, exp: "'Keep' (seguir haciendo algo) usa gerundio (-ing)." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🤝📦", imgLabel: "Promise + to", q: "Verb pattern: 'He promised _____ me with the science project.'", opts: ["to help", "helping", "help", "helped"], ans: 0, exp: "'Promise' usa 'to + verbo base'." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🚭💪", imgLabel: "Give up", q: "Phrasal verb meaning 'to quit or stop a habit':", opts: ["Give up", "Look after", "Turn on", "Pick up"], ans: 0, exp: "'Give up' significa rendirse o dejar un hábito." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "👶🐶", imgLabel: "Look after", q: "Phrasal verb meaning 'to take care of someone':", opts: ["Look after", "Look for", "Give up", "Run out of"], ans: 0, exp: "'Look after' significa cuidar de alguien." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🔍📖", imgLabel: "Look up", q: "'If you don't know a word, _____ it _____ in the dictionary.'", opts: ["look / up", "give / up", "turn / off", "take / off"], ans: 0, exp: "'Look up' significa buscar información o una palabra." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🥛🚫", imgLabel: "Run out of", q: "'We need to go to the store; we have _____ milk.'", opts: ["run out of", "looked after", "given up", "put on"], ans: 0, exp: "'Run out of' significa quedarse sin algo." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "✈️🛫", imgLabel: "Take off", q: "'The airplane will _____ at 10:30 AM.'", opts: ["take off", "put off", "turn down", "look after"], ans: 0, exp: "'Take off' significa despegar (avión) o quitarse ropa." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🌧️⚽", imgLabel: "Although", q: "Contrast connector: '_____ it was raining, they played the match.'", opts: ["Although", "Because", "Therefore", "So"], ans: 0, exp: "'Although' (aunque) introduce una idea de contraste." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🌧️🏠", imgLabel: "However", q: "'The hike was exhausting. _____, the view at the top was worth it.'", opts: ["However", "Because", "Since", "And"], ans: 0, exp: "'However' (sin embargo) conecta dos oraciones con contraste." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "📚🏆", imgLabel: "Therefore", q: "'She studied consistently; _____, she earned the highest grade.'", opts: ["therefore", "although", "despite", "but"], ans: 0, exp: "'Therefore' (por lo tanto) expresa consecuencia o resultado." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "☔🚶", imgLabel: "Despite", q: "'_____ the heavy rain, the festival continued.'", opts: ["Despite", "Although", "Because", "However"], ans: 0, exp: "'Despite' (a pesar de) va seguido de un sustantivo o gerundio ('the heavy rain')." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🌱💧", imgLabel: "In order to", q: "'We plant trees _____ protect biodiversity.'", opts: ["in order to", "although", "however", "despite"], ans: 0, exp: "'In order to' (para / con el fin de) expresa propósito." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🎶🎧", imgLabel: "Good at + -ing", q: "'She is very good at _____ languages.'", opts: ["learning", "to learn", "learn", "learned"], ans: 0, exp: "Después de una preposición ('at', 'in', 'for') siempre va gerundio (-ing)." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🤝😊", imgLabel: "Get along with", q: "Phrasal verb meaning 'to have a good relationship with someone':", opts: ["Get along with", "Run out of", "Put off", "Break down"], ans: 0, exp: "'Get along with' significa llevarse bien con alguien." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "📅➡️", imgLabel: "Put off", q: "Phrasal verb meaning 'to postpone':", opts: ["Put off", "Put on", "Take off", "Turn on"], ans: 0, exp: "'Put off' significa posponer o aplazar." },
+    { tema: "Gerunds, Phrasals & Connectors", img: "🧠✅", imgLabel: "Finish + -ing", q: "'Have you finished _____ your science report?'", opts: ["writing", "to write", "write", "wrote"], ans: 0, exp: "'Finish' siempre va seguido de gerundio (-ing)." }
+  ],
+
+  bach1: [
+    // --- TEMA 1: VOCABULARIO B1 - MEDIOS, TECNOLOGÍA, AMBIENTE Y SOCIEDAD (25 preguntas) ---
+    { tema: "B1 Media & Society", img: "📰⚖️", imgLabel: "Bias", q: "Unfair preference for or against one side in a news article:", opts: ["Bias", "Accuracy", "Evidence", "Objectivity"], ans: 0, exp: "Bias significa sesgo o parcialidad." },
+    { tema: "B1 Media & Society", img: "🔍✅", imgLabel: "Reliable source", q: "Information coming from trustworthy, verified experts is a _____.", opts: ["reliable source", "rumor", "hoax", "gossip"], ans: 0, exp: "Reliable source es una fuente confiable." },
+    { tema: "B1 Media & Society", img: "🌳🪓", imgLabel: "Conservation", q: "The protection and preservation of natural ecosystems and wildlife:", opts: ["Conservation", "Exploitation", "Contamination", "Depletion"], ans: 0, exp: "Conservation es conservación ambiental." },
+    { tema: "B1 Media & Society", img: "🏭🌡️", imgLabel: "Greenhouse gases", q: "Carbon dioxide and methane that trap heat in Earth's atmosphere:", opts: ["Greenhouse gases", "Oxygen tanks", "Water vapor only", "Noble gases"], ans: 0, exp: "Greenhouse gases son gases de efecto invernadero." },
+    { tema: "B1 Media & Society", img: "⚖️🗳️", imgLabel: "Democracy", q: "A system of government where citizens elect their representatives:", opts: ["Democracy", "Monarchy", "Dictatorship", "Anarchy"], ans: 0, exp: "Democracy es democracia." },
+    { tema: "B1 Media & Society", img: "🤝🌍", imgLabel: "Diversity", q: "The inclusion of different cultures, backgrounds, and perspectives:", opts: ["Diversity", "Uniformity", "Isolation", "Exclusion"], ans: 0, exp: "Diversity significa diversidad." },
+    { tema: "B1 Media & Society", img: "💡🚀", imgLabel: "Breakthrough", q: "An important, sudden discovery or scientific advance:", opts: ["Breakthrough", "Setback", "Failure", "Obstacle"], ans: 0, exp: "Breakthrough es un avance o descubrimiento trascendental." },
+    { tema: "B1 Media & Society", img: "📱🧠", imgLabel: "Algorithm", q: "A set of rules social media platforms use to decide what posts you see:", opts: ["Algorithm", "Keyboard", "Battery", "Screen"], ans: 0, exp: "Algorithm es algoritmo." },
+    { tema: "B1 Media & Society", img: "🌱♻️", imgLabel: "Biodegradable", q: "Materials that decompose naturally without harming the environment:", opts: ["Biodegradable", "Toxic", "Radioactive", "Synthetic"], ans: 0, exp: "Biodegradable significa biodegradable." },
+    { tema: "B1 Media & Society", img: "🏛️📜", imgLabel: "Cultural heritage", q: "Historic monuments, traditions, and art passed down from ancestors:", opts: ["Cultural heritage", "Modern gadget", "Fast fashion", "Daily commute"], ans: 0, exp: "Cultural heritage es patrimonio cultural." },
+    { tema: "B1 Media & Society", img: "💼📈", imgLabel: "Unemployment", q: "The state of not having a paid job despite looking for one:", opts: ["Unemployment", "Promotion", "Retirement", "Internship"], ans: 0, exp: "Unemployment significa desempleo." },
+    { tema: "B1 Media & Society", img: "🩺💪", imgLabel: "Well-being", q: "A state of being comfortable, healthy, and happy:", opts: ["Well-being", "Exhaustion", "Illness", "Stress"], ans: 0, exp: "Well-being significa bienestar." },
+    { tema: "B1 Media & Society", img: "📢✊", imgLabel: "Awareness", q: "Public knowledge and understanding of a social or environmental issue:", opts: ["Awareness", "Ignorance", "Indifference", "Neglect"], ans: 0, exp: "Awareness es conciencia o sensibilización." },
+    { tema: "B1 Media & Society", img: "🌐📡", imgLabel: "Censorship", q: "The suppression or restriction of speech, books, or news:", opts: ["Censorship", "Freedom of press", "Journalism", "Publishing"], ans: 0, exp: "Censorship significa censura." },
+    { tema: "B1 Media & Society", img: "🔋☀️", imgLabel: "Fossil fuels", q: "Coal, oil, and natural gas formed from ancient organisms:", opts: ["Fossil fuels", "Wind turbines", "Solar panels", "Hydroelectric dams"], ans: 0, exp: "Fossil fuels son combustibles fósiles." },
+    { tema: "B1 Media & Society", img: "🧪🔬", imgLabel: "Peer-reviewed", q: "Scientific research evaluated by other experts before publication:", opts: ["Peer-reviewed", "Unverified", "Fictional", "Drafted"], ans: 0, exp: "Peer-reviewed significa revisado por pares." },
+    { tema: "B1 Media & Society", img: "🤝💬", imgLabel: "Empathy", q: "The ability to understand and share the feelings of another person:", opts: ["Empathy", "Apathy", "Hostility", "Arrogance"], ans: 0, exp: "Empathy significa empatía." },
+    { tema: "B1 Media & Society", img: "🏙️🌳", imgLabel: "Urbanization", q: "The growth of cities as people move from rural areas:", opts: ["Urbanization", "Reforestation", "Migration out", "Farming"], ans: 0, exp: "Urbanization es urbanización." },
+    { tema: "B1 Media & Society", img: "🛡️💻", imgLabel: "Cybersecurity", q: "Protecting computers, networks, and data from digital attacks:", opts: ["Cybersecurity", "Graphic design", "Video editing", "Word processing"], ans: 0, exp: "Cybersecurity es ciberseguridad." },
+    { tema: "B1 Media & Society", img: "🎓🌱", imgLabel: "Mentorship", q: "Guidance provided by an experienced person to a younger learner:", opts: ["Mentorship", "Competition", "Criticism", "Isolation"], ans: 0, exp: "Mentorship es mentoría." },
+    { tema: "B1 Media & Society", img: "📊📉", imgLabel: "Inequality", q: "Unfair differences in opportunities, wealth, or treatment in society:", opts: ["Inequality", "Fairness", "Justice", "Balance"], ans: 0, exp: "Inequality significa desigualdad." },
+    { tema: "B1 Media & Society", img: "🌊🐢", imgLabel: "Ecosystem", q: "A community of living organisms interacting with their environment:", opts: ["Ecosystem", "Laboratory", "Factory", "Monument"], ans: 0, exp: "Ecosystem es ecosistema." },
+    { tema: "B1 Media & Society", img: "🗣️🎤", imgLabel: "Debate", q: "A formal discussion presenting opposing arguments on a topic:", opts: ["Debate", "Monologue", "Gossip", "Lullaby"], ans: 0, exp: "Debate significa debate." },
+    { tema: "B1 Media & Society", img: "📦🔄", imgLabel: "Supply chain", q: "The network involved in producing and delivering a product to consumers:", opts: ["Supply chain", "Food web", "Family tree", "Timeline"], ans: 0, exp: "Supply chain es cadena de suministro." },
+    { tema: "B1 Media & Society", img: "🌍🤝", imgLabel: "Solidarity", q: "Unity and mutual support among people with shared goals:", opts: ["Solidarity", "Division", "Selfishness", "Conflict"], ans: 0, exp: "Solidarity significa solidaridad." },
+
+    // --- TEMA 2: PRESENT PERFECT CONTINUOUS (20 preguntas) ---
+    { tema: "Present Perfect Continuous", img: "🌧️⏱️", imgLabel: "Has been raining", q: "Action started in the past and still continuing: 'It _____ raining all morning!'", opts: ["has been", "have been", "was", "is been"], ans: 0, exp: "Present Perfect Continuous con 'It': 'has been raining'." },
+    { tema: "Present Perfect Continuous", img: "📚😴", imgLabel: "Have been studying", q: "'I am exhausted because I _____ for my finals for four hours.'", opts: ["have been studying", "am studying", "studied", "had study"], ans: 0, exp: "Enfatiza la duración reciente con efecto visible: 'have been studying'." },
+    { tema: "Present Perfect Continuous", img: "🎸📅", imgLabel: "Has been playing", q: "'Carlos _____ playing the guitar since 2021.'", opts: ["has been", "have been", "is", "was"], ans: 0, exp: "Carlos (He) -> 'has been playing'." },
+    { tema: "Present Perfect Continuous", img: "❓⏱️", imgLabel: "How long have you been...?", q: "'How long _____ you been waiting for the bus?'", opts: ["have", "has", "are", "did"], ans: 0, exp: "'How long have you been waiting?'" },
+    { tema: "Present Perfect Continuous", img: "🎨🖐️", imgLabel: "What have you been doing?", q: "'Look at your hands! What _____ you been doing?' - 'I've been painting!'", opts: ["have", "has", "did", "were"], ans: 0, exp: "Evidencia presente de una actividad reciente -> Present Perfect Continuous." },
+    { tema: "Present Perfect Continuous", img: "🌱🌍", imgLabel: "Have been working", q: "'Scientists _____ on renewable energy solutions for decades.'", opts: ["have been working", "has been working", "worked", "are work"], ans: 0, exp: "Scientists (plural) -> 'have been working'." },
+    { tema: "Present Perfect Continuous", img: "🚫💤", imgLabel: "Hasn't been sleeping", q: "'She looks tired; she _____ well lately.'", opts: ["hasn't been sleeping", "haven't been sleeping", "didn't slept", "isn't sleep"], ans: 0, exp: "Con 'lately' y 3.ª persona singular -> 'hasn't been sleeping'." },
+    { tema: "Present Perfect Continuous", img: "📊✅", imgLabel: "Have written (Result)", q: "Completed result (number): 'I _____ five pages of my essay so far.'", opts: ["have written", "have been writing", "am writing", "wrote"], ans: 0, exp: "Cuando indicamos cantidad completada ('five pages') usamos Present Perfect Simple ('have written')." },
+    { tema: "Present Perfect Continuous", img: "✍️⏳", imgLabel: "Have been writing (Duration)", q: "Duration of activity: 'I _____ this essay since 3:00 PM.'", opts: ["have been writing", "have written", "write", "was write"], ans: 0, exp: "Cuando enfatizamos la duración ('since 3:00 PM') usamos Present Perfect Continuous." },
+    { tema: "Present Perfect Continuous", img: "🧠🚫", imgLabel: "Have known (Stative)", q: "Stative verb (no -ing): 'We _____ each other since elementary school.'", opts: ["have known", "have been knowing", "are knowing", "knew"], ans: 0, exp: "'Know' es un verbo de estado y no se usa en tiempos continuos -> 'have known'." },
+    { tema: "Present Perfect Continuous", img: "🏃‍♂️💦", imgLabel: "Has been running", q: "'Leo is sweating because he _____ in the park.'", opts: ["has been running", "have been running", "ran", "runs"], ans: 0, exp: "'has been running'." },
+    { tema: "Present Perfect Continuous", img: "💻🔧", imgLabel: "Have been trying", q: "'They _____ to fix the Wi-Fi connection all afternoon.'", opts: ["have been trying", "has been trying", "tried", "are try"], ans: 0, exp: "'have been trying'." },
+    { tema: "Present Perfect Continuous", img: "📖🔢", imgLabel: "Has read", q: "Quantity completed: 'She _____ three books this month.'", opts: ["has read", "has been reading", "is reading", "reads"], ans: 0, exp: "Cantidad ('three books') -> Present Perfect Simple ('has read')." },
+    { tema: "Present Perfect Continuous", img: "🗣️🇬🇧", imgLabel: "Have been learning", q: "'Students _____ English since they were in second grade.'", opts: ["have been learning", "has been learning", "are learn", "learned"], ans: 0, exp: "'have been learning'." },
+    { tema: "Present Perfect Continuous", img: "🍲👃", imgLabel: "Has been cooking", q: "'The kitchen smells amazing! Mom _____ encebollado.'", opts: ["has been cooking", "have been cooking", "cooks", "cooked"], ans: 0, exp: "'has been cooking'." },
+    { tema: "Present Perfect Continuous", img: "❤️🚫", imgLabel: "Have loved", q: "Stative verb: 'I _____ classical music all my life.'", opts: ["have loved", "have been loving", "am loving", "love"], ans: 0, exp: "'Love' es verbo de estado -> 'have loved'." },
+    { tema: "Present Perfect Continuous", img: "🌍✈️", imgLabel: "Have been traveling", q: "'The journalists _____ across South America for six months.'", opts: ["have been traveling", "has been traveling", "traveled", "travel"], ans: 0, exp: "'have been traveling'." },
+    { tema: "Present Perfect Continuous", img: "📱👀", imgLabel: "Have been looking", q: "'There you are! I _____ for you everywhere!'", opts: ["have been looking", "has been looking", "looked", "am look"], ans: 0, exp: "'have been looking'." },
+    { tema: "Present Perfect Continuous", img: "🏆🎯", imgLabel: "Has been practicing", q: "'Our debate team _____ every day for the national tournament.'", opts: ["has been practicing", "have been practicing", "practiced", "practice"], ans: 0, exp: "'Our debate team' (singular colectivo) -> 'has been practicing'." },
+    { tema: "Present Perfect Continuous", img: "🌡️🌍", imgLabel: "Have been rising", q: "'Global temperatures _____ steadily over the past century.'", opts: ["have been rising", "has been rising", "rose", "rise"], ans: 0, exp: "'have been rising'." },
+
+    // --- TEMA 3: MODALES DE DEDUCCIÓN Y VOZ PASIVA EN TODOS LOS TIEMPOS (25 preguntas) ---
+    { tema: "Deduction & Passive B1", img: "🕵️‍♂️✅", imgLabel: "Must be", q: "Deduction (almost certain): 'She has been studying for 10 hours. She _____ exhausted!'", opts: ["must be", "can't be", "might not be", "shouldn't be"], ans: 0, exp: "'Must be' expresa deducción lógica casi segura en afirmativo." },
+    { tema: "Deduction & Passive B1", img: "🕵️‍♂️❌", imgLabel: "Can't be", q: "Deduction (impossible): 'That _____ Carlos at the door; he is in Spain right now!'", opts: ["can't be", "must be", "might be", "could be"], ans: 0, exp: "'Can't be' expresa que algo es lógicamente imposible." },
+    { tema: "Deduction & Passive B1", img: "🤔☁️", imgLabel: "Might be", q: "Deduction (uncertain): 'No one is answering the phone. They _____ out for lunch.'", opts: ["might be", "can't be", "mustn't be", "have to"], ans: 0, exp: "'Might be' o 'could be' expresa posibilidad incierta." },
+    { tema: "Deduction & Passive B1", img: "🏆😊", imgLabel: "Must feel", q: "'You won first place in the national competition! You _____ so proud!'", opts: ["must feel", "can't feel", "might not", "shouldn't"], ans: 0, exp: "Deducción lógica: 'must feel'." },
+    { tema: "Deduction & Passive B1", img: "💎🚫", imgLabel: "Can't be", q: "'This watch only costs $2; it _____ real gold.'", opts: ["can't be", "must be", "should be", "has to"], ans: 0, exp: "Imposibilidad lógica: 'can't be'." },
+    { tema: "Deduction & Passive B1", img: "🏗️🏙️", imgLabel: "Is being built", q: "Passive (in progress): 'A new hospital _____ built in our city right now.'", opts: ["is being", "was being", "has been", "will be"], ans: 0, exp: "Present Continuous Passive: 'is/are being + participio'." },
+    { tema: "Deduction & Passive B1", img: "✉️✅", imgLabel: "Have been sent", q: "Passive (recent result): 'All the invitations _____ already been sent.'", opts: ["have", "has", "are", "were"], ans: 0, exp: "Present Perfect Passive: 'have/has been + participio'." },
+    { tema: "Deduction & Passive B1", img: "🚀🌌", imgLabel: "Will be made", q: "Passive (future): 'New discoveries _____ made by future space telescopes.'", opts: ["will be", "are been", "have been", "were"], ans: 0, exp: "Future Passive: 'will be + participio'." },
+    { tema: "Deduction & Passive B1", img: "🌳🛡️", imgLabel: "Must be protected", q: "Modal Passive: 'Endangered species _____ protected by strict laws.'", opts: ["must be", "must been", "must being", "are must"], ans: 0, exp: "Modal Passive: 'modal + be + participio' ('must be protected')." },
+    { tema: "Deduction & Passive B1", img: "🖼️🎨", imgLabel: "Which (Non-defining)", q: "Non-defining clause (with commas): 'Quito, _____ is the capital of Ecuador, sits high in the Andes.'", opts: ["which", "that", "who", "where"], ans: 0, exp: "En cláusulas no especificativas (entre comas) NO se puede usar 'that'; se usa 'which' para cosas/lugares." },
+    { tema: "Deduction & Passive B1", img: "👩‍🔬🏅", imgLabel: "Who (Non-defining)", q: "Non-defining clause: 'Marie Curie, _____ won two Nobel Prizes, discovered radium.'", opts: ["who", "that", "which", "whose"], ans: 0, exp: "Entre comas para personas se usa 'who' (nunca 'that')." },
+    { tema: "Deduction & Passive B1", img: "🏛️🇪🇨", imgLabel: "That (Defining)", q: "Defining clause: 'The museum _____ we visited yesterday had Inca artifacts.'", opts: ["that", "who", "whose", "whom"], ans: 0, exp: "En cláusulas especificativas (sin comas) 'that' o 'which' funcionan para objetos/lugares." },
+    { tema: "Deduction & Passive B1", img: "📦🚚", imgLabel: "Will be delivered", q: "'Your package _____ delivered tomorrow morning.'", opts: ["will be", "is been", "has", "was"], ans: 0, exp: "Futuro pasivo: 'will be delivered'." },
+    { tema: "Deduction & Passive B1", img: "🧹🏫", imgLabel: "Has been cleaned", q: "'The classroom looks spotless! It _____ cleaned.'", opts: ["has been", "have been", "is being", "was"], ans: 0, exp: "'It has been cleaned'." },
+    { tema: "Deduction & Passive B1", img: "🕵️‍♂️🔑", imgLabel: "Must have left", q: "Past deduction: 'I can't find my keys. I _____ left them at school.'", opts: ["must have", "can't have", "must had", "shouldn't have"], ans: 0, exp: "Deducción sobre el pasado: 'must have + participio'." },
+    { tema: "Deduction & Passive B1", img: "🚫👽", imgLabel: "Can't have seen", q: "'He _____ seen a dinosaur; they went extinct millions of years ago!'", opts: ["can't have", "must have", "should have", "would have"], ans: 0, exp: "Imposibilidad en el pasado: 'can't have + participio'." },
+    { tema: "Deduction & Passive B1", img: "🛣️🚧", imgLabel: "Are being repaired", q: "'Traffic is slow because the main roads _____ repaired.'", opts: ["are being", "is being", "have been", "will be"], ans: 0, exp: "Present Continuous Passive plural: 'are being repaired'." },
+    { tema: "Deduction & Passive B1", img: "📱🔋", imgLabel: "Could be", q: "'Why isn't Ana online? Her phone battery _____ dead.'", opts: ["could be", "can't be", "mustn't be", "was been"], ans: 0, exp: "Posibilidad lógica: 'could be'." },
+    { tema: "Deduction & Passive B1", img: "📖🌍", imgLabel: "Has been translated", q: "'The Little Prince _____ translated into over 500 languages.'", opts: ["has been", "have been", "is being", "were"], ans: 0, exp: "'has been translated'." },
+    { tema: "Deduction & Passive B1", img: "🧑‍🏫📚", imgLabel: "Whose", q: "'Students _____ projects win will represent the school.'", opts: ["whose", "who", "which", "where"], ans: 0, exp: "Posesión ('cuyos proyectos') -> 'whose'." },
+    { tema: "Deduction & Passive B1", img: "🗳️✅", imgLabel: "Should be encouraged", q: "'Youth participation _____ encouraged in every community.'", opts: ["should be", "should been", "is should", "be should"], ans: 0, exp: "Modal pasivo: 'should be encouraged'." },
+    { tema: "Deduction & Passive B1", img: "🌧️🌂", imgLabel: "Might have forgotten", q: "'Leo is completely wet; he _____ forgotten his umbrella.'", opts: ["might have", "can't have", "mustn't have", "did have"], ans: 0, exp: "Posibilidad en el pasado: 'might have forgotten'." },
+    { tema: "Deduction & Passive B1", img: "🐢🏝️", imgLabel: "Which", q: "'The Galápagos Islands, _____ belong to Ecuador, are a UNESCO World Heritage site.'", opts: ["which", "that", "who", "whose"], ans: 0, exp: "Cláusula entre comas para lugar/cosa -> 'which'." },
+    { tema: "Deduction & Passive B1", img: "🧪🔬", imgLabel: "Was being tested", q: "'When the inspector arrived, the new vaccine _____ tested.'", opts: ["was being", "were being", "has been", "will be"], ans: 0, exp: "Past Continuous Passive: 'was being tested'." },
+    { tema: "Deduction & Passive B1", img: "💡✅", imgLabel: "Must be", q: "'You speak five languages fluently! You _____ very dedicated.'", opts: ["must be", "can't be", "might not", "won't"], ans: 0, exp: "Deducción lógica: 'must be'." },
+
+    // --- TEMA 4: WISH / IF ONLY, VERBOS DE REPORTE Y CONECTORES FORMALES (20 preguntas) ---
+    { tema: "B1 Wishes & Connectors", img: "🌟✈️", imgLabel: "Wish I were", q: "Present wish: 'I don't have enough money to travel. I wish I _____ richer.'", opts: ["were", "am", "will be", "have been"], ans: 0, exp: "'Wish + Past Simple' expresa un deseo sobre una situación presente irreal ('I wish I were')." },
+    { tema: "B1 Wishes & Connectors", img: "🗣️🇬🇧", imgLabel: "Wish I could", q: "'I wish I _____ speak Japanese fluently!'", opts: ["could", "can", "will", "am"], ans: 0, exp: "Deseo sobre una habilidad presente: 'wish + could'." },
+    { tema: "B1 Wishes & Connectors", img: "🌧️😒", imgLabel: "If only it would", q: "Annoyance/wish for change: 'If only it _____ stop raining!'", opts: ["would", "will", "is", "has"], ans: 0, exp: "'If only / Wish + would' expresa deseo de que algo externo cambie." },
+    { tema: "B1 Wishes & Connectors", img: "⏰🤦‍♂️", imgLabel: "Wish I had studied", q: "Past regret: 'I failed the test. I wish I _____ harder!'", opts: ["had studied", "studied", "study", "would study"], ans: 0, exp: "'Wish + Past Perfect' expresa arrepentimiento sobre el pasado." },
+    { tema: "B1 Wishes & Connectors", img: "📱🔋", imgLabel: "Wish I had brought", q: "'My phone is dead. I wish I _____ my charger.'", opts: ["had brought", "brought", "bring", "will bring"], ans: 0, exp: "Arrepentimiento pasado -> 'had brought'." },
+    { tema: "B1 Wishes & Connectors", img: "🗣️📝", imgLabel: "Suggested going", q: "'Ana suggested _____ to the science museum.'", opts: ["going", "to go", "went", "go"], ans: 0, exp: "El verbo 'suggest' va seguido de gerundio (-ing) o cláusula con 'that'." },
+    { tema: "B1 Wishes & Connectors", img: "🚫🗣️", imgLabel: "Denied stealing", q: "'The suspect denied _____ the confidential files.'", opts: ["stealing", "to steal", "stole", "steal"], ans: 0, exp: "'Deny' va seguido de gerundio (-ing)." },
+    { tema: "B1 Wishes & Connectors", img: "🤝🗣️", imgLabel: "Agreed to play", q: "'Both teams agreed _____ the match next Friday.'", opts: ["to play", "playing", "played", "play"], ans: 0, exp: "'Agree' va seguido de 'to + verbo base'." },
+    { tema: "B1 Wishes & Connectors", img: "⚠️🗣️", imgLabel: "Warned us not to walk", q: "'The guide warned us _____ near the cliff edge.'", opts: ["not to walk", "to not walked", "don't walk", "no walking"], ans: 0, exp: "'Warn + objeto + (not) to + verbo'." },
+    { tema: "B1 Wishes & Connectors", img: "➕📝", imgLabel: "Furthermore", q: "Adding formal arguments: 'Solar energy is clean. _____, it reduces electricity bills.'", opts: ["Furthermore", "However", "Although", "Unless"], ans: 0, exp: "'Furthermore' (además) añade argumentos formales." },
+    { tema: "B1 Wishes & Connectors", img: "⚠️🌧️", imgLabel: "Unless", q: "'We will have the picnic outside _____ it rains.'", opts: ["unless", "if", "provided", "despite"], ans: 0, exp: "'Unless' significa 'a menos que' (if not)." },
+    { tema: "B1 Wishes & Connectors", img: "🎯📚", imgLabel: "So that", q: "'She spoke slowly _____ everyone could understand.'", opts: ["so that", "although", "despite", "whereas"], ans: 0, exp: "'So that' (para que) expresa propósito seguido de sujeto + modal." },
+    { tema: "B1 Wishes & Connectors", img: "⚖️📊", imgLabel: "Whereas", q: "'The coast is warm and humid, _____ the highlands are cool.'", opts: ["whereas", "therefore", "because", "moreover"], ans: 0, exp: "'Whereas' (mientras que) contrasta dos hechos opuestos." },
+    { tema: "B1 Wishes & Connectors", img: "🌧️⚽", imgLabel: "In spite of feeling", q: "'In spite of _____ tired, they finished the marathon.'", opts: ["feeling", "feel", "felt", "to feel"], ans: 0, exp: "'In spite of' va seguido de sustantivo o gerundio (-ing)." },
+    { tema: "B1 Wishes & Connectors", img: "🕒🏠", imgLabel: "Wish I lived", q: "'My commute takes two hours. I wish I _____ closer to school.'", opts: ["lived", "live", "will live", "have lived"], ans: 0, exp: "Deseo presente: 'wish + Past Simple' ('lived')." },
+    { tema: "B1 Wishes & Connectors", img: "🗣️🙏", imgLabel: "Apologized for arriving", q: "'He apologized for _____ late to the meeting.'", opts: ["arriving", "to arrive", "arrived", "arrive"], ans: 0, exp: "'Apologize for + gerundio (-ing)'." },
+    { tema: "B1 Wishes & Connectors", img: "💡📝", imgLabel: "As a result", q: "'Deforestation increased; _____, many species lost their habitat.'", opts: ["as a result", "nevertheless", "although", "unless"], ans: 0, exp: "'As a result' (como resultado) indica consecuencia." },
+    { tema: "B1 Wishes & Connectors", img: "🎫✅", imgLabel: "As long as", q: "'You can borrow my laptop _____ you take good care of it.'", opts: ["as long as", "unless", "although", "despite"], ans: 0, exp: "'As long as' (siempre y cuando / con tal de que) expresa condición." },
+    { tema: "B1 Wishes & Connectors", img: "🤐🤦‍♀️", imgLabel: "Wish I hadn't said", q: "'I hurt her feelings. I wish I _____ that.'", opts: ["hadn't said", "didn't say", "don't say", "wouldn't say"], ans: 0, exp: "Arrepentimiento pasado negativo: 'hadn't said'." },
+    { tema: "B1 Wishes & Connectors", img: "🎓✅", imgLabel: "Encouraged us to participate", q: "'Our teachers encouraged us _____ in the science fair.'", opts: ["to participate", "participating", "participate", "participated"], ans: 0, exp: "'Encourage + objeto + to + verbo'." }
+  ],
+  bach2: [
+    // --- TEMA 1: VOCABULARIO ACADÉMICO B1+, GLOBALIZACIÓN, ÉTICA Y COLOCACIONES (25 preguntas) ---
+    { tema: "B1+ Academic & Global", img: "🌐🤝", imgLabel: "Globalization", q: "The increasing interconnectedness of economies, cultures, and populations worldwide:", opts: ["Globalization", "Isolationism", "Localization", "Secession"], ans: 0, exp: "Globalization es globalización." },
+    { tema: "B1+ Academic & Global", img: "⚖️🧠", imgLabel: "Ethical dilemma", q: "A complex situation involving a conflict between moral principles:", opts: ["Ethical dilemma", "Simple choice", "Daily routine", "Clear consensus"], ans: 0, exp: "Ethical dilemma es dilema ético." },
+    { tema: "B1+ Academic & Global", img: "📊🔍", imgLabel: "Conduct research", q: "Academic collocation: 'University scientists _____ research on tropical biodiversity.'", opts: ["conduct", "make", "invent", "fabricate"], ans: 0, exp: "La colocación académica correcta es 'conduct research' (realizar investigación)." },
+    { tema: "B1+ Academic & Global", img: "💡📈", imgLabel: "Make progress", q: "Collocation: 'Ecuador has _____ significant progress in renewable energy.'", opts: ["made", "done", "taken", "given"], ans: 0, exp: "Colocación: 'make progress' (lograr avances/progreso)." },
+    { tema: "B1+ Academic & Global", img: "🌱🏙️", imgLabel: "Sustainable development", q: "Economic growth that protects ecosystems and social equity:", opts: ["Sustainable development", "Rapid depletion", "Unchecked sprawl", "Resource waste"], ans: 0, exp: "Sustainable development es desarrollo sostenible." },
+    { tema: "B1+ Academic & Global", img: "🧬🔬", imgLabel: "Genetic engineering", q: "Modifying an organism's DNA to improve traits or cure diseases:", opts: ["Genetic engineering", "Civil engineering", "Mechanical repair", "Urban planning"], ans: 0, exp: "Genetic engineering es ingeniería genética." },
+    { tema: "B1+ Academic & Global", img: "🛡️🗣️", imgLabel: "Freedom of speech", q: "The fundamental right to express opinions without censorship:", opts: ["Freedom of speech", "Propaganda", "Surveillance", "Silence"], ans: 0, exp: "Freedom of speech es libertad de expresión." },
+    { tema: "B1+ Academic & Global", img: "📉🌍", imgLabel: "Economic crisis", q: "A sudden downturn in financial markets and employment:", opts: ["Economic crisis", "Economic boom", "Surplus", "Prosperity"], ans: 0, exp: "Economic crisis es crisis económica." },
+    { tema: "B1+ Academic & Global", img: "🤝📜", imgLabel: "Reach an agreement", q: "Collocation: 'After hours of negotiation, both nations _____ an agreement.'", opts: ["reached", "arrived", "touched", "did"], ans: 0, exp: "Colocación: 'reach an agreement' (llegar a un acuerdo)." },
+    { tema: "B1+ Academic & Global", img: "🧠💡", imgLabel: "Critical thinking", q: "Analyzing facts objectively before forming a judgment:", opts: ["Critical thinking", "Blind obedience", "Guesswork", "Superstition"], ans: 0, exp: "Critical thinking es pensamiento crítico." },
+    { tema: "B1+ Academic & Global", img: "🌊🌡️", imgLabel: "Rising sea levels", q: "A major consequence of melting polar ice caps:", opts: ["Rising sea levels", "Droughts in oceans", "Lower tides", "Freezing tropics"], ans: 0, exp: "Rising sea levels es el aumento del nivel del mar." },
+    { tema: "B1+ Academic & Global", img: "🤖💼", imgLabel: "Automation", q: "Using machines and software to perform tasks with minimal human input:", opts: ["Automation", "Handcrafting", "Manual farming", "Artisanship"], ans: 0, exp: "Automation es automatización." },
+    { tema: "B1+ Academic & Global", img: "📣✊", imgLabel: "Raise awareness", q: "Collocation: 'The campaign aims to _____ awareness about plastic pollution.'", opts: ["raise", "rise", "lift", "grow"], ans: 0, exp: "Colocación transitiva: 'raise awareness' (crear conciencia)." },
+    { tema: "B1+ Academic & Global", img: "🏥💉", imgLabel: "Life expectancy", q: "The average number of years a person is expected to live:", opts: ["Life expectancy", "Birth rate", "Population density", "Mortality"], ans: 0, exp: "Life expectancy es esperanza de vida." },
+    { tema: "B1+ Academic & Global", img: "⚖️👩‍⚖️", imgLabel: "Accountability", q: "Being responsible and answerable for one's actions and decisions:", opts: ["Accountability", "Impunity", "Negligence", "Anonymity"], ans: 0, exp: "Accountability es rendición de cuentas / responsabilidad." },
+    { tema: "B1+ Academic & Global", img: "🔋♻️", imgLabel: "Circular economy", q: "An economic model focused on reusing, repairing, and recycling materials:", opts: ["Circular economy", "Throwaway culture", "Linear waste", "Single-use"], ans: 0, exp: "Circular economy es economía circular." },
+    { tema: "B1+ Academic & Global", img: "📚🎓", imgLabel: "Literacy rate", q: "The percentage of people in a country who can read and write:", opts: ["Literacy rate", "Inflation rate", "Interest rate", "Exchange rate"], ans: 0, exp: "Literacy rate es tasa de alfabetización." },
+    { tema: "B1+ Academic & Global", img: "🌍🧳", imgLabel: "Cultural assimilation", q: "When a minority group adopts the customs of a dominant culture:", opts: ["Cultural assimilation", "Segregation", "Isolation", "Rejection"], ans: 0, exp: "Cultural assimilation es asimilación cultural." },
+    { tema: "B1+ Academic & Global", img: "🔬🧪", imgLabel: "Make a breakthrough", q: "Collocation: 'Researchers _____ a major breakthrough in clean fusion.'", opts: ["made", "did", "built", "had"], ans: 0, exp: "Colocación: 'make a breakthrough'." },
+    { tema: "B1+ Academic & Global", img: "⚠️🌍", imgLabel: "Take measures", q: "Collocation: 'Governments must _____ urgent measures to protect the Amazon.'", opts: ["take", "do", "make", "give"], ans: 0, exp: "Colocación: 'take measures' (tomar medidas)." },
+    { tema: "B1+ Academic & Global", img: "📱🔒", imgLabel: "Data privacy", q: "The right of individuals to control how their personal information is collected:", opts: ["Data privacy", "Public broadcast", "Open source", "Spam"], ans: 0, exp: "Data privacy es privacidad de datos." },
+    { tema: "B1+ Academic & Global", img: "🌾🌍", imgLabel: "Food security", q: "Reliable access to sufficient, safe, and nutritious food for all people:", opts: ["Food security", "Famine", "Malnutrition", "Scarcity"], ans: 0, exp: "Food security es seguridad alimentaria." },
+    { tema: "B1+ Academic & Global", img: "🏛️🤝", imgLabel: "Diplomacy", q: "Managing international relations through peaceful dialogue:", opts: ["Diplomacy", "Warfare", "Espionage", "Sanctions"], ans: 0, exp: "Diplomacy es diplomacia." },
+    { tema: "B1+ Academic & Global", img: "💡🚀", imgLabel: "Cutting-edge", q: "Adjective meaning the most modern, advanced stage of technology:", opts: ["Cutting-edge", "Outdated", "Obsolete", "Primitive"], ans: 0, exp: "Cutting-edge significa de vanguardia / última generación." },
+    { tema: "B1+ Academic & Global", img: "🌱🦜", imgLabel: "Deforestation", q: "The large-scale clearing or thinning of forests by humans:", opts: ["Deforestation", "Afforestation", "Conservation", "Irrigation"], ans: 0, exp: "Deforestation es deforestación." },
+
+    // --- TEMA 2: THIRD CONDITIONAL & MIXED CONDITIONALS (25 preguntas) ---
+    { tema: "Third & Mixed Conditionals", img: "⏰🚂", imgLabel: "If we had left", q: "Unreal past: 'If we _____ left earlier, we wouldn't have missed the train.'", opts: ["had", "have", "would have", "were"], ans: 0, exp: "Third Conditional: If + Past Perfect ('had left'), would have + participio." },
+    { tema: "Third & Mixed Conditionals", img: "📚🎓", imgLabel: "Would have passed", q: "'If Carlos had studied harder, he _____ the entrance exam.'", opts: ["would have passed", "will pass", "would pass", "passed"], ans: 0, exp: "Resultado irreal en el pasado: 'would have + participio pasado'." },
+    { tema: "Third & Mixed Conditionals", img: "☔🧥", imgLabel: "Wouldn't have gotten", q: "'If she had taken her coat, she _____ wet in the storm.'", opts: ["wouldn't have gotten", "won't get", "didn't get", "wouldn't get"], ans: 0, exp: "Tercer condicional negativo: 'wouldn't have gotten'." },
+    { tema: "Third & Mixed Conditionals", img: "🗺️🧭", imgLabel: "Hadn't forgotten", q: "'We wouldn't have gotten lost if we _____ the map.'", opts: ["hadn't forgotten", "didn't forget", "haven't forgotten", "wouldn't forget"], ans: 0, exp: "Cláusula 'if' en Past Perfect negativo: 'hadn't forgotten'." },
+    { tema: "Third & Mixed Conditionals", img: "🏅🏃‍♀️", imgLabel: "Could have won", q: "Past possibility: 'If Ana hadn't injured her ankle, she _____ the race.'", opts: ["could have won", "can win", "will win", "won"], ans: 0, exp: "'Could have + participio' expresa posibilidad irreal en el pasado." },
+    { tema: "Third & Mixed Conditionals", img: "🧪💡", imgLabel: "Might have discovered", q: "'If Fleming hadn't noticed the mold, scientists _____ penicillin much later.'", opts: ["might have discovered", "will discover", "discovered", "discover"], ans: 0, exp: "'Might have + participio' expresa probabilidad en el pasado irreal." },
+    { tema: "Third & Mixed Conditionals", img: "❓💰", imgLabel: "What would you have done?", q: "'What _____ you have done if you had found that lost wallet?'", opts: ["would", "will", "did", "had"], ans: 0, exp: "Pregunta en Third Conditional: 'What would you have done if...?'" },
+    { tema: "Third & Mixed Conditionals", img: "🔄⏳", imgLabel: "Mixed: Would be living", q: "Mixed Conditional: 'If I had taken that job in Quito, I _____ living there now.'", opts: ["would be", "would have been", "will be", "am"], ans: 0, exp: "Condición pasada (If + Past Perfect) con resultado en el PRESENTE ('would be living now')." },
+    { tema: "Third & Mixed Conditionals", img: "🗣️🇩🇪", imgLabel: "Mixed: Could speak today", q: "'If she had learned German at school, she _____ speak it fluently today.'", opts: ["could", "could have", "can", "will"], ans: 0, exp: "Acción pasada con habilidad presente -> 'could speak it today'." },
+    { tema: "Third & Mixed Conditionals", img: "🚗💥", imgLabel: "Hadn't been driving", q: "'The accident wouldn't have happened if he _____ so fast.'", opts: ["hadn't been driving", "wasn't driving", "didn't drive", "hasn't driven"], ans: 0, exp: "Past Perfect Continuous en la condición pasada: 'hadn't been driving'." },
+    { tema: "Third & Mixed Conditionals", img: "📱🔋", imgLabel: "Had charged", q: "'I would have called you if I _____ my phone.'", opts: ["had charged", "charged", "have charged", "would charge"], ans: 0, exp: "'If I had charged'." },
+    { tema: "Third & Mixed Conditionals", img: "🎟️🎶", imgLabel: "Had bought", q: "'If we _____ tickets earlier, we would have seen the concert.'", opts: ["had bought", "bought", "have bought", "buy"], ans: 0, exp: "'If we had bought'." },
+    { tema: "Third & Mixed Conditionals", img: "🏥🩺", imgLabel: "Wouldn't have recovered", q: "'Without modern antibiotics, many patients _____.'", opts: ["wouldn't have recovered", "won't recover", "didn't recover", "not recover"], ans: 0, exp: "'Without...' equivale a una condición negativa pasada: 'wouldn't have recovered'." },
+    { tema: "Third & Mixed Conditionals", img: "🎓📜", imgLabel: "Mixed: Had applied", q: "'If Leo _____ for the scholarship last year, he would be at university now.'", opts: ["had applied", "applied", "applies", "would apply"], ans: 0, exp: "Condición pasada (last year) -> Past Perfect ('had applied')." },
+    { tema: "Third & Mixed Conditionals", img: "🌧️⚽", imgLabel: "Would have been", q: "'The match _____ canceled if the storm had continued.'", opts: ["would have been", "will be", "was", "would be"], ans: 0, exp: "Tercer condicional en voz pasiva: 'would have been canceled'." },
+    { tema: "Third & Mixed Conditionals", img: "🔑🚪", imgLabel: "Hadn't left", q: "'If you _____ the door unlocked, the dog wouldn't have escaped.'", opts: ["hadn't left", "didn't leave", "haven't left", "don't leave"], ans: 0, exp: "'hadn't left'." },
+    { tema: "Third & Mixed Conditionals", img: "✈️🌍", imgLabel: "Had known", q: "'I would have visited you in Cuenca if I _____ you were there!'", opts: ["had known", "knew", "have known", "know"], ans: 0, exp: "'had known'." },
+    { tema: "Third & Mixed Conditionals", img: "🍳🔥", imgLabel: "Wouldn't have burned", q: "'If you had set a timer, the cake _____.'", opts: ["wouldn't have burned", "won't burn", "didn't burn", "wouldn't burn"], ans: 0, exp: "'wouldn't have burned'." },
+    { tema: "Third & Mixed Conditionals", img: "💡🤝", imgLabel: "Hadn't helped", q: "'We couldn't have finished on time if you _____ us.'", opts: ["hadn't helped", "didn't help", "haven't helped", "don't help"], ans: 0, exp: "'hadn't helped'." },
+    { tema: "Third & Mixed Conditionals", img: "🏛️🇪🇨", imgLabel: "Mixed: Would have climbed", q: "Mixed Conditional (Present state -> Past): 'If I weren't afraid of heights, I _____ climbed Cotopaxi with you yesterday.'", opts: ["would have", "would", "will", "had"], ans: 0, exp: "Estado general presente ('If I weren't') con resultado pasado ('yesterday') -> 'would have climbed'." },
+    { tema: "Third & Mixed Conditionals", img: "🧭🏔️", imgLabel: "Had followed", q: "'If the hikers _____ the trail signs, they wouldn't have needed rescue.'", opts: ["had followed", "followed", "follow", "have followed"], ans: 0, exp: "'had followed'." },
+    { tema: "Third & Mixed Conditionals", img: "💻💾", imgLabel: "Had saved", q: "'She wouldn't have lost her essay if she _____ the file.'", opts: ["had saved", "saved", "saves", "has saved"], ans: 0, exp: "'had saved'." },
+    { tema: "Third & Mixed Conditionals", img: "🚌⏰", imgLabel: "Would have arrived", q: "'If there hadn't been heavy traffic, we _____ on time.'", opts: ["would have arrived", "will arrive", "arrived", "would arrive"], ans: 0, exp: "'would have arrived'." },
+    { tema: "Third & Mixed Conditionals", img: "🌱💧", imgLabel: "Had watered", q: "'The plants wouldn't have died if someone _____ them.'", opts: ["had watered", "watered", "waters", "has watered"], ans: 0, exp: "'had watered'." },
+    { tema: "Third & Mixed Conditionals", img: "🏆👏", imgLabel: "Would have been", q: "'If you had seen her presentation, you _____ impressed!'", opts: ["would have been", "will be", "were", "would be"], ans: 0, exp: "'would have been'." },
+
+    // --- TEMA 3: FUTURE CONTINUOUS, FUTURE PERFECT & CAUSATIVE HAVE/GET (20 preguntas) ---
+    { tema: "Future & Causative", img: "✈️☁️", imgLabel: "Will be flying", q: "Action in progress at a specific future time: 'This time tomorrow, we _____ over the Pacific Ocean.'", opts: ["will be flying", "will have flown", "fly", "flew"], ans: 0, exp: "Future Continuous ('will be + verbo-ing') describe una acción en progreso en un momento futuro." },
+    { tema: "Future & Causative", img: "🎓📅", imgLabel: "Will have graduated", q: "Completed before a future deadline: 'By next July, I _____ from high school.'", opts: ["will have graduated", "will be graduating", "graduate", "graduated"], ans: 0, exp: "Future Perfect ('will have + participio') indica una acción completada ANTES de un punto futuro ('By next July')." },
+    { tema: "Future & Causative", img: "🏗️🏙️", imgLabel: "Will have finished", q: "'By 2030, engineers _____ building the new solar plant.'", opts: ["will have finished", "will be finishing", "finish", "finished"], ans: 0, exp: "'By 2030' + acción terminada -> Future Perfect ('will have finished')." },
+    { tema: "Future & Causative", img: "📚🕘", imgLabel: "Will be studying", q: "'Don't call me at 8 PM tonight; I _____ for my physics test.'", opts: ["will be studying", "will have studied", "study", "studied"], ans: 0, exp: "En progreso a las 8 PM -> 'will be studying'." },
+    { tema: "Future & Causative", img: "💇‍♀️✂️", imgLabel: "Have her hair cut", q: "Causative (someone else does the service): 'Maria is going to _____ her hair cut tomorrow.'", opts: ["have", "do", "make", "be"], ans: 0, exp: "Causative: 'have/get + objeto + participio pasado' ('have her hair cut')." },
+    { tema: "Future & Causative", img: "🚗🔧", imgLabel: "Had his car repaired", q: "Causative past: 'My dad _____ his car repaired at the mechanic's yesterday.'", opts: ["had", "did", "made", "was"], ans: 0, exp: "'had his car repaired' (mandó a reparar su auto)." },
+    { tema: "Future & Causative", img: "🦷🩺", imgLabel: "Get my teeth checked", q: "'I need to _____ my teeth checked by the dentist.'", opts: ["get", "do", "make", "take"], ans: 0, exp: "'get my teeth checked'." },
+    { tema: "Future & Causative", img: "🏠🎨", imgLabel: "Had their house painted", q: "'They _____ their house painted last month.'", opts: ["had", "made", "did", "were"], ans: 0, exp: "'had their house painted'." },
+    { tema: "Future & Causative", img: "📖🔢", imgLabel: "Will have read", q: "'By the end of the year, she _____ twenty novels.'", opts: ["will have read", "will be reading", "reads", "readed"], ans: 0, exp: "'By the end of the year' -> Future Perfect ('will have read')." },
+    { tema: "Future & Causative", img: "🌞🏖️", imgLabel: "Will be relaxing", q: "'Next week at this hour, we _____ on the beach in Salinas!'", opts: ["will be relaxing", "will have relaxed", "relax", "relaxed"], ans: 0, exp: "Acción en progreso en momento futuro -> 'will be relaxing'." },
+    { tema: "Future & Causative", img: "👓👁️", imgLabel: "Have your eyes tested", q: "'You should _____ your eyes tested if you can't read the board.'", opts: ["have", "do", "make", "let"], ans: 0, exp: "'have your eyes tested'." },
+    { tema: "Future & Causative", img: "📱🔧", imgLabel: "Got the screen fixed", q: "'I dropped my phone, so I _____ the screen fixed.'", opts: ["got", "did", "made", "was"], ans: 0, exp: "'got the screen fixed'." },
+    { tema: "Future & Causative", img: "🚀🌕", imgLabel: "Will have landed", q: "'By 2040, astronauts _____ on Mars.'", opts: ["will have landed", "will be landing", "land", "landed"], ans: 0, exp: "'By 2040' -> 'will have landed'." },
+    { tema: "Future & Causative", img: "📝✅", imgLabel: "Have completed", q: "'Will you _____ the report by Friday afternoon?'", opts: ["have completed", "be completing", "completed", "complete"], ans: 0, exp: "Pregunta en Future Perfect: 'Will you have completed... by Friday?'" },
+    { tema: "Future & Causative", img: "📸👰", imgLabel: "Had their photos taken", q: "'The graduates _____ their official photos taken yesterday.'", opts: ["had", "did", "made", "got to"], ans: 0, exp: "'had their official photos taken'." },
+    { tema: "Future & Causative", img: "🧑‍🏫📢", imgLabel: "Made us run", q: "Causative 'make' (force/require): 'The coach made us _____ five laps.'", opts: ["run", "to run", "running", "ran"], ans: 0, exp: "'Make + persona + verbo base sin to' ('made us run')." },
+    { tema: "Future & Causative", img: "🎟️✅", imgLabel: "Let us go", q: "Causative 'let' (allow): 'Our parents let us _____ to the concert.'", opts: ["go", "to go", "going", "went"], ans: 0, exp: "'Let + persona + verbo base sin to' ('let us go')." },
+    { tema: "Future & Causative", img: "💻🤝", imgLabel: "Got my brother to help", q: "Causative 'get' (persuade): 'I finally got my brother _____ me with the dishes.'", opts: ["to help", "help", "helping", "helped"], ans: 0, exp: "'Get + persona + to + verbo' ('got my brother to help')." },
+    { tema: "Future & Causative", img: "🌍🌱", imgLabel: "Will have planted", q: "'By December, volunteers _____ 10,000 native trees.'", opts: ["will have planted", "will be planting", "plant", "planted"], ans: 0, exp: "'will have planted'." },
+    { tema: "Future & Causative", img: "💤🌙", imgLabel: "Will be sleeping", q: "'Don't ring the doorbell after midnight; everyone _____.'", opts: ["will be sleeping", "will have slept", "sleeps", "slept"], ans: 0, exp: "'will be sleeping'." },
+
+    // --- TEMA 4: SHOULD HAVE, PARTICIPLE CLAUSES & DISCOURSE MARKERS (20 preguntas) ---
+    { tema: "Regret, Participles & Discourse", img: "🤦‍♂️📚", imgLabel: "Should have studied", q: "Past regret/criticism: 'I got a low grade. I _____ studied more.'", opts: ["should have", "should", "must", "can have"], ans: 0, exp: "'Should have + participio' expresa algo que debiste haber hecho en el pasado." },
+    { tema: "Regret, Participles & Discourse", img: "💸🚫", imgLabel: "Shouldn't have spent", q: "'You _____ spent all your savings on that video game!'", opts: ["shouldn't have", "shouldn't", "mustn't", "can't have"], ans: 0, exp: "'Shouldn't have + participio' critica una acción pasada." },
+    { tema: "Regret, Participles & Discourse", img: "☂️🌧️", imgLabel: "Should have brought", q: "'We are soaked! We _____ brought our umbrellas.'", opts: ["should have", "should", "will have", "had to"], ans: 0, exp: "'should have brought'." },
+    { tema: "Regret, Participles & Discourse", img: "🚶‍♂️🎶", imgLabel: "Walking down", q: "Participle clause: '_____ down the street, she found a $20 bill.'", opts: ["Walking", "Walked", "Walk", "To walking"], ans: 0, exp: "Cláusula participial activa: 'Walking down the street...' (= While she was walking...)." },
+    { tema: "Regret, Participles & Discourse", img: "🏛️📜", imgLabel: "Founded in 1534", q: "Passive participle clause: '_____ in 1534, Quito has a rich colonial history.'", opts: ["Founded", "Founding", "Found", "To found"], ans: 0, exp: "Cláusula participial pasiva: 'Founded in 1534...' (= Having been founded...)." },
+    { tema: "Regret, Participles & Discourse", img: "😴📚", imgLabel: "Having finished", q: "Perfect participle: '_____ his homework, Leo went to sleep.'", opts: ["Having finished", "Finish", "Finished", "To finish"], ans: 0, exp: "'Having + participio' muestra que una acción terminó antes de la siguiente." },
+    { tema: "Regret, Participles & Discourse", img: "⚖️📝", imgLabel: "On the other hand", q: "Discourse marker for contrasting viewpoints: 'Online learning is flexible. _____, it requires strong self-discipline.'", opts: ["On the other hand", "In addition", "For instance", "Therefore"], ans: 0, exp: "'On the other hand' (por otro lado) introduce el lado opuesto de un argumento." },
+    { tema: "Regret, Participles & Discourse", img: "🌧️🏃", imgLabel: "Nevertheless", q: "'The weather forecast predicted storms. _____, the marathon proceeded safely.'", opts: ["Nevertheless", "Consequently", "Similarly", "Because"], ans: 0, exp: "'Nevertheless' (no obstante / sin embargo) expresa contraste formal." },
+    { tema: "Regret, Participles & Discourse", img: "📊💡", imgLabel: "Consequently", q: "'Carbon emissions continued to rise; _____, glaciers retreated rapidly.'", opts: ["consequently", "however", "whereas", "despite"], ans: 0, exp: "'Consequently' (en consecuencia) expresa resultado lógico." },
+    { tema: "Regret, Participles & Discourse", img: "🔍📌", imgLabel: "For instance", q: "'Many Andean crops are nutritious; _____, quinoa is rich in protein.'", opts: ["for instance", "however", "otherwise", "unless"], ans: 0, exp: "'For instance' significa 'por ejemplo'." },
+    { tema: "Regret, Participles & Discourse", img: "⚠️⏰", imgLabel: "Otherwise", q: "'Submit your application before Friday; _____, it will not be accepted.'", opts: ["otherwise", "moreover", "likewise", "although"], ans: 0, exp: "'Otherwise' significa 'de lo contrario'." },
+    { tema: "Regret, Participles & Discourse", img: "🤐🙊", imgLabel: "Shouldn't have told", q: "'It was a secret! You _____ told anyone.'", opts: ["shouldn't have", "should have", "must have", "could"], ans: 0, exp: "'shouldn't have told'." },
+    { tema: "Regret, Participles & Discourse", img: "📖✍️", imgLabel: "Written by", q: "'The poem, _____ by Medardo Ángel Silva, is a classic of Ecuadorian literature.'", opts: ["written", "writing", "wrote", "writes"], ans: 0, exp: "Cláusula participial pasiva reducida: 'written by...'." },
+    { tema: "Regret, Participles & Discourse", img: "🤝🌍", imgLabel: "In addition", q: "'Recycling saves energy. _____, it reduces landfill waste.'", opts: ["In addition", "On the contrary", "Otherwise", "Unless"], ans: 0, exp: "'In addition' (además) suma ideas." },
+    { tema: "Regret, Participles & Discourse", img: "🧪🔬", imgLabel: "Having conducted", q: "'_____ several experiments, the team published their findings.'", opts: ["Having conducted", "Conduct", "Conducted", "To conduct"], ans: 0, exp: "'Having conducted'." },
+    { tema: "Regret, Participles & Discourse", img: "🏥💊", imgLabel: "Should have seen", q: "'Your cough sounds terrible; you _____ a doctor days ago.'", opts: ["should have seen", "should see", "must see", "will see"], ans: 0, exp: "'should have seen'." },
+    { tema: "Regret, Participles & Discourse", img: "📝🎯", imgLabel: "In conclusion", q: "Concluding an academic essay: '_____, sustainable policies benefit both the economy and nature.'", opts: ["In conclusion", "For example", "On the other hand", "Meanwhile"], ans: 0, exp: "'In conclusion' (en conclusión) cierra un ensayo formal." },
+    { tema: "Regret, Participles & Discourse", img: "🌞🌻", imgLabel: "Soaking up", q: "'_____ up the morning sun, the marine iguanas warmed themselves on the rocks.'", opts: ["Soaking", "Soaked", "Soak", "To soaking"], ans: 0, exp: "Cláusula participial activa: 'Soaking up...'." },
+    { tema: "Regret, Participles & Discourse", img: "⚖️🗣️", imgLabel: "Despite the fact that", q: "'_____ the project was expensive, it transformed public transport.'", opts: ["Despite the fact that", "Despite", "In spite of", "Because of"], ans: 0, exp: "'Despite the fact that' va seguido de una oración completa (sujeto + verbo)." },
+    { tema: "Regret, Participles & Discourse", img: "🚗🛑", imgLabel: "Should have checked", q: "'We ran out of gas! We _____ the tank before leaving.'", opts: ["should have checked", "should check", "can check", "checked"], ans: 0, exp: "'should have checked'." }
+  ],
+
+  bach3: [
+    // --- TEMA 1: VOCABULARIO ACADÉMICO B2, MODISMOS (IDIOMS) Y LOCUCIONES (25 preguntas) ---
+    { tema: "B2 Academic & Idioms", img: "🧠📊", imgLabel: "Paradigm shift", q: "A fundamental change in approach or underlying assumptions:", opts: ["Paradigm shift", "Minor tweak", "Status quo", "Routine habit"], ans: 0, exp: "Paradigm shift es un cambio de paradigma." },
+    { tema: "B2 Academic & Idioms", img: "🔍⚖️", imgLabel: "Scrutinize", q: "To examine or inspect closely and thoroughly:", opts: ["Scrutinize", "Glance at", "Overlook", "Ignore"], ans: 0, exp: "Scrutinize significa escrutar o examinar minuciosamente." },
+    { tema: "B2 Academic & Idioms", img: "🌱📈", imgLabel: "Mitigate", q: "To make something severe, harmful, or painful less intense:", opts: ["Mitigate", "Aggravate", "Intensify", "Provoke"], ans: 0, exp: "Mitigate significa mitigar o atenuar." },
+    { tema: "B2 Academic & Idioms", img: "🤝🌐", imgLabel: "Consensus", q: "General agreement among a group of people:", opts: ["Consensus", "Dispute", "Discord", "Deadlock"], ans: 0, exp: "Consensus significa consenso." },
+    { tema: "B2 Academic & Idioms", img: "💡🧩", imgLabel: "Inevitable", q: "Certain to happen; unavoidable:", opts: ["Inevitable", "Preventable", "Doubtful", "Optional"], ans: 0, exp: "Inevitable significa inevitable." },
+    { tema: "B2 Academic & Idioms", img: "📚🎓", imgLabel: "Comprehensive", q: "Complete and including everything that is necessary:", opts: ["Comprehensive", "Partial", "Superficial", "Incomplete"], ans: 0, exp: "Comprehensive significa exhaustivo / integral (falso amigo: no es comprensivo)." },
+    { tema: "B2 Academic & Idioms", img: "⚠️📉", imgLabel: "Detrimental", q: "Tending to cause harm or damage:", opts: ["Detrimental", "Beneficial", "Advantageous", "Helpful"], ans: 0, exp: "Detrimental significa perjudicial / dañino." },
+    { tema: "B2 Academic & Idioms", img: "🔬🧪", imgLabel: "Empirical", q: "Based on observation or experiment rather than theory alone:", opts: ["Empirical", "Hypothetical", "Imaginary", "Speculative"], ans: 0, exp: "Empirical significa empírico." },
+    { tema: "B2 Academic & Idioms", img: "🗣️🎯", imgLabel: "Articulate", q: "Able to express ideas clearly and effectively in speech or writing:", opts: ["Articulate", "Incoherent", "Mumbling", "Vague"], ans: 0, exp: "Articulate significa elocuente / bien expresado." },
+    { tema: "B2 Academic & Idioms", img: "🌍🔄", imgLabel: "Resilient", q: "Able to recover quickly from difficult conditions or setbacks:", opts: ["Resilient", "Fragile", "Brittle", "Vulnerable"], ans: 0, exp: "Resilient significa resiliente." },
+    { tema: "B2 Academic & Idioms", img: "🧊🚢", imgLabel: "The tip of the iceberg", q: "Idiom meaning 'only a small, visible part of a much larger problem':", opts: ["The tip of the iceberg", "A piece of cake", "Once in a blue moon", "Under the weather"], ans: 0, exp: "'The tip of the iceberg' es la punta del iceberg." },
+    { tema: "B2 Academic & Idioms", img: "🌙🔵", imgLabel: "Once in a blue moon", q: "Idiom meaning 'very rarely':", opts: ["Once in a blue moon", "Every single day", "Around the clock", "In the nick of time"], ans: 0, exp: "'Once in a blue moon' significa muy rara vez." },
+    { tema: "B2 Academic & Idioms", img: "🎯🔨", imgLabel: "Hit the nail on the head", q: "Idiom meaning 'to describe exactly what is causing a situation':", opts: ["Hit the nail on the head", "Miss the boat", "Beat around the bush", "Spill the beans"], ans: 0, exp: "'Hit the nail on the head' significa dar en el clavo." },
+    { tema: "B2 Academic & Idioms", img: "🌿🔄", imgLabel: "Beat around the bush", q: "Idiom meaning 'to avoid talking directly about the main topic':", opts: ["Beat around the bush", "Get to the point", "Break the ice", "Cut corners"], ans: 0, exp: "'Beat around the bush' significa irse por las ramas." },
+    { tema: "B2 Academic & Idioms", img: "⏰✨", imgLabel: "In the nick of time", q: "Idiom meaning 'just before it is too late':", opts: ["In the nick of time", "Behind schedule", "Out of date", "Ahead of time"], ans: 0, exp: "'In the nick of time' significa justo a tiempo." },
+    { tema: "B2 Academic & Idioms", img: "📌✅", imgLabel: "On behalf of", q: "Prepositional phrase: 'I am speaking _____ our entire graduating class.'", opts: ["on behalf of", "in spite of", "by means of", "in case of"], ans: 0, exp: "'On behalf of' significa 'en nombre / representación de'." },
+    { tema: "B2 Academic & Idioms", img: "⚖️📑", imgLabel: "In accordance with", q: "Prepositional phrase: 'The experiment was conducted _____ international safety standards.'", opts: ["in accordance with", "regardless of", "contrary to", "instead of"], ans: 0, exp: "'In accordance with' significa 'de conformidad con'." },
+    { tema: "B2 Academic & Idioms", img: "🌧️🏃", imgLabel: "Regardless of", q: "'Everyone deserves equal opportunities _____ their background.'", opts: ["regardless of", "on account of", "in favor of", "by virtue of"], ans: 0, exp: "'Regardless of' significa 'sin importar / independientemente de'." },
+    { tema: "B2 Academic & Idioms", img: "🧠💡", imgLabel: "Plausible", q: "Seeming reasonable, probable, or believable:", opts: ["Plausible", "Absurd", "Preposterous", "Implausible"], ans: 0, exp: "Plausible significa plausible / verosímil." },
+    { tema: "B2 Academic & Idioms", img: "📊📈", imgLabel: "Exponential", q: "Becoming more and more rapid at an accelerating rate:", opts: ["Exponential", "Negligible", "Stagnant", "Declining"], ans: 0, exp: "Exponential significa exponencial." },
+    { tema: "B2 Academic & Idioms", img: "🤝⚖️", imgLabel: "Impartial", q: "Treating all rivals or disputants equally; fair and unbiased:", opts: ["Impartial", "Prejudiced", "Biased", "Partisan"], ans: 0, exp: "Impartial significa imparcial." },
+    { tema: "B2 Academic & Idioms", img: "🔍📚", imgLabel: "Ambiguous", q: "Open to more than one interpretation; unclear or inexact:", opts: ["Ambiguous", "Explicit", "Unambiguous", "Crystal clear"], ans: 0, exp: "Ambiguous significa ambiguo." },
+    { tema: "B2 Academic & Idioms", img: "🌱🔋", imgLabel: "Viable", q: "Capable of working successfully; feasible:", opts: ["Viable", "Impossible", "Futile", "Unworkable"], ans: 0, exp: "Viable significa viable / factible." },
+    { tema: "B2 Academic & Idioms", img: "📢📰", imgLabel: "Sensationalism", q: "Presenting stories in a way intended to provoke public excitement or shock:", opts: ["Sensationalism", "Objectivity", "Understatement", "Neutrality"], ans: 0, exp: "Sensationalism es sensacionalismo." },
+    { tema: "B2 Academic & Idioms", img: "🧭🎯", imgLabel: "Pragmatic", q: "Dealing with things sensibly and realistically based on practical considerations:", opts: ["Pragmatic", "Idealistic", "Impractical", "Utopian"], ans: 0, exp: "Pragmatic significa pragmático." },
+
+    // --- TEMA 2: INVERSIÓN NEGATIVA, ORACIONES HENDIDAS (CLEFTS) Y SUBJUNTIVO (25 preguntas) ---
+    { tema: "Inversion, Clefts & Subjunctive", img: "🚫✨", imgLabel: "Never have I seen", q: "Emphatic inversion: 'Never _____ such breathtaking biodiversity as in Yasuní!'", opts: ["have I seen", "I have seen", "I saw", "did I saw"], ans: 0, exp: "Al iniciar con un adverbio negativo ('Never', 'Rarely', 'Seldom'), se invierte auxiliar + sujeto: 'Never have I seen...'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🚫⏰", imgLabel: "Not only did she pass", q: "Inversion: 'Not only _____ the exam, but she also won a full scholarship.'", opts: ["did she pass", "she passed", "she did pass", "passed she"], ans: 0, exp: "Después de 'Not only' al inicio de la oración va inversión: 'did she pass'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🌲🦉", imgLabel: "Rarely are", q: "Inversion: 'Rarely _____ condors spotted so close to the valley.'", opts: ["are", "they are", "is", "were been"], ans: 0, exp: "'Rarely are condors spotted...' (inversión pasiva)." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🔒🚨", imgLabel: "Under no circumstances should you", q: "Inversion: 'Under no circumstances _____ share your personal passwords.'", opts: ["should you", "you should", "you must", "do you should"], ans: 0, exp: "'Under no circumstances should you...'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "⏱️🚪", imgLabel: "No sooner had he", q: "Inversion: 'No sooner _____ arrived than the meeting began.'", opts: ["had he", "he had", "did he", "he has"], ans: 0, exp: "'No sooner + had + sujeto + participio + than...'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🎯💡", imgLabel: "It is solar energy that...", q: "Emphasis (It-cleft): '_____ solar energy that will power future cities.'", opts: ["It is", "There is", "What is", "That is"], ans: 0, exp: "Oración hendida con 'It is + elemento enfatizado + that/who...'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🌟🗣️", imgLabel: "What we need", q: "Emphasis (What-cleft): '_____ we need right now is global cooperation.'", opts: ["What", "That", "Which", "Who"], ans: 0, exp: "'What we need right now is...' enfatiza el objeto/idea principal." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "👩‍🔬🏆", imgLabel: "It was Matilde Hidalgo who", q: "'It was Matilde Hidalgo _____ became the first woman to vote in Latin America.'", opts: ["who", "which", "where", "whose"], ans: 0, exp: "It-cleft enfatizando a una persona -> 'who' o 'that'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "⚖️📜", imgLabel: "Subjunctive: Learn", q: "Formal subjunctive: 'The committee recommended that every student _____ a second language.'", opts: ["learn", "learns", "learned", "learning"], ans: 0, exp: "Tras verbos como 'recommend, insist, demand, suggest + that', el subjuntivo usa la forma base sin -s ('learn')." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🏥🚨", imgLabel: "Subjunctive: Be monitored", q: "Formal subjunctive: 'It is essential that the patient _____ monitored closely.'", opts: ["be", "is", "was", "are"], ans: 0, exp: "Tras 'It is essential/vital/crucial that...', se usa 'be' invariable ('be monitored')." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "👔📋", imgLabel: "Subjunctive: Arrive", q: "'The principal insisted that Carlos _____ on time for the ceremony.'", opts: ["arrive", "arrives", "arrived", "arriving"], ans: 0, exp: "Subjuntivo mandativo -> 'arrive' (sin -s)." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🔍💡", imgLabel: "Little did they know", q: "Inversion: 'Little _____ that their invention would change the world.'", opts: ["did they know", "they knew", "knew they", "they did know"], ans: 0, exp: "'Little did they know...' es una inversión clásica de énfasis." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "⚡🏔️", imgLabel: "Had I known", q: "Inverted conditional: '_____ I known about the landslide, I would have taken another route.'", opts: ["Had", "If", "Were", "Should"], ans: 0, exp: "Inversión del Third Conditional sin 'If': 'Had I known...' (= If I had known...)." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "👑🌍", imgLabel: "Were I", q: "Inverted conditional: '_____ I in charge of environmental policy, I would ban single-use plastics.'", opts: ["Were", "Was", "Am", "Had"], ans: 0, exp: "Inversión del Second Conditional sin 'If': 'Were I...' (= If I were...)." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "📞🆘", imgLabel: "Should you need", q: "Formal inverted conditional: '_____ you need any assistance, please contact our office.'", opts: ["Should", "Would", "Had", "Were"], ans: 0, exp: "'Should you need...' (= If you should need...) se usa en inglés formal." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🚫🗣️", imgLabel: "Hardly had she", q: "'Hardly _____ started speaking when the microphone failed.'", opts: ["had she", "she had", "did she", "she did"], ans: 0, exp: "'Hardly had she started... when...'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🎯❤️", imgLabel: "What I admire most", q: "'_____ I admire most about scientists is their persistence.'", opts: ["What", "Which", "Who", "That"], ans: 0, exp: "Wh-cleft: 'What I admire most... is...'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🌱⚖️", imgLabel: "Be created", q: "'Environmentalists proposed that a new reserve _____ created.'", opts: ["be", "is", "was", "were"], ans: 0, exp: "Subjuntivo pasivo -> 'be created'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🚫🏠", imgLabel: "Did we notice", q: "'Only after checking the data _____ the error.'", opts: ["did we notice", "we noticed", "we did notice", "noticed we"], ans: 0, exp: "'Only after...' al inicio requiere inversión en la cláusula principal: 'did we notice'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🌍💡", imgLabel: "It was in 1859 that", q: "'It was in 1859 _____ Charles Darwin published On the Origin of Species.'", opts: ["that", "which", "who", "where"], ans: 0, exp: "It-cleft enfatizando tiempo -> 'that'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🎓📜", imgLabel: "Remain", q: "'The students demanded that the library _____ open on weekends.'", opts: ["remain", "remains", "remained", "remaining"], ans: 0, exp: "Subjuntivo -> 'remain'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🚫💰", imgLabel: "At no time did", q: "'At no time _____ the company admit responsibility.'", opts: ["did", "was", "had", "were"], ans: 0, exp: "'At no time did the company admit...'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🌟📚", imgLabel: "All I want", q: "'_____ I want is to pass my B2 certification with honors.'", opts: ["All", "What of", "Which", "That"], ans: 0, exp: "Cleft con 'All': 'All I want is...'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🔬✅", imgLabel: "Be labeled", q: "'It is crucial that every sample _____ labeled accurately.'", opts: ["be", "is", "are", "was"], ans: 0, exp: "'be labeled'." },
+    { tema: "Inversion, Clefts & Subjunctive", img: "🌍🤝", imgLabel: "Will we", q: "'Not until nations cooperate _____ solve climate change.'", opts: ["will we", "we will", "we can", "do we will"], ans: 0, exp: "'Not until...' al inicio provoca inversión: 'will we solve'." },
+
+    // --- TEMA 3: ESTRUCTURAS PASIVAS DE REPORTE Y MODALES AVANZADOS B2 (20 preguntas) ---
+    { tema: "Passive Reporting & Modals B2", img: "📰🌍", imgLabel: "It is believed that", q: "Impersonal passive reporting: '_____ believed that the Amazon holds 10% of known species.'", opts: ["It is", "There is", "He is", "They are"], ans: 0, exp: "Estructura impersonal pasiva: 'It is believed/said/thought that...'." },
+    { tema: "Passive Reporting & Modals B2", img: "🏛️🗿", imgLabel: "To have been built", q: "Personal passive reporting: 'The ancient city is said _____ built over 2,000 years ago.'", opts: ["to have been", "to be", "being", "been"], ans: 0, exp: "Cuando la acción reportada ocurrió en el pasado, usamos infinitivo perfecto pasivo: 'to have been built'." },
+    { tema: "Passive Reporting & Modals B2", img: "👩‍🔬💡", imgLabel: "Is thought to be", q: "'She is thought _____ one of the brightest physicists of her generation.'", opts: ["to be", "being", "been", "is"], ans: 0, exp: "Estado presente reportado: 'is thought to be'." },
+    { tema: "Passive Reporting & Modals B2", img: "🚀🌌", imgLabel: "Are expected to make", q: "'Scientists are expected _____ a major announcement next week.'", opts: ["to make", "making", "make", "made"], ans: 0, exp: "Acción futura reportada: 'are expected to make'." },
+    { tema: "Passive Reporting & Modals B2", img: "🆓📝", imgLabel: "Needn't have bought", q: "Unnecessary past action done anyway: 'You _____ bought more milk; we already have three cartons!'", opts: ["needn't have", "didn't need", "mustn't have", "can't have"], ans: 0, exp: "'Needn't have + participio' indica que alguien hizo algo que no era necesario." },
+    { tema: "Passive Reporting & Modals B2", img: "🚫🚌", imgLabel: "Didn't need to", q: "'Yesterday was a holiday, so I _____ wake up early.'", opts: ["didn't need to", "needn't have", "mustn't have", "shouldn't have"], ans: 0, exp: "'Didn't need to' indica que algo no era necesario (y generalmente no se hizo)." },
+    { tema: "Passive Reporting & Modals B2", img: "🏅🏃", imgLabel: "Could have broken", q: "'He was so fast he _____ broken the record, but he slowed down.'", opts: ["could have", "must have", "should", "can have"], ans: 0, exp: "Capacidad pasada no realizada: 'could have broken'." },
+    { tema: "Passive Reporting & Modals B2", img: "🕵️‍♂️🌧️", imgLabel: "Must have been raining", q: "Past continuous deduction: 'The streets are flooded; it _____ heavily all night.'", opts: ["must have been raining", "can't have rained", "should rain", "must rain"], ans: 0, exp: "Deducción continua en pasado: 'must have been raining'." },
+    { tema: "Passive Reporting & Modals B2", img: "📜👑", imgLabel: "To have discovered", q: "'The explorer was rumored _____ discovered a hidden valley.'", opts: ["to have", "having", "has", "had"], ans: 0, exp: "'was rumored to have discovered'." },
+    { tema: "Passive Reporting & Modals B2", img: "📊📈", imgLabel: "It is estimated that", q: "'It _____ estimated that over 8 million tons of plastic enter the oceans yearly.'", opts: ["is", "are", "has", "were"], ans: 0, exp: "'It is estimated that...'." },
+    { tema: "Passive Reporting & Modals B2", img: "🎓✅", imgLabel: "Are known to be", q: "'Hummingbirds are known _____ the only birds that can fly backwards.'", opts: ["to be", "being", "be", "been"], ans: 0, exp: "'are known to be'." },
+    { tema: "Passive Reporting & Modals B2", img: "⚠️🔥", imgLabel: "Might have caused", q: "'Investigators believe a short circuit _____ the fire.'", opts: ["might have caused", "can't cause", "mustn't have caused", "should cause"], ans: 0, exp: "Hipótesis pasada: 'might have caused'." },
+    { tema: "Passive Reporting & Modals B2", img: "🎟️🆓", imgLabel: "Needn't have worried", q: "'The exam was much easier than expected; we _____ worried so much!'", opts: ["needn't have", "mustn't have", "can't have", "won't have"], ans: 0, exp: "'needn't have worried'." },
+    { tema: "Passive Reporting & Modals B2", img: "🏛️🇪🇨", imgLabel: "Is considered to be", q: "'Quito's Historic Center is considered _____ one of the best-preserved in the Americas.'", opts: ["to be", "being", "been", "is"], ans: 0, exp: "'is considered to be'." },
+    { tema: "Passive Reporting & Modals B2", img: "🚫🔑", imgLabel: "Couldn't have taken", q: "'Ana _____ your keys; she left before you arrived.'", opts: ["couldn't have taken", "must have taken", "should have taken", "would take"], ans: 0, exp: "Imposibilidad pasada: 'couldn't have taken'." },
+    { tema: "Passive Reporting & Modals B2", img: "🧬🔬", imgLabel: "To have found", q: "'Researchers are reported _____ found a new species of frog in Ecuador.'", opts: ["to have", "having", "have", "had"], ans: 0, exp: "'are reported to have found'." },
+    { tema: "Passive Reporting & Modals B2", img: "⚖️🗣️", imgLabel: "Ought to have", q: "Moral duty in the past: 'You _____ apologized when you realized your mistake.'", opts: ["ought to have", "ought have", "must to have", "should had"], ans: 0, exp: "'Ought to have + participio' equivale a 'should have + participio'." },
+    { tema: "Passive Reporting & Modals B2", img: "🌧️☔", imgLabel: "Needn't have taken", q: "'It didn't rain at all! I _____ taken my heavy raincoat.'", opts: ["needn't have", "didn't need", "mustn't have", "couldn't"], ans: 0, exp: "'needn't have taken'." },
+    { tema: "Passive Reporting & Modals B2", img: "🌍🌡️", imgLabel: "Is projected to", q: "'Global renewable capacity is projected _____ double by 2030.'", opts: ["to", "for", "at", "in"], ans: 0, exp: "'is projected to double'." },
+    { tema: "Passive Reporting & Modals B2", img: "💡🧠", imgLabel: "Must have worked", q: "'Your thesis is extraordinary! You _____ on it for months.'", opts: ["must have worked", "can't have worked", "needn't have worked", "should work"], ans: 0, exp: "'must have worked'." },
+
+    // --- TEMA 4: CLÁUSULAS DE CONCESIÓN, PHRASAL VERBS DE 3 PALABRAS Y REGISTRO (20 preguntas) ---
+    { tema: "B2 Clauses & Register", img: "🌧️🏃", imgLabel: "Albeit", q: "Formal concession: 'The experiment succeeded, _____ at a higher cost than anticipated.'", opts: ["albeit", "unless", "provided", "whereas"], ans: 0, exp: "'Albeit' significa 'aunque / si bien' en registro académico formal." },
+    { tema: "B2 Clauses & Register", img: "💼🎯", imgLabel: "No matter how", q: "Concessive clause: '_____ difficult the challenge may seem, never give up.'", opts: ["No matter how", "No matter what", "However much of", "Despite of"], ans: 0, exp: "'No matter how + adjetivo' significa 'por más difícil que...'." },
+    { tema: "B2 Clauses & Register", img: "🗣️🌍", imgLabel: "Whatever", q: "'_____ you choose to study, pursue it with passion and integrity.'", opts: ["Whatever", "Whoever", "Whenever", "However"], ans: 0, exp: "'Whatever' significa 'lo que sea que...'." },
+    { tema: "B2 Clauses & Register", img: "📊🔍", imgLabel: "Given that", q: "'_____ renewable technologies are becoming cheaper, adoption is accelerating.'", opts: ["Given that", "Even if", "Unless", "Otherwise"], ans: 0, exp: "'Given that' significa 'dado que / puesto que'." },
+    { tema: "B2 Clauses & Register", img: "🧪💡", imgLabel: "Come up with", q: "Three-word phrasal verb meaning 'to invent or think of an idea/solution':", opts: ["Come up with", "Put up with", "Run out of", "Look down on"], ans: 0, exp: "'Come up with' significa idear o proponer una solución." },
+    { tema: "B2 Clauses & Register", img: "😤🔊", imgLabel: "Put up with", q: "Three-word phrasal verb meaning 'to tolerate something unpleasant':", opts: ["Put up with", "Come up with", "Get away with", "Catch up with"], ans: 0, exp: "'Put up with' significa tolerar o aguantar." },
+    { tema: "B2 Clauses & Register", img: "📉🔧", imgLabel: "Cut down on", q: "Three-word phrasal verb meaning 'to reduce consumption of something':", opts: ["Cut down on", "Look forward to", "Make up for", "Stand up for"], ans: 0, exp: "'Cut down on' significa reducir el consumo de algo." },
+    { tema: "B2 Clauses & Register", img: "✊⚖️", imgLabel: "Stand up for", q: "Three-word phrasal verb meaning 'to defend or support a principle/person':", opts: ["Stand up for", "Look down on", "Run away from", "Drop out of"], ans: 0, exp: "'Stand up for' significa defender una causa o derecho." },
+    { tema: "B2 Clauses & Register", img: "🎓📅", imgLabel: "Look forward to hearing", q: "'We look forward to _____ from the admissions committee soon.'", opts: ["hearing", "hear", "heard", "be heard"], ans: 0, exp: "En 'look forward to', 'to' es preposición, por lo que exige gerundio ('hearing')." },
+    { tema: "B2 Clauses & Register", img: "📝🔄", imgLabel: "Make up for", q: "Three-word phrasal verb meaning 'to compensate for something':", opts: ["Make up for", "Put up with", "Come down with", "Get rid of"], ans: 0, exp: "'Make up for' significa compensar." },
+    { tema: "B2 Clauses & Register", img: "⚖️📜", imgLabel: "Provided that", q: "'You will receive the grant _____ you submit a quarterly progress report.'", opts: ["provided that", "even though", "whereas", "nevertheless"], ans: 0, exp: "'Provided that' significa 'siempre y cuando / a condición de que'." },
+    { tema: "B2 Clauses & Register", img: "🧠📚", imgLabel: "As far as", q: "'_____ environmental protection is concerned, education plays a vital role.'", opts: ["As far as", "As long as", "As soon as", "As well as"], ans: 0, exp: "'As far as X is concerned' significa 'en lo que respecta a X'." },
+    { tema: "B2 Clauses & Register", img: "🏃‍♂️💨", imgLabel: "Catch up with", q: "'After missing two classes, Ana studied hard to _____ her classmates.'", opts: ["catch up with", "put up with", "look down on", "run out of"], ans: 0, exp: "'Catch up with' significa ponerse al día con alguien." },
+    { tema: "B2 Clauses & Register", img: "🤒🌡️", imgLabel: "Came down with", q: "'He couldn't attend the debate because he _____ the flu.'", opts: ["came down with", "came up with", "put up with", "cut down on"], ans: 0, exp: "'Come down with' significa enfermarse de algo." },
+    { tema: "B2 Clauses & Register", img: "🚫🗑️", imgLabel: "Get rid of", q: "Phrasal verb meaning 'to eliminate or discard something unwanted':", opts: ["Get rid of", "Take care of", "Make fun of", "Run out of"], ans: 0, exp: "'Get rid of' significa deshacerse de." },
+    { tema: "B2 Clauses & Register", img: "🎯📈", imgLabel: "So compelling that", q: "'The evidence was _____ compelling that the board approved the project immediately.'", opts: ["so", "such", "too", "enough"], ans: 0, exp: "'So + adjetivo + that...' ('so compelling that...')." },
+    { tema: "B2 Clauses & Register", img: "🌟📚", imgLabel: "Such an inspiring lecture", q: "'It was _____ an inspiring lecture that everyone applauded for minutes.'", opts: ["such", "so", "very", "too"], ans: 0, exp: "'Such + a/an + adjetivo + sustantivo + that...'." },
+    { tema: "B2 Clauses & Register", img: "🤝🌐", imgLabel: "In light of", q: "'_____ recent scientific findings, policies are being updated.'", opts: ["In light of", "In spite of", "Instead of", "By means of"], ans: 0, exp: "'In light of' significa 'a la luz de / considerando'." },
+    { tema: "B2 Clauses & Register", img: "🧠✅", imgLabel: "Used to working", q: "Being accustomed to something: 'University students are used to _____ independently.'", opts: ["working", "work", "worked", "be work"], ans: 0, exp: "'Be used to + gerundio (-ing)' significa 'estar acostumbrado a'." },
+    { tema: "B2 Clauses & Register", img: "🎓🏆", imgLabel: "With a view to", q: "'She volunteered at the clinic _____ gaining medical experience.'", opts: ["with a view to", "in order to", "so as to", "for to"], ans: 0, exp: "'With a view to + gerundio (-ing)' es una expresión formal de propósito." }
+  ]
+};
+
+// =========================================================================
+// FUSIÓN AUTOMÁTICA CON EL BANCO BASE (100 PREGUNTAS POR GRADO)
+// =========================================================================
+if (typeof BANCO_PREGUNTAS !== "undefined") {
+  Object.keys(BANCO_PREGUNTAS_EXTRA).forEach((grado) => {
+    if (Array.isArray(BANCO_PREGUNTAS[grado])) {
+      BANCO_PREGUNTAS[grado].push(...BANCO_PREGUNTAS_EXTRA[grado]);
+    }
+  });
+}
