@@ -112,6 +112,34 @@ const ejerciciosCurricularesExtra = {
         "Please"
       ],
       "explicacion": "'Thank you' significa gracias."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Colors • Colores",
+      "pregunta": "Choose the color: ROJO (Repaso)",
+      "traduccion": "Elige el color: ROJO",
+      "respuesta": "Red",
+      "opciones": [
+        "Red",
+        "Blue",
+        "Yellow",
+        "Green"
+      ],
+      "explicacion": "'Red' significa rojo en inglés."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Colors • Colores",
+      "pregunta": "Choose the color: AZUL (Repaso)",
+      "traduccion": "Elige el color: AZUL",
+      "respuesta": "Blue",
+      "opciones": [
+        "Blue",
+        "Red",
+        "Orange",
+        "Black"
+      ],
+      "explicacion": "'Blue' significa azul en inglés."
     }
   ],
   "2.º Grado": [
