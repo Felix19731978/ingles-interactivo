@@ -1,20 +1,20 @@
 const gradosEscuela = [
-    { id: "1.º Grado", nombre: "1.º Grado (Pre-A1)", sub: "Colors, numbers 1-10, greetings & animals", icono: "🧸", color: "#f59e0b" },
-    { id: "2.º Grado", nombre: "2.º Grado (Pre-A1)", sub: "Family, classroom objects, body & feelings", icono: "🚀", color: "#10b981" },
-    { id: "3.º Grado", nombre: "3.º Grado (A1.1)", sub: "Verb To Be, days, food & basic actions", icono: "🧩", color: "#3b82f6" },
-    { id: "4.º Grado", nombre: "4.º Grado (A1.1)", sub: "Can/Can't, clothes, weather & prepositions", icono: "📐", color: "#8b5cf6" },
-    { id: "5.º Grado", nombre: "5.º Grado (A1.2)", sub: "Present Simple, daily routines & telling time", icono: "🧭", color: "#ec4899" },
-    { id: "6.º Grado", nombre: "6.º Grado (A1.2)", sub: "Present Continuous, comparatives & places", icono: "📊", color: "#06b6d4" },
-    { id: "7.º Grado", nombre: "7.º Grado (A1+)", sub: "Past Simple (was/were, regular verbs) & plans", icono: "🎯", color: "#f97316" }
+    { id: "1.º Grado", nombre: "1.º Grado (Pre-A1)", subEn: "Colors, numbers 1-10, greetings & animals", subEs: "Colores, números del 1 al 10, saludos y animales", icono: "🧸", color: "#10b981" },
+    { id: "2.º Grado", nombre: "2.º Grado (Pre-A1)", subEn: "Family, classroom objects, body & feelings", subEs: "Familia, objetos del aula, cuerpo y emociones", icono: "🚀", color: "#059669" },
+    { id: "3.º Grado", nombre: "3.º Grado (A1.1)", subEn: "Verb To Be, days, food & basic actions", subEs: "Verbo To Be, días, alimentos y acciones básicas", icono: "🧩", color: "#14b8a6" },
+    { id: "4.º Grado", nombre: "4.º Grado (A1.1)", subEn: "Can/Can't, clothes, weather & prepositions", subEs: "Habilidades (Can), ropa, clima y preposiciones", icono: "📐", color: "#0d9488" },
+    { id: "5.º Grado", nombre: "5.º Grado (A1.2)", subEn: "Present Simple, daily routines & telling time", subEs: "Presente Simple, rutinas diarias y la hora", icono: "🧭", color: "#16a34a" },
+    { id: "6.º Grado", nombre: "6.º Grado (A1.2)", subEn: "Present Continuous, comparatives & places", subEs: "Presente Continuo, comparativos y lugares", icono: "📊", color: "#15803d" },
+    { id: "7.º Grado", nombre: "7.º Grado (A1+)", subEn: "Past Simple (was/were, regular verbs) & plans", subEs: "Pasado Simple (was/were, verbos regulares) y planes", icono: "🎯", color: "#047857" }
 ];
 
 const gradosColegio = [
-    { id: "8.º Grado", nombre: "8.º Grado (A2.1)", sub: "Past Simple irregular, frequency & countables", icono: "🔢", color: "#2563eb" },
-    { id: "9.º Grado", nombre: "9.º Grado (A2.1)", sub: "Future (Going to / Will), modals & superlatives", icono: "🧮", color: "#7c3aed" },
-    { id: "10.º Grado", nombre: "10.º Grado (A2.2)", sub: "Present Perfect, Past Continuous & First Conditional", icono: "📈", color: "#db2777" },
-    { id: "1.º Bachillerato", nombre: "1.º Bachillerato (B1.1)", sub: "Second Conditional, Passive Voice & Relative Clauses", icono: "⚡", color: "#059669" },
-    { id: "2.º Bachillerato", nombre: "2.º Bachillerato (B1.1)", sub: "Reported Speech, Used to & Phrasal Verbs", icono: "🌐", color: "#d97706" },
-    { id: "3.º Bachillerato", nombre: "3.º Bachillerato (B1.2)", sub: "Third Conditional, Academic Writing & Job Interview", icono: "🎓", color: "#4f46e5" }
+    { id: "8.º Grado", nombre: "8.º Grado (A2.1)", subEn: "Past Simple irregular, frequency & countables", subEs: "Pasado irregular, frecuencia y contables/incontables", icono: "🔢", color: "#059669" },
+    { id: "9.º Grado", nombre: "9.º Grado (A2.1)", subEn: "Present Perfect, First Conditional & For/Since", subEs: "Presente Perfecto, Primer Condicional y For/Since", icono: "🧮", color: "#0d9488" },
+    { id: "10.º Grado", nombre: "10.º Grado (A2.2)", subEn: "Used to, Second Conditional & Passive Voice", subEs: "Hábitos pasados (Used to), Segundo Condicional y Voz Pasiva", icono: "📈", color: "#10b981" },
+    { id: "1.º Bachillerato", nombre: "1.º Bachillerato (B1.1)", subEn: "Past Perfect, Reported Speech & Relative Clauses", subEs: "Pasado Perfecto, Estilo Indirecto y Cláusulas Relativas", icono: "⚡", color: "#047857" },
+    { id: "2.º Bachillerato", nombre: "2.º Bachillerato (B1.1)", subEn: "Third Conditional, Wishes & Phrasal Verbs", subEs: "Tercer Condicional, Deseos y Verbos Frasales", icono: "🌐", color: "#15803d" },
+    { id: "3.º Bachillerato", nombre: "3.º Bachillerato (B1.2)", subEn: "Future Perfect, Academic English & Job Interview", subEs: "Futuro Perfecto, Inglés Académico y Entrevista Laboral", icono: "🎓", color: "#065f46" }
 ];
 
 let estado = {
@@ -30,8 +30,31 @@ let estado = {
 document.addEventListener("DOMContentLoaded", () => {
     renderizarTarjetasGrados();
     configurarEventos();
+    configurarPanelReglas();
     registrarServiceWorker();
 });
+
+function configurarPanelReglas() {
+    const btnToggle = document.getElementById("btnToggleReglas");
+    const panel = document.getElementById("panelContenidoReglas");
+    const flecha = document.getElementById("flechaReglas");
+
+    btnToggle.addEventListener("click", () => {
+        const oculto = panel.classList.toggle("oculto");
+        btnToggle.setAttribute("aria-expanded", String(!oculto));
+        flecha.textContent = oculto ? "▶" : "▼";
+    });
+
+    document.querySelectorAll(".regla-titulo").forEach(btn => {
+        btn.addEventListener("click", () => {
+            const detalle = btn.nextElementSibling;
+            const span = btn.querySelector("span");
+            const abierto = !detalle.classList.contains("oculto");
+            detalle.classList.toggle("oculto");
+            span.textContent = abierto ? "+" : "−";
+        });
+    });
+}
 
 function renderizarTarjetasGrados() {
     const gridEscuela = document.getElementById("gridEscuela");
@@ -56,8 +79,9 @@ function crearHTMLTarjeta(grado, nivel) {
             <div class="grado-icon" style="background: ${grado.color}18; color: ${grado.color}">${grado.icono}</div>
             <div class="grado-body">
                 <h3>${grado.nombre}</h3>
-                <p>${grado.sub}</p>
-                <span class="grado-count">${totalDisp} actividades interactivas</span>
+                <p class="sub-en">${grado.subEn}</p>
+                <p class="sub-es">🇪🇸 ${grado.subEs}</p>
+                <span class="grado-count">${totalDisp} actividades con traducción</span>
             </div>
         </article>
     `;
@@ -77,36 +101,23 @@ function configurarEventos() {
         });
     });
 
-    document.getElementById("btnComprobar").addEventListener("click", verificarRespuestaInput);
-    document.getElementById("inputRespuesta").addEventListener("keydown", (e) => {
-        if (e.key === "Enter") {
-            if (!estado.respondido) verificarRespuestaInput();
-            else avanzarSiguiente();
-        }
-    });
-
     document.getElementById("btnSiguiente").addEventListener("click", avanzarSiguiente);
 
-    // Síntesis de voz en inglés (Text-to-Speech)
+    // Síntesis de voz en inglés
     document.getElementById("btnEscucharPregunta").addEventListener("click", () => {
         const ej = estado.listaSesion[estado.indiceActual];
         if (!ej) return;
-        const textoLimpio = (ej.audioTexto || ej.pregunta).replace(/___+/g, "blank");
+        const textoLimpio = (ej.pregunta || "").replace(/___+/g, "blank");
         hablarEnIngles(textoLimpio);
     });
 
     document.getElementById("btnEscucharModelo").addEventListener("click", () => {
         const ej = estado.listaSesion[estado.indiceActual];
         if (!ej) return;
-        hablarEnIngles(ej.respuestaModelo || ej.respuesta);
+        hablarEnIngles(ej.respuesta);
     });
 
     document.getElementById("btnGrabarVoz").addEventListener("click", iniciarReconocimientoVoz);
-
-    document.getElementById("btnValidarOral").addEventListener("click", () => {
-        if (estado.respondido) return;
-        procesarResultado(true);
-    });
 
     // Modal QR
     const modalQR = document.getElementById("modalQR");
@@ -161,10 +172,9 @@ function hablarEnIngles(texto) {
 function iniciarReconocimientoVoz() {
     const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
     const estadoVoz = document.getElementById("estadoVoz");
-    const ej = estado.listaSesion[estado.indiceActual];
 
     if (!SpeechRecognition) {
-        estadoVoz.textContent = "⚠️ Tu navegador no soporta micrófono directo. Lee la frase en voz alta y pulsa 'Práctica oral completada'.";
+        estadoVoz.textContent = "⚠️ Tu navegador no soporta micrófono directo. Usa el botón 'Escuchar pronunciación correcta' y repítelo en voz alta.";
         return;
     }
 
@@ -173,19 +183,16 @@ function iniciarReconocimientoVoz() {
     recognition.interimResults = false;
     recognition.maxAlternatives = 1;
 
-    estadoVoz.textContent = "🎧 Escuchando... Habla ahora en inglés.";
+    estadoVoz.textContent = "🎧 Escuchando... Pronuncia la respuesta seleccionada en inglés.";
     recognition.start();
 
     recognition.onresult = (event) => {
         const dicho = event.results[0][0].transcript;
-        estadoVoz.innerHTML = `🗣️ Detectado: <strong>"${dicho}"</strong>`;
-        if (!estado.respondido) {
-            procesarResultado(true, `¡Excelente pronunciación! Dijiste: "${dicho}".`);
-        }
+        estadoVoz.innerHTML = `🗣️ Detectado: <strong>"${dicho}"</strong> — ¡Excelente práctica oral!`;
     };
 
     recognition.onerror = () => {
-        estadoVoz.textContent = "No se pudo captar audio. Puedes intentarlo de nuevo o pulsar 'Práctica oral completada'.";
+        estadoVoz.textContent = "No se pudo captar audio. Pulsa 'Escuchar pronunciación correcta' para repasar.";
     };
 }
 
@@ -215,7 +222,6 @@ function iniciarSesionPractica() {
         ? [...baseDatosEjercicios[estado.gradoActual]]
         : [];
 
-    // Garantizar mezcla equilibrada de tipos (opción múltiple, completar y oral)
     const mezclados = mezclarArray(banco);
     const total = Math.min(estado.cantidadEjercicios, mezclados.length);
 
@@ -245,116 +251,65 @@ function mostrarEjercicioActual() {
 
     document.getElementById("temaEjercicio").textContent = ej.tema || "English Practice";
     document.getElementById("textoPregunta").textContent = ej.pregunta;
-    document.getElementById("subtituloGuia").textContent = ej.guia || "";
+    document.getElementById("traduccionPregunta").textContent = `🇪🇸 ${ej.traduccion || "Selecciona la opción correcta en inglés."}`;
 
     const cajaFeedback = document.getElementById("cajaFeedback");
     cajaFeedback.classList.add("oculto");
     cajaFeedback.classList.remove("correcto", "incorrecto");
 
     const contOpciones = document.getElementById("contenedorOpciones");
-    const contInput = document.getElementById("contenedorInput");
-    const contOral = document.getElementById("contenedorOral");
+    const contOralExtra = document.getElementById("contenedorOralExtra");
     const badgeTipo = document.getElementById("tipoEjercicioBadge");
 
-    contOpciones.classList.add("oculto");
-    contInput.classList.add("oculto");
-    contOral.classList.add("oculto");
-
-    const modalidad = ej.modalidad || (Array.isArray(ej.opciones) ? "opcion_multiple" : "completar");
-
-    if (modalidad === "opcion_multiple" && Array.isArray(ej.opciones)) {
-        badgeTipo.textContent = "🔘 Opción Múltiple";
-        contOpciones.classList.remove("oculto");
-        renderizarOpcionesMultiples(ej, contOpciones);
-    } else if (modalidad === "oral") {
-        badgeTipo.textContent = "🎙️ Entrevista / Diagnóstico Oral";
-        contOral.classList.remove("oculto");
-        document.getElementById("modeloOralTexto").textContent = `Ejemplo de respuesta: "${ej.respuestaModelo || ej.respuesta}"`;
-        document.getElementById("estadoVoz").textContent = "Escucha la pregunta, responde en voz alta usando el micrófono o valida tu práctica.";
+    const tipo = ej.modalidad || "seleccion";
+    if (tipo === "oral") {
+        badgeTipo.textContent = "🎙️ Entrevista / Diagnóstico (Selección + Audio)";
+        contOralExtra.classList.remove("oculto");
+    } else if (tipo === "completar") {
+        badgeTipo.textContent = "🧩 Completar Espacios (Selección)";
+        contOralExtra.classList.add("oculto");
     } else {
-        badgeTipo.textContent = "✍️ Completar Espacios";
-        contInput.classList.remove("oculto");
-        const input = document.getElementById("inputRespuesta");
-        input.value = "";
-        input.disabled = false;
-        document.getElementById("btnComprobar").disabled = false;
-        setTimeout(() => input.focus(), 50);
+        badgeTipo.textContent = "🔘 Opción Múltiple";
+        contOralExtra.classList.add("oculto");
     }
+
+    renderizarOpcionesSeleccion(ej, contOpciones);
 }
 
-function renderizarOpcionesMultiples(ej, contenedor) {
+function renderizarOpcionesSeleccion(ej, contenedor) {
     const lista = mezclarArray([...ej.opciones]);
-    contenedor.innerHTML = lista.map(op =>
-        `<button type="button" class="btn-opcion" data-valor="${op}">${op}</button>`
-    ).join("");
+    contenedor.innerHTML = lista.map(op => {
+        const textoEn = typeof op === "object" ? op.en : op;
+        const textoEs = typeof op === "object" && op.es ? `<span class="op-es">🇪🇸 ${op.es}</span>` : "";
+        return `
+            <button type="button" class="btn-opcion" data-valor="${textoEn}">
+                <span class="op-en">${textoEn}</span>
+                ${textoEs}
+            </button>
+        `;
+    }).join("");
 
     contenedor.querySelectorAll(".btn-opcion").forEach(btn => {
         btn.addEventListener("click", () => {
             if (estado.respondido) return;
             contenedor.querySelectorAll(".btn-opcion").forEach(b => b.disabled = true);
             const val = btn.dataset.valor;
-            const esCorrecta = normalizarIngles(val) === normalizarIngles(ej.respuesta);
+            const esCorrecta = val.trim().toLowerCase() === ej.respuesta.trim().toLowerCase();
             btn.classList.add(esCorrecta ? "opcion-correcta" : "opcion-incorrecta");
             if (!esCorrecta) {
                 contenedor.querySelectorAll(".btn-opcion").forEach(b => {
-                    if (normalizarIngles(b.dataset.valor) === normalizarIngles(ej.respuesta)) {
+                    if (b.dataset.valor.trim().toLowerCase() === ej.respuesta.trim().toLowerCase()) {
                         b.classList.add("opcion-correcta");
                     }
                 });
             }
+            hablarEnIngles(ej.respuesta);
             procesarResultado(esCorrecta);
         });
     });
 }
 
-function normalizarIngles(texto) {
-    return String(texto)
-        .trim()
-        .toLowerCase()
-        .replace(/[’']/g, "'")
-        .replace(/don't/g, "do not")
-        .replace(/doesn't/g, "does not")
-        .replace(/didn't/g, "did not")
-        .replace(/isn't/g, "is not")
-        .replace(/aren't/g, "are not")
-        .replace(/wasn't/g, "was not")
-        .replace(/weren't/g, "were not")
-        .replace(/haven't/g, "have not")
-        .replace(/hasn't/g, "has not")
-        .replace(/won't/g, "will not")
-        .replace(/can't/g, "cannot")
-        .replace(/i'm/g, "i am")
-        .replace(/you're/g, "you are")
-        .replace(/he's/g, "he is")
-        .replace(/she's/g, "she is")
-        .replace(/it's/g, "it is")
-        .replace(/we're/g, "we are")
-        .replace(/they're/g, "they are")
-        .replace(/[.?!,]/g, "")
-        .replace(/\s+/g, " ");
-}
-
-function verificarRespuestaInput() {
-    if (estado.respondido) return;
-    const input = document.getElementById("inputRespuesta");
-    const valorUsuario = input.value;
-    if (!valorUsuario.trim()) {
-        input.focus();
-        return;
-    }
-
-    const ej = estado.listaSesion[estado.indiceActual];
-    const normUsuario = normalizarIngles(valorUsuario);
-    const respuestasValidas = [ej.respuesta, ...(ej.alternativas || [])].map(normalizarIngles);
-
-    const esCorrecta = respuestasValidas.includes(normUsuario);
-
-    input.disabled = true;
-    document.getElementById("btnComprobar").disabled = true;
-    procesarResultado(esCorrecta);
-}
-
-function procesarResultado(esCorrecta, mensajeExtra = "") {
+function procesarResultado(esCorrecta) {
     estado.respondido = true;
     const ej = estado.listaSesion[estado.indiceActual];
 
@@ -369,13 +324,14 @@ function procesarResultado(esCorrecta, mensajeExtra = "") {
 
     document.getElementById("feedbackIcono").textContent = esCorrecta ? "🎉" : "💡";
     document.getElementById("feedbackTitulo").textContent = esCorrecta
-        ? "¡Great job! Respuesta correcta"
-        : `Respuesta correcta: ${ej.respuesta}`;
+        ? `¡Excelente! Respuesta correcta: "${ej.respuesta}"`
+        : `La respuesta correcta es: "${ej.respuesta}"`;
 
-    const explicacionBase = ej.explicacion || "";
-    document.getElementById("feedbackExplicacion").textContent = mensajeExtra
-        ? `${mensajeExtra} ${explicacionBase}`
-        : explicacionBase;
+    document.getElementById("feedbackTraduccionResp").textContent = ej.traduccionRespuesta
+        ? `🇪🇸 Traducción: ${ej.traduccionRespuesta}`
+        : `🇪🇸 En español: ${ej.traduccion || ""}`;
+
+    document.getElementById("feedbackExplicacion").innerHTML = `<strong>📘 Explicación detallada:</strong> ${ej.explicacion}`;
 
     const btnSig = document.getElementById("btnSiguiente");
     btnSig.textContent = (estado.indiceActual + 1 >= estado.listaSesion.length)
@@ -411,13 +367,13 @@ function mostrarResumenFinal() {
     let mensaje = "";
     let icono = "🏆";
     if (porcentaje >= 90) {
-        mensaje = "Outstanding! Dominas los contenidos de este nivel con excelencia.";
+        mensaje = "¡Sobresaliente! Dominas los contenidos y traducciones de este grado con excelencia.";
         icono = "🏆";
     } else if (porcentaje >= 70) {
-        mensaje = "Great progress! Tienes muy buenas bases en inglés, sigue practicando.";
+        mensaje = "¡Muy buen avance! Tienes sólidas bases en inglés, sigue repasando las explicaciones.";
         icono = "🌟";
     } else {
-        mensaje = "Keep practicing! Repasa las explicaciones y escucha la pronunciación para mejorar.";
+        mensaje = "¡Sigue practicando! Revisa las Reglas de Oro en el panel izquierdo y vuelve a intentarlo.";
         icono = "💪";
     }
 

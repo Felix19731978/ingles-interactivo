@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>English Interactive | Plataforma Educativa de Inglés</title>
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#312e81">
+    <meta name="theme-color" content="#065f46">
     <link rel="apple-touch-icon" href="icon-192.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,12 +21,12 @@
                     <rect width="64" height="64" rx="16" fill="url(#logoGrad)"/>
                     <path d="M16 20H32V44H16V20Z" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/>
                     <path d="M21 27H27M21 33H27M21 39H25" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-                    <circle cx="43" cy="27" r="7" stroke="#38bdf8" stroke-width="3.5"/>
+                    <circle cx="43" cy="27" r="7" stroke="#a7f3d0" stroke-width="3.5"/>
                     <path d="M36 44C36 39.5 39.1 37 43 37C46.9 37 50 39.5 50 44" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
                     <defs>
                         <linearGradient id="logoGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#2563eb"/>
-                            <stop offset="1" stop-color="#7c3aed"/>
+                            <stop stop-color="#10b981"/>
+                            <stop offset="1" stop-color="#047857"/>
                         </linearGradient>
                     </defs>
                 </svg>
@@ -61,137 +61,205 @@
         </div>
     </div>
 
-    <main class="container">
-        
-        <section id="vistaInicio" class="vista-activa">
-            <div class="hero-banner">
-                <h2>Learn, practice, and speak English with confidence!</h2>
-                <p>Selecciona tu aula virtual para practicar vocabulario, gramática, completar espacios y preguntas orales de entrevista/diagnóstico con audio integrado.</p>
-                
-                <div class="info-stats">
-                    <div class="stat-pill"><span class="stat-icon">🏫</span> 13 Grados (1.º EGB – 3.º BGU)</div>
-                    <div class="stat-pill"><span class="stat-icon">🎯</span> 780 Actividades Variadas</div>
-                    <div class="stat-pill"><span class="stat-icon">🎙️</span> Opción Múltiple, Completar y Oral</div>
-                </div>
-            </div>
+    <!-- Layout Principal con Barra Lateral Izquierda ("Reglas de Oro del Inglés") -->
+    <div class="app-layout">
+        <aside class="sidebar-reglas" aria-label="Reglas de Oro del Inglés">
+            <div class="reglas-card">
+                <button type="button" id="btnToggleReglas" class="btn-reglas-interactivo" aria-expanded="true">
+                    <span class="reglas-btn-left">
+                        <span class="reglas-icono">🌟</span>
+                        <span>
+                            <strong>Reglas de Oro del Inglés</strong>
+                            <small>Guía rápida interactiva</small>
+                        </span>
+                    </span>
+                    <span id="flechaReglas" class="reglas-flecha">▼</span>
+                </button>
 
-            <div class="nivel-seccion">
-                <div class="nivel-header">
-                    <span class="nivel-tag escuela">Educación General Básica (Escuela • Pre-A1 a A1)</span>
-                    <p class="nivel-sub">De 1.º a 7.º Grado • Vocabulario esencial, saludos, presente simple, rutinas y comprensión básica</p>
-                </div>
-                <div class="grados-grid" id="gridEscuela"></div>
-            </div>
-
-            <div class="nivel-seccion">
-                <div class="nivel-header">
-                    <span class="nivel-tag colegio">Básica Superior y Bachillerato (Colegio • A1+ a B1)</span>
-                    <p class="nivel-sub">De 8.º a 3.º Bachillerato • Tiempos verbales, condicionales, voz pasiva, phrasal verbs y entrevista oral</p>
-                </div>
-                <div class="grados-grid" id="gridColegio"></div>
-            </div>
-        </section>
-
-        <section id="vistaPractica" class="vista-oculta">
-            
-            <div class="practica-topbar">
-                <div class="grado-info">
-                    <span id="badgeNivel" class="mini-badge">Nivel</span>
-                    <h2 id="tituloGradoActual">Grado Seleccionado</h2>
-                </div>
-                
-                <div class="modos-practica">
-                    <span class="modo-label">Modo de práctica:</span>
-                    <button class="btn-modo activo" data-cantidad="10">Rápida (10)</button>
-                    <button class="btn-modo" data-cantidad="25">Intermedia (25)</button>
-                    <button class="btn-modo" data-cantidad="60">Completa (60)</button>
-                </div>
-            </div>
-
-            <div class="progreso-container">
-                <div class="progreso-stats">
-                    <span>Actividad <strong id="numActual">1</strong> de <strong id="numTotal">10</strong></span>
-                    <span class="puntuacion-pill">🏆 Aciertos: <strong id="puntosActuales">0</strong></span>
-                </div>
-                <div class="barra-fondo">
-                    <div id="barraProgreso" class="barra-relleno"></div>
-                </div>
-            </div>
-
-            <div id="tarjetaEjercicio" class="ejercicio-card">
-                <div class="card-top-meta" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-                    <div>
-                        <span class="tema-tag" id="temaEjercicio">Topic</span>
-                        <span class="tema-tag" id="tipoEjercicioBadge" style="background:#ede9fe; color:#5b21b6; margin-left:6px;">Opción Múltiple</span>
-                    </div>
-                    <button type="button" id="btnEscucharPregunta" class="btn-qr" style="padding:6px 12px; font-size:0.85rem;" title="Escuchar pronunciación en inglés">🔊 Escuchar en Inglés</button>
-                </div>
-                
-                <div class="enunciado-box">
-                    <p id="textoPregunta" class="pregunta-texto">Loading question...</p>
-                    <p id="subtituloGuia" style="margin-top:8px; font-size:0.92rem; color:#64748b;"></p>
-                </div>
-
-                <div class="respuesta-zona">
-                    <!-- Modo 1: Opción múltiple -->
-                    <div id="contenedorOpciones" class="opciones-grid oculto"></div>
-
-                    <!-- Modo 2: Completar espacios / Escritura -->
-                    <div id="contenedorInput" class="input-group oculto">
-                        <input type="text" id="inputRespuesta" placeholder="Type your answer in English..." autocomplete="off">
-                        <button id="btnComprobar" class="btn-primary">Check ✓</button>
-                    </div>
-
-                    <!-- Modo 3: Pregunta Oral de Entrevista / Diagnóstico -->
-                    <div id="contenedorOral" class="oculto" style="background:#f8fafc; border:2px dashed #cbd5e1; border-radius:14px; padding:18px; text-align:center;">
-                        <p id="modeloOralTexto" style="font-weight:600; color:#1e293b; margin-bottom:12px; font-size:1.05rem;"></p>
-                        <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-bottom:12px;">
-                            <button type="button" id="btnEscucharModelo" class="btn-secondary" style="padding:10px 16px;">🔊 Escuchar respuesta modelo</button>
-                            <button type="button" id="btnGrabarVoz" class="btn-primary" style="padding:10px 16px; background:#dc2626;">🎙️ Responder hablando</button>
+                <div id="panelContenidoReglas" class="reglas-contenido">
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo" data-regla="0">1. Estructura básica: S + V + C <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            En inglés casi siempre se ordena: <strong>Sujeto + Verbo + Complemento</strong>.<br>
+                            <em>Ej: She studies English.</em> (Ella estudia inglés). Nunca omitas el sujeto (<em>It is raining</em>, no <em>Is raining</em>).
                         </div>
-                        <p id="estadoVoz" style="font-size:0.9rem; color:#475569; margin-bottom:10px;">Pulsa el micrófono para practicar tu pronunciación o marca cuando la hayas practicado en voz alta.</p>
-                        <button type="button" id="btnValidarOral" class="btn-primary" style="background:#059669;">✅ Práctica oral completada</button>
                     </div>
-                </div>
 
-                <div id="cajaFeedback" class="feedback-box oculto">
-                    <div class="feedback-header">
-                        <span id="feedbackIcono" class="fb-icon"></span>
-                        <h4 id="feedbackTitulo"></h4>
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo" data-regla="1">2. Tercera persona (+s / +es) <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            En Presente Simple, con <strong>He, She, It</strong> agrega <strong>-s</strong> o <strong>-es</strong> al verbo afirmativo.<br>
+                            <em>Ej: He works / She watches TV.</em>
+                        </div>
                     </div>
-                    <p id="feedbackExplicacion"></p>
-                    <button id="btnSiguiente" class="btn-siguiente">Siguiente Actividad →</button>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo" data-regla="2">3. Adjetivos antes del sustantivo <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            El adjetivo va <strong>antes</strong> del sustantivo y <strong>no tiene plural</strong>.<br>
+                            <em>Ej: Red cars</em> (Carros rojos), nunca <em>cars reds</em>.
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo" data-regla="3">4. Auxiliares Do / Does / Did <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            Para preguntar o negar sin verbo <em>To Be</em>, usa <strong>Do/Does</strong> (presente) o <strong>Did</strong> (pasado), y el verbo principal vuelve a su forma base.<br>
+                            <em>Ej: Did you go?</em> (¿Fuiste?).
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo" data-regla="4">5. Artículos A vs. An <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            Usa <strong>a</strong> antes de sonido consonante (<em>a book</em>) y <strong>an</strong> antes de sonido vocal (<em>an apple, an hour</em>).
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo" data-regla="5">6. Pronombre "I" siempre en mayúscula <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            La palabra <strong>I</strong> (yo) siempre se escribe con mayúscula sin importar su lugar en la oración.<br>
+                            <em>Ej: My friend and I play soccer.</em>
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo" data-regla="6">7. Preposiciones In / On / At <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            <strong>In:</strong> meses, años, países (<em>in May</em>).<br>
+                            <strong>On:</strong> días y fechas (<em>on Monday</em>).<br>
+                            <strong>At:</strong> horas exactas (<em>at 7:00 AM</em>).
+                        </div>
+                    </div>
                 </div>
             </div>
+        </aside>
 
-            <div id="tarjetaResumen" class="resumen-card oculto">
-                <div class="trofeo-animado" id="iconoTrofeo">🏆</div>
-                <h2>Session Completed!</h2>
-                <p id="mensajeFinal" class="resumen-mensaje"></p>
+        <main class="container">
+            
+            <section id="vistaInicio" class="vista-activa">
+                <div class="hero-banner">
+                    <h2>Learn, practice, and speak English with confidence!</h2>
+                    <p class="hero-es">¡Aprende, practica y habla inglés con confianza!</p>
+                    <p>Selecciona tu aula virtual con traducción al español, opciones de selección interactiva y explicación detallada en cada respuesta.</p>
+                    
+                    <div class="info-stats">
+                        <div class="stat-pill"><span class="stat-icon">🏫</span> 13 Grados (1.º EGB – 3.º BGU)</div>
+                        <div class="stat-pill"><span class="stat-icon">🇪🇸</span> Con Traducción al Español</div>
+                        <div class="stat-pill"><span class="stat-icon">✅</span> Selección + Explicación Detallada</div>
+                    </div>
+                </div>
+
+                <div class="nivel-seccion">
+                    <div class="nivel-header">
+                        <span class="nivel-tag escuela">Educación General Básica (Escuela • Pre-A1 a A1)</span>
+                        <p class="nivel-sub">De 1.º a 7.º Grado • Vocabulario esencial, saludos, presente simple, rutinas y comprensión básica con traducción</p>
+                    </div>
+                    <div class="grados-grid" id="gridEscuela"></div>
+                </div>
+
+                <div class="nivel-seccion">
+                    <div class="nivel-header">
+                        <span class="nivel-tag colegio">Básica Superior y Bachillerato (Colegio • A1+ a B1)</span>
+                        <p class="nivel-sub">De 8.º a 3.º Bachillerato • Tiempos verbales, condicionales, voz pasiva, phrasal verbs y entrevista oral</p>
+                    </div>
+                    <div class="grados-grid" id="gridColegio"></div>
+                </div>
+            </section>
+
+            <section id="vistaPractica" class="vista-oculta">
                 
-                <div class="resultados-grid">
-                    <div class="res-box correcto">
-                        <span class="res-num" id="resCorrectas">0</span>
-                        <span class="res-label">Correctas</span>
+                <div class="practica-topbar">
+                    <div class="grado-info">
+                        <span id="badgeNivel" class="mini-badge">Nivel</span>
+                        <h2 id="tituloGradoActual">Grado Seleccionado</h2>
                     </div>
-                    <div class="res-box incorrecto">
-                        <span class="res-num" id="resIncorrectas">0</span>
-                        <span class="res-label">Por mejorar</span>
-                    </div>
-                    <div class="res-box porcentaje">
-                        <span class="res-num" id="resPorcentaje">0%</span>
-                        <span class="res-label">Precisión</span>
+                    
+                    <div class="modos-practica">
+                        <span class="modo-label">Modo de práctica:</span>
+                        <button class="btn-modo activo" data-cantidad="10">Rápida (10)</button>
+                        <button class="btn-modo" data-cantidad="25">Intermedia (25)</button>
+                        <button class="btn-modo" data-cantidad="60">Completa (60)</button>
                     </div>
                 </div>
 
-                <div class="resumen-acciones">
-                    <button id="btnReiniciar" class="btn-primary">🔄 Practicar de nuevo</button>
-                    <button id="btnOtroGrado" class="btn-secondary">🏫 Elegir otro grado</button>
+                <div class="progreso-container">
+                    <div class="progreso-stats">
+                        <span>Actividad <strong id="numActual">1</strong> de <strong id="numTotal">10</strong></span>
+                        <span class="puntuacion-pill">🏆 Aciertos: <strong id="puntosActuales">0</strong></span>
+                    </div>
+                    <div class="barra-fondo">
+                        <div id="barraProgreso" class="barra-relleno"></div>
+                    </div>
                 </div>
-            </div>
 
-        </section>
-    </main>
+                <div id="tarjetaEjercicio" class="ejercicio-card">
+                    <div class="card-top-meta">
+                        <div class="tags-grupo">
+                            <span class="tema-tag" id="temaEjercicio">Topic</span>
+                            <span class="tema-tag badge-modalidad" id="tipoEjercicioBadge">🔘 Selección Múltiple</span>
+                        </div>
+                        <button type="button" id="btnEscucharPregunta" class="btn-qr" title="Escuchar pronunciación en inglés">🔊 Escuchar en Inglés</button>
+                    </div>
+                    
+                    <div class="enunciado-box">
+                        <p id="textoPregunta" class="pregunta-texto">Loading question...</p>
+                        <p id="traduccionPregunta" class="pregunta-traduccion">🇪🇸 Traducción de la pregunta...</p>
+                    </div>
+
+                    <div class="respuesta-zona">
+                        <!-- Selección Múltiple (Modo Principal en todas las aulas) -->
+                        <div id="contenedorOpciones" class="opciones-grid"></div>
+
+                        <!-- Práctica Oral de Entrevista / Diagnóstico (con selección + audio opcional) -->
+                        <div id="contenedorOralExtra" class="oral-extra-box oculto">
+                            <button type="button" id="btnEscucharModelo" class="btn-secondary">🔊 Escuchar pronunciación correcta</button>
+                            <button type="button" id="btnGrabarVoz" class="btn-primary">🎙️ Practicar pronunciación con micrófono</button>
+                            <p id="estadoVoz" class="estado-voz-texto">Selecciona primero la respuesta correcta y luego escucha o practica su pronunciación.</p>
+                        </div>
+                    </div>
+
+                    <div id="cajaFeedback" class="feedback-box oculto">
+                        <div class="feedback-header">
+                            <span id="feedbackIcono" class="fb-icon"></span>
+                            <h4 id="feedbackTitulo"></h4>
+                        </div>
+                        <p id="feedbackTraduccionResp" class="fb-traduccion"></p>
+                        <div id="feedbackExplicacion" class="fb-detalle"></div>
+                        <button id="btnSiguiente" class="btn-siguiente">Siguiente Actividad →</button>
+                    </div>
+                </div>
+
+                <div id="tarjetaResumen" class="resumen-card oculto">
+                    <div class="trofeo-animado" id="iconoTrofeo">🏆</div>
+                    <h2>Session Completed! • ¡Sesión Completada!</h2>
+                    <p id="mensajeFinal" class="resumen-mensaje"></p>
+                    
+                    <div class="resultados-grid">
+                        <div class="res-box correcto">
+                            <span class="res-num" id="resCorrectas">0</span>
+                            <span class="res-label">Correctas</span>
+                        </div>
+                        <div class="res-box incorrecto">
+                            <span class="res-num" id="resIncorrectas">0</span>
+                            <span class="res-label">Por mejorar</span>
+                        </div>
+                        <div class="res-box porcentaje">
+                            <span class="res-num" id="resPorcentaje">0%</span>
+                            <span class="res-label">Precisión</span>
+                        </div>
+                    </div>
+
+                    <div class="resumen-acciones">
+                        <button id="btnReiniciar" class="btn-primary">🔄 Practicar de nuevo</button>
+                        <button id="btnOtroGrado" class="btn-secondary">🏫 Elegir otro grado</button>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
 
     <footer class="app-footer">
         <p>© 2026 English Interactive • Plataforma Educativa de Inglés para EGB y Bachillerato.</p>
