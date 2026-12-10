@@ -607,6 +607,8 @@ if (typeof BANCO_PREGUNTAS !== "undefined") {
   Object.keys(BANCO_PREGUNTAS_EXTRA).forEach((grado) => {
     if (Array.isArray(BANCO_PREGUNTAS[grado])) {
       BANCO_PREGUNTAS[grado].push(...BANCO_PREGUNTAS_EXTRA[grado]);
+    } else {
+      BANCO_PREGUNTAS[grado] = [...BANCO_PREGUNTAS_EXTRA[grado]];
     }
   });
 }

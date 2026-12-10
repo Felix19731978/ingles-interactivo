@@ -1,21 +1,87 @@
 const gradosEscuela = [
-    { id: "1.º Grado", nombre: "Preparatoria (1.º Grado)", subEn: "Colors, numbers 1-20, animals & vehicles", subEs: "Colores, números del 1 al 20, animales y vehículos", icono: "🧸", color: "#10b981" },
-    { id: "2.º Grado", nombre: "2.º Grado (Pre-A1)", subEn: "Family, fruits, body parts & classroom", subEs: "Familia, frutas, partes del cuerpo y aula", icono: "🚀", color: "#059669" },
-    { id: "3.º Grado", nombre: "3.º Grado (A1.1)", subEn: "Verb To Be, days, food & basic actions", subEs: "Verbo To Be, días, alimentos y acciones básicas", icono: "🧩", color: "#14b8a6" },
-    { id: "4.º Grado", nombre: "4.º Grado (A1.1)", subEn: "Can/Can't, clothes, weather & prepositions", subEs: "Habilidades (Can), ropa, clima y preposiciones", icono: "📐", color: "#0d9488" },
-    { id: "5.º Grado", nombre: "5.º Grado (A1.2)", subEn: "Present Simple, daily routines & telling time", subEs: "Presente Simple, rutinas diarias y la hora", icono: "🧭", color: "#16a34a" },
-    { id: "6.º Grado", nombre: "6.º Grado (A1.2)", subEn: "Present Continuous, comparatives & places", subEs: "Presente Continuo, comparativos y lugares", icono: "📊", color: "#15803d" },
-    { id: "7.º Grado", nombre: "7.º Grado (A1+)", subEn: "Past Simple (was/were, regular verbs) & plans", subEs: "Pasado Simple (was/were, verbos regulares) y planes", icono: "🎯", color: "#047857" }
+    { id: "preparatoria", nombre: "Preparatoria (1.º Grado)", subEn: "Greetings, colors, numbers, animals & family", subEs: "Saludos, colores, números, animales y familia", icono: "🧸", color: "#10b981" },
+    { id: "grado2", nombre: "2.º Grado (Pre-A1)", subEn: "Classroom, body parts, food & basic actions", subEs: "Aula, partes del cuerpo, comida y acciones básicas", icono: "🚀", color: "#059669" },
+    { id: "grado3", nombre: "3.º Grado (A1.1)", subEn: "Verb To Be, days, months & basic descriptions", subEs: "Verbo To Be, días, meses y descripciones básicas", icono: "🧩", color: "#14b8a6" },
+    { id: "grado4", nombre: "4.º Grado (A1.1)", subEn: "Can/Can't, clothes, weather & prepositions", subEs: "Habilidades (Can), ropa, clima y preposiciones", icono: "📐", color: "#0d9488" },
+    { id: "grado5", nombre: "5.º Grado (A1.2)", subEn: "Present Simple, daily routines & telling time", subEs: "Presente Simple, rutinas diarias y la hora", icono: "🧭", color: "#16a34a" },
+    { id: "grado6", nombre: "6.º Grado (A1.2)", subEn: "Present Continuous, comparatives & places", subEs: "Presente Continuo, comparativos y lugares", icono: "📊", color: "#15803d" },
+    { id: "grado7", nombre: "7.º Grado (A1+)", subEn: "Past Simple (was/were, regular verbs) & plans", subEs: "Pasado Simple (was/were, verbos regulares) y planes", icono: "🎯", color: "#047857" }
 ];
 
 const gradosColegio = [
-    { id: "8.º Grado", nombre: "8.º Grado (A2.1)", subEn: "Past Simple irregular, frequency & countables", subEs: "Pasado irregular, frecuencia y contables/incontables", icono: "🔢", color: "#059669" },
-    { id: "9.º Grado", nombre: "9.º Grado (A2.1)", subEn: "Present Perfect, First Conditional & For/Since", subEs: "Presente Perfecto, Primer Condicional y For/Since", icono: "🧮", color: "#0d9488" },
-    { id: "10.º Grado", nombre: "10.º Grado (A2.2)", subEn: "Used to, Second Conditional & Passive Voice", subEs: "Hábitos pasados (Used to), Segundo Condicional y Voz Pasiva", icono: "📈", color: "#10b981" },
-    { id: "1.º Bachillerato", nombre: "1.º Bachillerato (B1.1)", subEn: "Past Perfect, Reported Speech & Relative Clauses", subEs: "Pasado Perfecto, Estilo Indirecto y Cláusulas Relativas", icono: "⚡", color: "#047857" },
-    { id: "2.º Bachillerato", nombre: "2.º Bachillerato (B1.1)", subEn: "Third Conditional, Wishes & Phrasal Verbs", subEs: "Tercer Condicional, Deseos y Verbos Frasales", icono: "🌐", color: "#15803d" },
-    { id: "3.º Bachillerato", nombre: "3.º Bachillerato (B1.2)", subEn: "Future Perfect, Academic English & Job Interview", subEs: "Futuro Perfecto, Inglés Académico y Entrevista Laboral", icono: "🎓", color: "#065f46" }
+    { id: "grado8", nombre: "8.º Grado (A2.1)", subEn: "Past Simple irregular, frequency & countables", subEs: "Pasado irregular, frecuencia y contables/incontables", icono: "🔢", color: "#059669" },
+    { id: "grado9", nombre: "9.º Grado (A2.1)", subEn: "Present Perfect, First Conditional & For/Since", subEs: "Presente Perfecto, Primer Condicional y For/Since", icono: "🧮", color: "#0d9488" },
+    { id: "grado10", nombre: "10.º Grado (A2.2)", subEn: "Used to, Second Conditional & Passive Voice", subEs: "Hábitos pasados (Used to), Segundo Condicional y Voz Pasiva", icono: "📈", color: "#10b981" },
+    { id: "bach1", nombre: "1.º Bachillerato (B1.1)", subEn: "Past Perfect, Reported Speech & Relative Clauses", subEs: "Pasado Perfecto, Estilo Indirecto y Cláusulas Relativas", icono: "⚡", color: "#047857" },
+    { id: "bach2", nombre: "2.º Bachillerato (B1.1)", subEn: "Third Conditional, Wishes & Phrasal Verbs", subEs: "Tercer Condicional, Deseos y Verbos Frasales", icono: "🌐", color: "#15803d" },
+    { id: "bach3", nombre: "3.º Bachillerato (B1.2)", subEn: "Future Perfect, Academic English & Job Interview", subEs: "Futuro Perfecto, Inglés Académico y Entrevista Laboral", icono: "🎓", color: "#065f46" }
 ];
+
+// Unificar todos los bancos de ejercicios cargados en memoria
+function construirBaseDatosUnificada() {
+    const unificada = {};
+    const fuentes = [];
+
+    if (typeof BANCO_PREGUNTAS !== "undefined") fuentes.push(BANCO_PREGUNTAS);
+    if (typeof BANCO_EJERCICIOS !== "undefined") fuentes.push(BANCO_EJERCICIOS);
+    if (typeof BANCO_PREGUNTAS_EXTRA !== "undefined") fuentes.push(BANCO_PREGUNTAS_EXTRA);
+    if (typeof baseDatosEjercicios !== "undefined") fuentes.push(baseDatosEjercicios);
+
+    fuentes.forEach(fuente => {
+        Object.keys(fuente).forEach(clave => {
+            if (!Array.isArray(fuente[clave])) return;
+            if (!unificada[clave]) unificada[clave] = [];
+
+            fuente[clave].forEach(item => {
+                // Evitar duplicados exactos por enunciado de pregunta
+                const textoQ = item.q || item.pregunta || "";
+                const yaExiste = unificada[clave].some(x => (x.q || x.pregunta) === textoQ);
+                if (!yaExiste) {
+                    unificada[clave].push(normalizarEjercicio(item));
+                }
+            });
+        });
+    });
+
+    return unificada;
+}
+
+function normalizarEjercicio(item) {
+    // Soporta tanto el formato { q, opts, ans, exp, img, imgLabel, optImgs }
+    // como el formato { pregunta, opciones, respuesta, explicacion, traduccion }
+    const pregunta = item.q || item.pregunta || "";
+    const opcionesRaw = item.opts || item.opciones || [];
+    const optImgs = item.optImgs || [];
+
+    const opcionesEstructuradas = opcionesRaw.map((op, idx) => {
+        const texto = typeof op === "object" ? op.en : String(op);
+        const emoji = optImgs[idx] || "";
+        return { texto, emoji };
+    });
+
+    let respuestaTexto = "";
+    if (typeof item.ans === "number" && opcionesEstructuradas[item.ans]) {
+        respuestaTexto = opcionesEstructuradas[item.ans].texto;
+    } else if (typeof item.respuesta === "string") {
+        respuestaTexto = item.respuesta;
+    } else if (opcionesEstructuradas.length > 0) {
+        respuestaTexto = opcionesEstructuradas[0].texto;
+    }
+
+    return {
+        tema: item.tema || "English Practice",
+        pregunta,
+        opciones: opcionesEstructuradas,
+        respuesta: respuestaTexto,
+        explicacion: item.exp || item.explicacion || "",
+        traduccion: item.traduccion || item.imgLabel || "",
+        img: item.img || "",
+        imgLabel: item.imgLabel || "",
+        modalidad: item.modalidad || "seleccion"
+    };
+}
+
+let BASE_DATOS_COMPLETA = {};
 
 const MAPA_COLORES_VISUAL = {
     "red": { bg: "#ef4444", text: "#ffffff", border: "#b91c1c" },
@@ -31,67 +97,25 @@ const MAPA_COLORES_VISUAL = {
     "gray": { bg: "#9ca3af", text: "#111827", border: "#4b5563" }
 };
 
-const MAPA_NUMEROS_VISUAL = {
-    "one": "1", "two": "2", "three": "3", "four": "4", "five": "5",
-    "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10",
-    "eleven": "11", "twelve": "12", "thirteen": "13", "fourteen": "14", "fifteen": "15",
-    "sixteen": "16", "seventeen": "17", "eighteen": "18", "nineteen": "19", "twenty": "20",
-    "thirty": "30"
-};
-
-const MAPA_EMOJIS_VISUAL = {
-    "dog": "🐶", "cat": "🐱", "cow": "🐮", "bird": "🐦", "fish": "🐟",
-    "rabbit": "🐰", "lion": "🦁", "horse": "🐴", "duck": "🦆", "pig": "🐷",
-    "elephant": "🐘", "monkey": "🐵", "chicken": "🐔", "bear": "🐻",
-    "car": "🚗", "bus": "🚌", "plane": "✈️", "boat": "⛵", "bike": "🚲",
-    "train": "🚆", "motorcycle": "🏍️", "truck": "🚚",
-    "apple": "🍎", "banana": "🍌", "grape": "🍇", "pear": "🍐", "lemon": "🍋",
-    "watermelon": "🍉", "water": "💧", "milk": "🥛", "bread": "🍞", "rice": "🍚", "juice": "🧃",
-    "eyes": "👀", "ears": "👂", "nose": "👃", "mouth": "👄", "hands": "🙌", "feet": "🦶", "head": "🗣️",
-    "book": "📕", "pencil": "✏️", "chair": "🪑", "table": "🪵", "eraser": "🧽", "bag": "🎒", "door": "🚪", "window": "🪟",
-    "mother": "👩", "father": "👨", "brother": "👦", "sister": "👧", "grandmother": "👵", "grandfather": "👴",
-    "sunny": "☀️", "rainy": "🌧️", "cold": "❄️", "windy": "💨", "hot": "🔥"
-};
-
-function obtenerApoyoVisualOpcion(palabraEn, gradoActual, temaActual) {
-    const gradosInfantiles = ["1.º Grado", "2.º Grado", "3.º Grado"];
-    if (!gradosInfantiles.includes(gradoActual)) {
-        return { estilo: "", claseExtra: "", htmlExtra: "" };
-    }
-
-    const clave = palabraEn.trim().toLowerCase();
+function obtenerApoyoVisualOpcion(opcionObj, gradoActual, temaActual) {
+    const gradosInfantiles = ["preparatoria", "grado2", "grado3"];
+    const clave = opcionObj.texto.trim().toLowerCase();
     const esTemaFrutas = (temaActual || "").toLowerCase().includes("fruit");
 
-    if (!esTemaFrutas && MAPA_COLORES_VISUAL[clave]) {
+    if (gradosInfantiles.includes(gradoActual) && !esTemaFrutas && MAPA_COLORES_VISUAL[clave]) {
         const c = MAPA_COLORES_VISUAL[clave];
         return {
             estilo: `style="background-color: ${c.bg}; color: ${c.text}; border-color: ${c.border};"`,
             claseExtra: "btn-color-card",
-            htmlExtra: `<span class="opcion-color-muestra" style="background:${c.bg};"></span>`
+            htmlExtra: opcionObj.emoji ? `<span class="opt-emoji">${opcionObj.emoji}</span>` : ""
         };
     }
 
-    if (esTemaFrutas && clave === "orange") {
+    if (opcionObj.emoji) {
         return {
             estilo: "",
             claseExtra: "",
-            htmlExtra: `<span class="opcion-visual-emoji" aria-hidden="true">🍊</span>`
-        };
-    }
-
-    if (MAPA_NUMEROS_VISUAL[clave]) {
-        return {
-            estilo: "",
-            claseExtra: "",
-            htmlExtra: `<span class="opcion-visual-numero">${MAPA_NUMEROS_VISUAL[clave]}</span>`
-        };
-    }
-
-    if (MAPA_EMOJIS_VISUAL[clave]) {
-        return {
-            estilo: "",
-            claseExtra: "",
-            htmlExtra: `<span class="opcion-visual-emoji" aria-hidden="true">${MAPA_EMOJIS_VISUAL[clave]}</span>`
+            htmlExtra: `<span class="opt-emoji" aria-hidden="true">${opcionObj.emoji}</span>`
         };
     }
 
@@ -175,6 +199,7 @@ function alternarMusica() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+    BASE_DATOS_COMPLETA = construirBaseDatosUnificada();
     renderizarTarjetasGrados();
     configurarEventos();
     configurarPanelReglas();
@@ -219,9 +244,7 @@ function renderizarTarjetasGrados() {
 }
 
 function crearHTMLTarjeta(grado, nivel) {
-    const totalDisp = (typeof baseDatosEjercicios !== "undefined" && baseDatosEjercicios[grado.id])
-        ? baseDatosEjercicios[grado.id].length
-        : 0;
+    const totalDisp = BASE_DATOS_COMPLETA[grado.id] ? BASE_DATOS_COMPLETA[grado.id].length : 0;
     return `
         <article class="grado-card" data-grado="${grado.id}" data-titulo="${grado.nombre}" data-nivel="${nivel}" style="--card-accent: ${grado.color}">
             <div class="grado-icon" style="background: ${grado.color}18; color: ${grado.color}">${grado.icono}</div>
@@ -402,8 +425,8 @@ function volverAInicio() {
 function iniciarSesionPractica() {
     if (estado.temporizadorAvance) clearTimeout(estado.temporizadorAvance);
 
-    const banco = (typeof baseDatosEjercicios !== "undefined" && baseDatosEjercicios[estado.gradoActual])
-        ? [...baseDatosEjercicios[estado.gradoActual]]
+    const banco = BASE_DATOS_COMPLETA[estado.gradoActual]
+        ? [...BASE_DATOS_COMPLETA[estado.gradoActual]]
         : [];
 
     const mezclados = mezclarArray(banco);
@@ -424,7 +447,10 @@ function iniciarSesionPractica() {
 
 function mostrarEjercicioActual() {
     const ej = estado.listaSesion[estado.indiceActual];
-    if (!ej) return;
+    if (!ej) {
+        document.getElementById("textoPregunta").textContent = "No hay ejercicios disponibles para este nivel todavía.";
+        return;
+    }
 
     estado.respondido = false;
     const num = estado.indiceActual + 1;
@@ -433,11 +459,20 @@ function mostrarEjercicioActual() {
     document.getElementById("numActual").textContent = num;
     document.getElementById("barraProgreso").style.width = `${((num - 1) / total) * 100}%`;
 
-    document.getElementById("temaEjercicio").textContent = ej.tema || "English Practice";
+    document.getElementById("temaEjercicio").textContent = ej.tema;
     document.getElementById("textoPregunta").textContent = ej.pregunta;
 
+    // Mostrar apoyo visual (emoji principal) si existe
+    const visualPrompt = document.getElementById("apoyoVisualPregunta");
+    if (ej.img) {
+        visualPrompt.textContent = ej.img;
+        visualPrompt.classList.remove("oculto");
+    } else {
+        visualPrompt.classList.add("oculto");
+    }
+
     const tradEl = document.getElementById("traduccionPregunta");
-    tradEl.textContent = `🇪🇸 ${ej.traduccion || ""}`;
+    tradEl.textContent = ej.traduccion ? `💡 Referencia: ${ej.traduccion}` : "💡 Escucha la pronunciación o analiza el contexto gramatical.";
     tradEl.classList.add("oculto");
 
     const cajaFeedback = document.getElementById("cajaFeedback");
@@ -445,23 +480,20 @@ function mostrarEjercicioActual() {
     cajaFeedback.classList.remove("correcto", "incorrecto");
 
     const badgeTipo = document.getElementById("tipoEjercicioBadge");
-    const tipo = ej.modalidad || "seleccion";
-    if (tipo === "oral") badgeTipo.textContent = "🎙️ Entrevista / Diagnóstico";
-    else if (tipo === "completar") badgeTipo.textContent = "🧩 Completar Espacios";
-    else badgeTipo.textContent = "🔘 Selección Múltiple";
+    badgeTipo.textContent = ej.pregunta.includes("___") ? "🧩 Completar Espacios" : "🔘 Selección Múltiple";
 
     renderizarOpcionesSoloIngles(ej, document.getElementById("contenedorOpciones"));
 }
 
 function renderizarOpcionesSoloIngles(ej, contenedor) {
     const lista = mezclarArray([...ej.opciones]);
-    contenedor.innerHTML = lista.map(op => {
-        const textoEn = typeof op === "object" ? op.en : op;
-        const visual = obtenerApoyoVisualOpcion(textoEn, estado.gradoActual, ej.tema);
+    contenedor.innerHTML = lista.map((op, idx) => {
+        const visual = obtenerApoyoVisualOpcion(op, estado.gradoActual, ej.tema);
+        const claseKid = ["preparatoria", "grado2", "grado3"].includes(estado.gradoActual) ? `kid-card-${idx % 4}` : "";
         return `
-            <button type="button" class="btn-opcion ${visual.claseExtra}" ${visual.estilo} data-valor="${textoEn}">
-                <span class="opcion-palabra">${textoEn}</span>
+            <button type="button" class="btn-opcion ${claseKid} ${visual.claseExtra}" ${visual.estilo} data-valor="${op.texto.replace(/"/g, '&quot;')}">
                 ${visual.htmlExtra}
+                <span class="opcion-palabra">${op.texto}</span>
             </button>
         `;
     }).join("");
@@ -508,7 +540,7 @@ function procesarResultadoYAvanzarAutomatico(esCorrecta) {
 
     estado.temporizadorAvance = setTimeout(() => {
         avanzarSiguiente();
-    }, 2200);
+    }, 2400);
 }
 
 function avanzarSiguiente() {
@@ -525,7 +557,7 @@ function mostrarResumenFinal() {
     const total = estado.listaSesion.length;
     const correctas = estado.aciertos;
     const incorrectas = total - correctas;
-    const porcentaje = Math.round((correctas / total) * 100);
+    const porcentaje = total > 0 ? Math.round((correctas / total) * 100) : 0;
 
     registrarParticipacionEnHistorial({
         nombre: estado.estudianteNombre,

@@ -82,6 +82,7 @@ body {
     font-weight: 700;
 }
 
+.brand-text span,
 .brand-text .badge {
     display: inline-block;
     font-size: 0.78rem;
@@ -94,6 +95,7 @@ body {
 
 .header-actions {
     display: flex;
+    align-items: center;
     gap: 10px;
     flex-wrap: wrap;
 }
@@ -132,14 +134,20 @@ body {
     background: #6ee7b7;
 }
 
+.musica-activa {
+    background: #fef08a !important;
+    color: #713f12 !important;
+    box-shadow: 0 0 0 2px #facc15;
+}
+
 /* Layout con Barra Lateral Izquierda */
 .app-layout {
-    max-width: 1360px;
+    max-width: 1380px;
     width: 100%;
     margin: 0 auto;
     padding: 24px 20px 48px;
     display: grid;
-    grid-template-columns: 300px 1fr;
+    grid-template-columns: 310px 1fr;
     gap: 24px;
     align-items: start;
     flex: 1;
@@ -170,6 +178,7 @@ body {
     border: 2px solid #6ee7b7;
     box-shadow: 0 10px 25px rgba(6, 78, 59, 0.08);
     overflow: hidden;
+    width: 100%;
 }
 
 .btn-reglas-interactivo {
@@ -184,6 +193,8 @@ body {
     cursor: pointer;
     text-align: left;
     transition: background 0.2s ease;
+    font-weight: 700;
+    font-size: 0.98rem;
 }
 
 .btn-reglas-interactivo:hover {
@@ -197,26 +208,15 @@ body {
 }
 
 .reglas-icono {
-    font-size: 1.55rem;
+    font-size: 1.45rem;
     background: rgba(255, 255, 255, 0.2);
-    width: 40px;
-    height: 40px;
+    width: 38px;
+    height: 38px;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-}
-
-.reglas-btn-left strong {
-    display: block;
-    font-family: 'Fredoka', sans-serif;
-    font-size: 1.05rem;
-}
-
-.reglas-btn-left small {
-    display: block;
-    font-size: 0.78rem;
-    color: #d1fae5;
+    flex-shrink: 0;
 }
 
 .reglas-flecha {
@@ -226,10 +226,14 @@ body {
 
 .reglas-contenido {
     padding: 12px;
+    background: #f0fdf4;
+}
+
+.reglas-grid {
     display: flex;
     flex-direction: column;
     gap: 8px;
-    background: #f0fdf4;
+    width: 100%;
 }
 
 .regla-item {
@@ -250,6 +254,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 8px;
     cursor: pointer;
     text-align: left;
 }
@@ -281,7 +286,8 @@ body {
 }
 
 /* Container Principal */
-.container {
+.container,
+.main-container {
     width: 100%;
     min-width: 0;
 }
@@ -300,26 +306,20 @@ body {
 .hero-banner h2 {
     font-family: 'Fredoka', sans-serif;
     font-size: 1.8rem;
-    margin-bottom: 4px;
+    margin-bottom: 6px;
 }
 
 .hero-es {
-    font-weight: 700;
-    font-size: 1.05rem;
+    font-weight: 600;
+    font-size: 1.02rem;
     color: #fef08a;
-    margin-bottom: 8px;
-}
-
-.hero-banner p:last-of-type {
-    max-width: 680px;
-    margin: 0 auto 18px;
-    color: #ecfdf5;
-    font-size: 0.98rem;
+    margin-bottom: 14px;
 }
 
 .info-stats {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 10px;
     flex-wrap: wrap;
 }
@@ -334,18 +334,23 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
-/* Secciones y Tarjetas de Grados con Traducción */
+/* Secciones y Tarjetas de Grados */
 .nivel-seccion {
     margin-bottom: 32px;
 }
 
 .nivel-header {
     margin-bottom: 16px;
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.92);
     backdrop-filter: blur(4px);
     padding: 14px 18px;
     border-radius: 16px;
     border: 1px solid #bbf7d0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
 .nivel-tag {
@@ -354,7 +359,6 @@ body {
     font-size: 0.9rem;
     padding: 5px 14px;
     border-radius: 999px;
-    margin-bottom: 6px;
 }
 
 .nivel-tag.escuela {
@@ -370,6 +374,7 @@ body {
 .nivel-sub {
     color: #374151;
     font-size: 0.92rem;
+    font-weight: 600;
 }
 
 .grados-grid {
@@ -454,6 +459,7 @@ body {
     box-shadow: 0 4px 12px rgba(6, 78, 59, 0.05);
 }
 
+.badge,
 .mini-badge {
     display: inline-block;
     font-size: 0.75rem;
@@ -569,7 +575,8 @@ body {
     flex-wrap: wrap;
 }
 
-.tema-tag {
+.tema-tag,
+.badge-modalidad {
     display: inline-block;
     background: #d1fae5;
     color: #065f46;
@@ -602,6 +609,13 @@ body {
     border-left: 5px solid var(--primary);
 }
 
+.visual-prompt {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
 .pregunta-texto {
     font-size: 1.25rem;
     font-weight: 700;
@@ -610,7 +624,7 @@ body {
 }
 
 .pregunta-traduccion {
-    font-size: 1rem;
+    font-size: 0.95rem;
     font-weight: 600;
     color: #047857;
     background: #ffffff;
@@ -618,9 +632,10 @@ body {
     padding: 6px 12px;
     border-radius: 10px;
     border: 1px solid #bbf7d0;
+    margin-top: 6px;
 }
 
-/* Opciones de Selección */
+/* Opciones de Selección y Tarjetas Infantiles */
 .opciones-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -633,61 +648,51 @@ body {
     border-radius: 14px;
     padding: 14px 18px;
     font-size: 1rem;
-    font-weight: 600;
+    font-weight: 700;
     color: #064e3b;
     cursor: pointer;
     text-align: left;
     transition: all 0.15s ease;
     display: flex;
-    flex-direction: column;
-    gap: 3px;
+    align-items: center;
+    gap: 10px;
 }
 
 .btn-opcion:hover:not(:disabled) {
     border-color: var(--primary-dark);
     background: #ecfdf5;
-    transform: translateY(-2px);
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 8px 18px rgba(6, 95, 70, 0.14);
 }
 
-.btn-opcion .op-en {
-    font-weight: 700;
-    font-size: 1.02rem;
-}
+.btn-opcion.kid-card-0 { background: #eff6ff; border-color: #60a5fa; color: #1e3a8a; }
+.btn-opcion.kid-card-1 { background: #fefce8; border-color: #facc15; color: #713f12; }
+.btn-opcion.kid-card-2 { background: #fdf2f8; border-color: #f472b6; color: #831843; }
+.btn-opcion.kid-card-3 { background: #f0fdf4; border-color: #4ade80; color: #14532d; }
 
-.btn-opcion .op-es {
-    font-size: 0.84rem;
-    color: #4b5563;
-    font-weight: 500;
+.btn-opcion .opt-emoji {
+    font-size: 1.75rem;
+    background: #ffffff;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    flex-shrink: 0;
 }
 
 .btn-opcion.opcion-correcta {
-    background: #d1fae5;
-    border-color: #059669;
-    color: #064e3b;
+    background: #d1fae5 !important;
+    border-color: #059669 !important;
+    color: #064e3b !important;
 }
 
 .btn-opcion.opcion-incorrecta {
-    background: #ffe4e6;
-    border-color: #e11d48;
-    color: #881337;
-}
-
-.oral-extra-box {
-    margin-top: 16px;
-    padding: 14px;
-    background: #f0fdf4;
-    border: 1px dashed #6ee7b7;
-    border-radius: 14px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-.estado-voz-texto {
-    font-size: 0.86rem;
-    color: #065f46;
-    width: 100%;
+    background: #ffe4e6 !important;
+    border-color: #e11d48 !important;
+    color: #881337 !important;
 }
 
 .btn-primary, .btn-secondary, .btn-siguiente {
@@ -748,15 +753,6 @@ body {
     font-size: 1.45rem;
 }
 
-.fb-traduccion {
-    font-weight: 700;
-    font-size: 0.96rem;
-    margin-bottom: 10px;
-    padding: 8px 12px;
-    background: rgba(255, 255, 255, 0.75);
-    border-radius: 10px;
-}
-
 .fb-detalle {
     font-size: 0.94rem;
     line-height: 1.55;
@@ -764,16 +760,6 @@ body {
     padding: 12px 14px;
     border-radius: 12px;
     color: #1f2937;
-}
-
-.btn-siguiente {
-    margin-top: 14px;
-    background: #064e3b;
-    color: #ffffff;
-}
-
-.btn-siguiente:hover {
-    background: #065f46;
 }
 
 /* Resumen Final */
@@ -803,6 +789,7 @@ body {
     padding: 16px;
     border-radius: 16px;
     background: #f0fdf4;
+    text-align: center;
 }
 
 .res-box.correcto { background: #d1fae5; color: #065f46; }
@@ -822,7 +809,45 @@ body {
     flex-wrap: wrap;
 }
 
-/* Modal QR */
+/* Historial de Participación */
+.historial-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background: #f0fdf4;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.historial-item div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.historial-item small {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.historial-score {
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: var(--primary-dark);
+    background: #d1fae5;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+}
+
+.sin-datos {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+/* Modales */
 .modal-overlay {
     position: fixed;
     inset: 0;
@@ -838,11 +863,12 @@ body {
     background: #ffffff;
     border-radius: 22px;
     padding: 28px;
-    max-width: 400px;
+    max-width: 420px;
     width: 100%;
     text-align: center;
     position: relative;
     border: 2px solid #a7f3d0;
+    box-shadow: 0 20px 40px rgba(6, 78, 59, 0.25);
 }
 
 .btn-cerrar-modal {
@@ -894,135 +920,6 @@ body {
     padding: 20px;
     color: #065f46;
     font-size: 0.88rem;
-    background: rgba(255, 255, 255, 0.8);
-      border-top: 1px solid #bbf7d0;
-}
-/* ==========================================================================
-   MEJORAS PRO: REGLAS DE ORO EXPANDIDAS, TARJETAS COLORIDAS Y FLECHA QR
-   ========================================================================== */
-
-/* 1. Ensanchar el contenedor y la tarjeta de Reglas de Oro hacia la izquierda y derecha */
-.container,
-.main-container,
-#vistaInicio {
-  max-width: 1440px !important;
-  width: 96% !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-.reglas-oro,
-.reglas-card,
-.hero-reglas {
-  width: 100% !important;
-  max-width: 100% !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  padding: 22px 26px !important;
-  box-sizing: border-box;
-}
-
-.reglas-grid {
-  display: grid !important;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) !important;
-  gap: 14px !important;
-  width: 100% !important;
-}
-
-/* 2. Tarjetas de opciones interactivas con colores e imágenes (Preparatoria a 4.º) */
-.opcion-btn.kid-card-0 { background: #eff6ff !important; border: 2px solid #60a5fa !important; color: #1e3a8a !important; }
-.opcion-btn.kid-card-1 { background: #fefce8 !important; border: 2px solid #facc15 !important; color: #713f12 !important; }
-.opcion-btn.kid-card-2 { background: #fdf2f8 !important; border: 2px solid #f472b6 !important; color: #831843 !important; }
-.opcion-btn.kid-card-3 { background: #f0fdf4 !important; border: 2px solid #4ade80 !important; color: #14532d !important; }
-
-.opcion-btn .opt-emoji {
-  font-size: 1.9rem;
-  background: #ffffff;
-  width: 46px;
-  height: 46px;
-  border-radius: 12px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-right: 10px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-  flex-shrink: 0;
-}
-
-.opcion-btn:hover:not(:disabled) {
-  transform: translateY(-2px) scale(1.01);
-  box-shadow: 0 8px 18px rgba(6, 95, 70, 0.14);
-}
-
-/* 3. Flecha animada apuntando al QR y botón de compartir por WhatsApp */
-.qr-share-wrapper {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: 12px;
-}
-
-.qr-arrow-pointer {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: #dcfce7;
-  color: #065f46;
-  border: 2px solid #10b981;
-  padding: 6px 14px;
-  border-radius: 999px;
-  font-weight: 800;
-  font-size: 0.9rem;
-  animation: pulseArrowRight 1.1s infinite ease-in-out;
-}
-
-@keyframes pulseArrowRight {
-  0%, 100% { transform: translateX(0); }
-  50% { transform: translateX(8px); }
-}
-
-.btn-whatsapp-qr {
-  background: #25d366;
-  color: #ffffff;
-  border: none;
-  padding: 10px 18px;
-  border-radius: 999px;
-  font-weight: 800;
-  font-size: 0.92rem;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.35);
-  transition: transform 0.2s, background 0.2s;
-}
-
-.btn-whatsapp-qr:hover {
-  background: #1ebe5d;
-  transform: translateY(-1px);
-}
-
-/* 4. Barra de filtros por tema y controles docentes en el aula */
-.barra-filtros-docente {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  align-items: center;
-  justify-content: space-between;
-  background: #f0fdf4;
-  border: 1px solid #bbf7d0;
-  padding: 12px 16px;
-  border-radius: 14px;
-  margin-bottom: 16px;
-}
-
-.barra-filtros-docente select {
-  padding: 7px 12px;
-  border-radius: 10px;
-  border: 1px solid #6ee7b7;
-  background: #ffffff;
-  font-weight: 600;
-  color: #065f46;
+    background: rgba(255, 255, 255, 0.85);
+    border-top: 1px solid #bbf7d0;
 }
