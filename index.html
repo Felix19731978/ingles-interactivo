@@ -1,386 +1,204 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="author" content="Félix Coque">
-  <meta name="theme-color" content="#072f5f">
-  <title>Matemática Interactiva — Félix Coque</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="estilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Interactive | Plataforma Educativa de Inglés</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#312e81">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-  <!-- Capa de celebraciones (confeti / chispas) -->
-  <div id="capaCelebracion" class="capa-celebracion"></div>
+    <header class="app-header">
+        <div class="header-content">
+            <div class="brand-logo">
+                <svg class="logo-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="64" height="64" rx="16" fill="url(#logoGrad)"/>
+                    <path d="M16 20H32V44H16V20Z" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/>
+                    <path d="M21 27H27M21 33H27M21 39H25" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="43" cy="27" r="7" stroke="#38bdf8" stroke-width="3.5"/>
+                    <path d="M36 44C36 39.5 39.1 37 43 37C46.9 37 50 39.5 50 44" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#2563eb"/>
+                            <stop offset="1" stop-color="#7c3aed"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="brand-text">
+                    <h1>English Interactive</h1>
+                    <span class="badge">Educación General Básica y Bachillerato (A1 – B1)</span>
+                </div>
+            </div>
+            
+            <div class="header-actions">
+                <button id="btnInstalarApp" class="btn-instalar oculto" title="Instalar aplicación en este dispositivo">📲 Instalar App</button>
+                <button id="btnAbrirQR" class="btn-qr" title="Compartir con estudiantes">📱 Compartir App</button>
+                <button id="btnVolverInicio" class="btn-nav oculto">← Cambiar de Grado</button>
+            </div>
+        </div>
+    </header>
 
-  <!-- Botón flotante de música -->
-  <button id="btnMusica" class="btn-musica-flotante" type="button" title="Activar o silenciar sonido">
-    🔇 Sonido: OFF
-  </button>
-
-  <!-- MODAL 1: Nombre del estudiante -->
-  <div id="modalNombre" class="modal-overlay">
-    <div class="tarjeta-modal-nombre">
-      <div class="icono-modal">🎓</div>
-      <h2>¡Bienvenido a Matemática Interactiva!</h2>
-      <p>Escribe tu nombre y apellido para registrar tu progreso y generar tu diploma al finalizar.</p>
-      <input type="text" id="inputNombreEstudiante" placeholder="Ej: Ana María Pérez" maxlength="45" autocomplete="off">
-      <button id="btnGuardarNombre" class="btn-principal btn-modal" type="button">Comenzar Aventura 🚀</button>
+    <div id="modalQR" class="modal-overlay oculto">
+        <div class="modal-card">
+            <button id="btnCerrarQR" class="btn-cerrar-modal" aria-label="Cerrar">✕</button>
+            <div class="modal-icon">📲</div>
+            <h3>Comparte English Interactive</h3>
+            <p class="modal-desc">Tus estudiantes pueden escanear este código con la cámara de su celular para abrir la plataforma.</p>
+            <div class="qr-box">
+                <img id="imgCodigoQR" src="" alt="Código QR de la plataforma">
+            </div>
+            <div class="url-box">
+                <input type="text" id="inputUrlApp" readonly>
+                <button id="btnCopiarUrl" class="btn-copiar">Copiar</button>
+            </div>
+            <span id="msgCopiado" class="msg-copiado oculto">✅ ¡Enlace copiado al portapapeles!</span>
+        </div>
     </div>
-  </div>
 
-  <!-- MODAL 2: Reglas de Oro de la Matemática -->
-  <div id="modalReglas" class="modal-overlay oculto">
-    <div class="tarjeta-modal-reglas">
-      <div class="cabecera-reglas-oro">
-        <div>
-          <span class="chip-reglas">GUÍA RÁPIDA DE CONSULTA</span>
-          <h2>📜 Reglas de Oro de la Matemática</h2>
-        </div>
-        <button id="btnCerrarReglasTop" class="btn-cerrar-reglas-top" type="button">✕ Cerrar</button>
-      </div>
+    <main class="container">
+        
+        <section id="vistaInicio" class="vista-activa">
+            <div class="hero-banner">
+                <h2>Learn, practice, and speak English with confidence!</h2>
+                <p>Selecciona tu aula virtual para practicar vocabulario, gramática, completar espacios y preguntas orales de entrevista/diagnóstico con audio integrado.</p>
+                
+                <div class="info-stats">
+                    <div class="stat-pill"><span class="stat-icon">🏫</span> 13 Grados (1.º EGB – 3.º BGU)</div>
+                    <div class="stat-pill"><span class="stat-icon">🎯</span> 780 Actividades Variadas</div>
+                    <div class="stat-pill"><span class="stat-icon">🎙️</span> Opción Múltiple, Completar y Oral</div>
+                </div>
+            </div>
 
-      <p class="intro-reglas-oro">
-        Consulta estas leyes fundamentales antes o durante tus ejercicios para evitar errores comunes.
-      </p>
+            <div class="nivel-seccion">
+                <div class="nivel-header">
+                    <span class="nivel-tag escuela">Educación General Básica (Escuela • Pre-A1 a A1)</span>
+                    <p class="nivel-sub">De 1.º a 7.º Grado • Vocabulario esencial, saludos, presente simple, rutinas y comprensión básica</p>
+                </div>
+                <div class="grados-grid" id="gridEscuela"></div>
+            </div>
 
-      <div class="barra-filtro-reglas">
-        <input type="text" id="buscadorReglas" placeholder="🔍 Buscar regla (ej: signos, potencias, fracciones, Pitágoras...)">
-        <div class="chips-filtro-reglas">
-          <button class="chip-filtro activo" data-cat="todas" type="button">Todas</button>
-          <button class="chip-filtro" data-cat="aritmetica" type="button">Aritmética</button>
-          <button class="chip-filtro" data-cat="algebra" type="button">Álgebra</button>
-          <button class="chip-filtro" data-cat="geometria" type="button">Geometría</button>
-          <button class="chip-filtro" data-cat="calculo" type="button">Bachillerato</button>
-        </div>
-      </div>
+            <div class="nivel-seccion">
+                <div class="nivel-header">
+                    <span class="nivel-tag colegio">Básica Superior y Bachillerato (Colegio • A1+ a B1)</span>
+                    <p class="nivel-sub">De 8.º a 3.º Bachillerato • Tiempos verbales, condicionales, voz pasiva, phrasal verbs y entrevista oral</p>
+                </div>
+                <div class="grados-grid" id="gridColegio"></div>
+            </div>
+        </section>
 
-      <div class="cuerpo-scroll-reglas" id="listaReglasOro">
-        <div class="bloque-regla" data-cat="aritmetica">
-          <h3>1. Jerarquía de Operaciones (PEMDAS)</h3>
-          <p>Cuando hay varias operaciones combinadas, resuelve siempre en este orden estricto:</p>
-          <ol>
-            <li><strong>Paréntesis y corchetes:</strong> <span class="formula-inline">( ) , [ ]</span> desde adentro hacia afuera.</li>
-            <li><strong>Potencias y raíces:</strong> <span class="formula-inline">aⁿ , √a</span></li>
-            <li><strong>Multiplicaciones y divisiones:</strong> de izquierda a derecha.</li>
-            <li><strong>Sumas y restas:</strong> al final, de izquierda a derecha.</li>
-          </ol>
-          <div class="ejemplo-regla"><strong>Ejemplo:</strong> 5 + 3 × 4 = 5 + 12 = 17 (primero se multiplica, no se suma 5 + 3).</div>
-        </div>
+        <section id="vistaPractica" class="vista-oculta">
+            
+            <div class="practica-topbar">
+                <div class="grado-info">
+                    <span id="badgeNivel" class="mini-badge">Nivel</span>
+                    <h2 id="tituloGradoActual">Grado Seleccionado</h2>
+                </div>
+                
+                <div class="modos-practica">
+                    <span class="modo-label">Modo de práctica:</span>
+                    <button class="btn-modo activo" data-cantidad="10">Rápida (10)</button>
+                    <button class="btn-modo" data-cantidad="25">Intermedia (25)</button>
+                    <button class="btn-modo" data-cantidad="60">Completa (60)</button>
+                </div>
+            </div>
 
-        <div class="bloque-regla" data-cat="aritmetica algebra">
-          <h3>2. Ley de Signos (Multiplicación y División)</h3>
-          <ul>
-            <li>Signos iguales dan <strong>positivo (+)</strong>: <span class="formula-inline">(+)(+) = +</span> y <span class="formula-inline">(-)(-) = +</span></li>
-            <li>Signos diferentes dan <strong>negativo (-)</strong>: <span class="formula-inline">(+)(-) = -</span> y <span class="formula-inline">(-)(+) = -</span></li>
-            <li><strong>En suma y resta:</strong> signos iguales se suman y conservan el signo; signos distintos se restan y queda el signo del mayor valor absoluto.</li>
-          </ul>
-          <div class="ejemplo-regla"><strong>Ejemplo:</strong> (-6) × (-4) = +24 &nbsp;|&nbsp; -15 + 9 = -6</div>
-        </div>
+            <div class="progreso-container">
+                <div class="progreso-stats">
+                    <span>Actividad <strong id="numActual">1</strong> de <strong id="numTotal">10</strong></span>
+                    <span class="puntuacion-pill">🏆 Aciertos: <strong id="puntosActuales">0</strong></span>
+                </div>
+                <div class="barra-fondo">
+                    <div id="barraProgreso" class="barra-relleno"></div>
+                </div>
+            </div>
 
-        <div class="bloque-regla" data-cat="aritmetica">
-          <h3>3. Operaciones con Fracciones</h3>
-          <ul>
-            <li><strong>Suma/Resta homogénea:</strong> se conserva el denominador y se operan los numeradores: <span class="formula-inline">a/c ± b/c = (a ± b)/c</span></li>
-            <li><strong>Multiplicación:</strong> en línea recta: <span class="formula-inline">(a/b) × (c/d) = (a·c)/(b·d)</span></li>
-            <li><strong>División:</strong> multiplica en cruz o invierte la segunda fracción: <span class="formula-inline">(a/b) ÷ (c/d) = (a·d)/(b·c)</span></li>
-          </ul>
-          <div class="ejemplo-regla"><strong>Ejemplo:</strong> (3/4) ÷ (1/2) = (3 × 2) / (4 × 1) = 6/4 = 3/2</div>
-        </div>
+            <div id="tarjetaEjercicio" class="ejercicio-card">
+                <div class="card-top-meta" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                    <div>
+                        <span class="tema-tag" id="temaEjercicio">Topic</span>
+                        <span class="tema-tag" id="tipoEjercicioBadge" style="background:#ede9fe; color:#5b21b6; margin-left:6px;">Opción Múltiple</span>
+                    </div>
+                    <button type="button" id="btnEscucharPregunta" class="btn-qr" style="padding:6px 12px; font-size:0.85rem;" title="Escuchar pronunciación en inglés">🔊 Escuchar en Inglés</button>
+                </div>
+                
+                <div class="enunciado-box">
+                    <p id="textoPregunta" class="pregunta-texto">Loading question...</p>
+                    <p id="subtituloGuia" style="margin-top:8px; font-size:0.92rem; color:#64748b;"></p>
+                </div>
 
-        <div class="bloque-regla" data-cat="algebra">
-          <h3>4. Leyes de los Exponentes</h3>
-          <ul>
-            <li><strong>Producto de igual base:</strong> <span class="formula-inline">aᵐ · aⁿ = aᵐ⁺ⁿ</span></li>
-            <li><strong>Cociente de igual base:</strong> <span class="formula-inline">aᵐ ÷ aⁿ = aᵐ⁻ⁿ</span></li>
-            <li><strong>Potencia de potencia:</strong> <span class="formula-inline">(aᵐ)ⁿ = aᵐ·ⁿ</span></li>
-            <li><strong>Exponente cero:</strong> todo número distinto de cero elevado a 0 vale 1: <span class="formula-inline">a⁰ = 1</span></li>
-            <li><strong>Exponente negativo:</strong> <span class="formula-inline">a⁻ⁿ = 1 / aⁿ</span></li>
-          </ul>
-          <div class="ejemplo-regla"><strong>Ejemplo:</strong> 15⁰ + 4¹ = 1 + 4 = 5</div>
-        </div>
+                <div class="respuesta-zona">
+                    <!-- Modo 1: Opción múltiple -->
+                    <div id="contenedorOpciones" class="opciones-grid oculto"></div>
 
-        <div class="bloque-regla" data-cat="algebra">
-          <h3>5. Productos Notables y Factorización</h3>
-          <ul>
-            <li><strong>Binomio al cuadrado:</strong> <span class="formula-inline">(a ± b)² = a² ± 2ab + b²</span></li>
-            <li><strong>Diferencia de cuadrados:</strong> <span class="formula-inline">a² - b² = (a + b)(a - b)</span></li>
-            <li><strong>Trinomio de la forma x² + bx + c:</strong> busca dos números que sumados den <span class="formula-inline">b</span> y multiplicados den <span class="formula-inline">c</span>.</li>
-          </ul>
-          <div class="ejemplo-regla"><strong>Ejemplo:</strong> x² - 9 = (x + 3)(x - 3)</div>
-        </div>
+                    <!-- Modo 2: Completar espacios / Escritura -->
+                    <div id="contenedorInput" class="input-group oculto">
+                        <input type="text" id="inputRespuesta" placeholder="Type your answer in English..." autocomplete="off">
+                        <button id="btnComprobar" class="btn-primary">Check ✓</button>
+                    </div>
 
-        <div class="bloque-regla" data-cat="geometria">
-          <h3>6. Perímetros, Áreas y Teorema de Pitágoras</h3>
-          <ul>
-            <li><strong>Rectángulo:</strong> <span class="formula-inline">P = 2b + 2h</span> &nbsp;|&nbsp; <span class="formula-inline">A = b · h</span></li>
-            <li><strong>Triángulo:</strong> <span class="formula-inline">A = (b · h) / 2</span></li>
-            <li><strong>Círculo:</strong> <span class="formula-inline">P = 2 · π · r</span> &nbsp;|&nbsp; <span class="formula-inline">A = π · r²</span></li>
-            <li><strong>Teorema de Pitágoras (triángulo rectángulo):</strong> <span class="formula-inline">c² = a² + b²</span></li>
-          </ul>
-          <div class="ejemplo-regla"><strong>Ejemplo:</strong> Catetos 3 y 4 → Hipotenusa = √(3² + 4²) = √25 = 5</div>
-        </div>
+                    <!-- Modo 3: Pregunta Oral de Entrevista / Diagnóstico -->
+                    <div id="contenedorOral" class="oculto" style="background:#f8fafc; border:2px dashed #cbd5e1; border-radius:14px; padding:18px; text-align:center;">
+                        <p id="modeloOralTexto" style="font-weight:600; color:#1e293b; margin-bottom:12px; font-size:1.05rem;"></p>
+                        <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-bottom:12px;">
+                            <button type="button" id="btnEscucharModelo" class="btn-secondary" style="padding:10px 16px;">🔊 Escuchar respuesta modelo</button>
+                            <button type="button" id="btnGrabarVoz" class="btn-primary" style="padding:10px 16px; background:#dc2626;">🎙️ Responder hablando</button>
+                        </div>
+                        <p id="estadoVoz" style="font-size:0.9rem; color:#475569; margin-bottom:10px;">Pulsa el micrófono para practicar tu pronunciación o marca cuando la hayas practicado en voz alta.</p>
+                        <button type="button" id="btnValidarOral" class="btn-primary" style="background:#059669;">✅ Práctica oral completada</button>
+                    </div>
+                </div>
 
-        <div class="bloque-regla" data-cat="calculo">
-          <h3>7. Logaritmos, Derivadas e Integrales Básicas</h3>
-          <ul>
-            <li><strong>Definición de logaritmo:</strong> <span class="formula-inline">log_b(x) = y ⇔ bʸ = x</span></li>
-            <li><strong>Propiedades:</strong> <span class="formula-inline">log(A·B) = log A + log B</span> &nbsp;|&nbsp; <span class="formula-inline">log(A/B) = log A - log B</span></li>
-            <li><strong>Derivada de potencia:</strong> <span class="formula-inline">d/dx (xⁿ) = n · xⁿ⁻¹</span> (la derivada de una constante es 0).</li>
-            <li><strong>Integral de potencia:</strong> <span class="formula-inline">∫ xⁿ dx = xⁿ⁺¹ / (n + 1)</span></li>
-          </ul>
-          <div class="ejemplo-regla"><strong>Ejemplo:</strong> Si f(x) = 4x³ + 2x, entonces f'(x) = 12x² + 2</div>
-        </div>
-      </div>
+                <div id="cajaFeedback" class="feedback-box oculto">
+                    <div class="feedback-header">
+                        <span id="feedbackIcono" class="fb-icon"></span>
+                        <h4 id="feedbackTitulo"></h4>
+                    </div>
+                    <p id="feedbackExplicacion"></p>
+                    <button id="btnSiguiente" class="btn-siguiente">Siguiente Actividad →</button>
+                </div>
+            </div>
 
-      <div class="pie-reglas-oro">
-        <button id="btnCerrarReglasBottom" class="btn-principal btn-ocultar-reglas" type="button">
-          ✓ Entendido, volver a los ejercicios
-        </button>
-      </div>
-    </div>
-  </div>
+            <div id="tarjetaResumen" class="resumen-card oculto">
+                <div class="trofeo-animado" id="iconoTrofeo">🏆</div>
+                <h2>Session Completed!</h2>
+                <p id="mensajeFinal" class="resumen-mensaje"></p>
+                
+                <div class="resultados-grid">
+                    <div class="res-box correcto">
+                        <span class="res-num" id="resCorrectas">0</span>
+                        <span class="res-label">Correctas</span>
+                    </div>
+                    <div class="res-box incorrecto">
+                        <span class="res-num" id="resIncorrectas">0</span>
+                        <span class="res-label">Por mejorar</span>
+                    </div>
+                    <div class="res-box porcentaje">
+                        <span class="res-num" id="resPorcentaje">0%</span>
+                        <span class="res-label">Precisión</span>
+                    </div>
+                </div>
 
-  <!-- MODAL 3: Diploma / Certificado imprimible -->
-  <div id="modalCertificado" class="modal-overlay oculto">
-    <div class="tarjeta-modal-certificado">
-      <div class="barra-stats-modal" id="statsCertificadoModal"></div>
-      <h2 class="titulo-modal-cert">🏆 ¡Diploma de Logro Matemático!</h2>
-      <p class="subtitulo-modal-cert">Verifica o completa los datos para descargar tu certificado oficial con código QR.</p>
-      <div class="grid-inputs-certificado">
-        <input type="text" id="certNombreInput" placeholder="Nombre del Estudiante">
-        <input type="text" id="certInstitucionInput" placeholder="Institución Educativa (opcional)">
-      </div>
-      <div class="botones-modal-certificado">
-        <button id="btnDescargarDiploma" class="btn-cert-verde" type="button">⬇️ Descargar Diploma con QR</button>
-        <button id="btnCerrarCertificado" class="btn-cert-rojo" type="button">✕ Cerrar</button>
-      </div>
-    </div>
-  </div>
+                <div class="resumen-acciones">
+                    <button id="btnReiniciar" class="btn-primary">🔄 Practicar de nuevo</button>
+                    <button id="btnOtroGrado" class="btn-secondary">🏫 Elegir otro grado</button>
+                </div>
+            </div>
 
-  <!-- MODAL 4: Código QR para compartir la app -->
-  <div id="modalQR" class="modal-overlay oculto">
-    <div class="tarjeta-modal-nombre">
-      <div class="icono-modal">📲</div>
-      <h2>Comparte Matemática Interactiva</h2>
-      <p>Escanea este código QR con la cámara de cualquier celular para abrir la plataforma al instante.</p>
-      <div style="background:#ffffff; padding:12px; border-radius:14px; display:inline-block; margin:10px 0 12px; border:2px solid #cbd5e1;">
-        <img id="imgCodigoQR" src="" alt="Código QR de la plataforma" width="200" height="200" style="display:block;">
-      </div>
-      <p style="font-size:0.82rem; color:#475569; margin-bottom:14px; word-break:break-all;">
-        https://felix19731978.github.io/mate-interactiva/
-      </p>
-
-      <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:10px;">
-        <button id="btnCompartirWhatsApp" type="button" style="background:#16a34a; color:#ffffff; border:none; padding:12px 16px; border-radius:12px; font-weight:700; font-size:0.98rem; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px;">
-          <span>💬 ¿Deseas compartir por WhatsApp?</span>
-          <span>➔</span>
-        </button>
-        <button id="btnCerrarQR" class="btn-principal btn-modal" type="button">Cerrar ✓</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ENCABEZADO PRINCIPAL -->
-  <header class="encabezado-matematico">
-    <div class="patron-matematico" aria-hidden="true">
-      <span>∑</span><span>π</span><span>√x</span><span>△</span><span>∫</span><span>∞</span>
-      <span>θ</span><span>±</span><span>÷</span><span>×</span><span>α</span><span>β</span>
-      <span>□</span><span>∠</span><span>%</span><span>f(x)</span><span>Δ</span><span>≈</span>
-    </div>
-    <div class="tarjeta-titulo-interactiva">
-      <div class="iconos-geo-titulo">△ □ ○ ◇</div>
-      <h1>Matemática Interactiva</h1>
-      <p>Plataforma de entrenamiento matemático para EGB y BGU — Ecuador</p>
-      <span class="chip-interactivo">600 Ejercicios Interactivos · 1.º EGB a 3.º BGU</span>
-    </div>
-  </header>
-
-  <!-- CONTENEDOR GENERAL EN 3 COLUMNAS -->
-  <div class="layout-general">
-
-    <!-- PANEL IZQUIERDO: Reglas de Oro + Pista rápida -->
-    <aside class="panel-lateral">
-      <div class="caja-boton-reglas">
-        <button id="btnAbrirReglas" class="btn-reglas-oro" type="button">
-          <span class="icono-btn-reglas">📜</span>
-          <span class="texto-btn-reglas">Reglas de Oro de la Matemática</span>
-          <span class="sub-btn-reglas">Fórmulas, signos y jerarquía</span>
-        </button>
-      </div>
-
-      <div id="panelLateralIzq" class="tarjeta-feedback-lateral oculto">
-        <div class="icono-lateral">💡</div>
-        <h3 class="titulo-azul">Pista del Ejercicio</h3>
-        <p id="textoPistaLateral" class="texto-azul-fuerte"></p>
-      </div>
-    </aside>
-
-    <!-- COLUMNA CENTRAL: Menú de Aulas y Área de Práctica -->
-    <main class="contenedor-principal">
-
-      <!-- Panel de usuario y modos -->
-      <div class="panel-usuario-top">
-        <div class="fila-saludo">
-          <div style="color:#0f172a; font-weight:600; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
-            <span>👋 Hola, <strong id="nombreEstudianteMostrar" style="color:#072f5f; text-decoration:underline;">Estudiante</strong></span>
-            <button id="btnCambiarNombre" class="btn-cambiar-nombre" type="button">✏️ Cambiar</button>
-            <button id="btnAbrirQR" class="btn-cambiar-nombre" type="button">📲 Compartir QR</button>
-          </div>
-
-          <div class="stats-estudiante">
-            <span class="stat-pill">⭐ Puntos: <span id="totalPuntos">0</span></span>
-            <span class="stat-pill">🔥 Racha: <span id="rachaActual">0</span></span>
-          </div>
-
-          <div class="opciones-modo" title="Elige el modo de práctica">
-            <button class="btn-modo activo" data-modo="libre" type="button">🎮 Libre (10)</button>
-            <button class="btn-modo" data-modo="tarea" type="button">📝 Tarea (15)</button>
-            <button class="btn-modo" data-modo="completo" type="button">📚 Todos (60)</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- VISTA 1: Selección de Grados / Cursos -->
-      <section id="vistaMenu">
-        <div class="grupo-nivel">
-          <div class="cabecera-subnivel">
-            <h2>🏫 Educación General Básica (EGB) — Elemental y Media</h2>
-            <span class="tag-edad">1.º a 7.º Grado</span>
-          </div>
-          <div class="grid-aulas" id="gridEscuela"></div>
-        </div>
-
-        <div class="grupo-nivel">
-          <div class="cabecera-subnivel">
-            <h2>🎓 EGB Superior y Bachillerato General Unificado (BGU)</h2>
-            <span class="tag-edad">8.º Grado a 3.º Bachillerato</span>
-          </div>
-          <div class="grid-aulas" id="gridColegio"></div>
-        </div>
-      </section>
-
-      <!-- VISTA 2: Zona de Ejercicios -->
-      <section id="vistaPractica" class="oculto">
-        <div class="barra-superior">
-          <button id="btnVolverMenu" class="btn-volver" type="button">← Aulas</button>
-
-          <div class="info-aula">
-            <h2 id="tituloAulaActual">1.º Grado</h2>
-            <span id="badgeNivelActual" class="badge-nivel escuela">EGB</span>
-            <span id="badgeModoActual" class="badge-modo-actual libre">Modo Libre</span>
-          </div>
-
-          <div class="marcador">
-            <span id="cronometro" class="cronometro-badge">⏱ 00:00</span>
-            <strong>Pregunta <span id="numPreguntaActual">1</span>/<span id="totalPreguntas">10</span></strong>
-            <span class="sep">|</span>
-            <span>✅ <strong id="aciertosActuales">0</strong></span>
-          </div>
-        </div>
-
-        <div class="barra-progreso">
-          <div id="progresoRelleno" class="progreso-relleno"></div>
-        </div>
-
-        <div class="tarjeta-ejercicio">
-          <div class="cabecera-pregunta-compacta">
-            <span id="temaEjercicio" class="etiqueta-tema">Tema</span>
-            <span id="descEjercicio" class="descripcion-ejercicio">Descripción</span>
-          </div>
-
-          <h3 id="textoPregunta" class="pregunta-texto">¿Cuánto es 2 + 2?</h3>
-
-          <!-- Zona de respuesta escrita -->
-          <div id="zonaRespuestaTexto" class="zona-respuesta">
-            <input type="text" id="inputRespuesta" placeholder="Escribe tu respuesta aquí..." autocomplete="off">
-            <button id="btnComprobar" class="btn-principal" type="button">Comprobar ✓</button>
-          </div>
-
-          <!-- Zona de opciones múltiples (para grados iniciales o apoyo) -->
-          <div id="zonaOpciones" class="zona-opciones oculto">
-            <p class="instruccion-opciones">Selecciona la respuesta correcta:</p>
-            <div id="gridOpciones" class="grid-opciones"></div>
-            <button id="btnVerificarOpcion" class="btn-principal btn-verificar-opcion" type="button" disabled>
-              Comprobar Selección ✓
-            </button>
-          </div>
-
-          <!-- Retroalimentación inmediata -->
-          <div id="cajaRetroalimentacion" class="retroalimentacion oculto">
-            <span id="textoRetroalimentacion"></span>
-            <span id="badgeAutoAvance" class="badge-auto-avance oculto"></span>
-          </div>
-
-          <!-- Botones de apoyo -->
-          <div class="acciones-apoyo">
-            <button id="btnVerPista" class="btn-secundario" type="button">💡 Ver Pista</button>
-            <button id="btnVerProcedimiento" class="btn-secundario" type="button">📖 Ver Procedimiento</button>
-            <button id="btnSiguiente" class="btn-continuar-manual oculto" type="button">Siguiente Ejercicio →</button>
-          </div>
-
-          <!-- Caja de procedimiento paso a paso -->
-          <div id="cajaProcedimiento" class="caja-apoyo caja-proc oculto">
-            <strong>📝 Procedimiento paso a paso:</strong>
-            <ul id="listaProcedimiento"></ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- VISTA 3: Resumen Final -->
-      <section id="vistaResumen" class="oculto">
-        <div class="tarjeta-resumen">
-          <div id="iconoResumen" class="icono-resumen">🎉</div>
-          <h2>¡Práctica Completada, <span id="nombreResumen" class="nombre-destacado-resumen">Estudiante</span>!</h2>
-          <p class="puntaje-final">
-            Obtuviste <strong id="resumenAciertos">0</strong> de <strong id="resumenTotal">10</strong> aciertos
-            (<strong id="resumenPorcentaje">0%</strong>) en <strong id="resumenTiempo">00:00</strong>.
-          </p>
-
-          <div id="bannerMensajeEspecial" class="mensaje-especial buen-trabajo-banner">
-            ¡Excelente esfuerzo! Sigue practicando para dominar cada tema.
-          </div>
-
-          <!-- Reporte copiable para enviar al docente (Modo Tarea) -->
-          <div id="cajaReporteTarea" class="caja-codigo-tarea">
-            <h4>📋 Reporte de Resultados (Para enviar al docente)</h4>
-            <div id="textoReporteTarea" class="texto-reporte-tarea"></div>
-            <button id="btnCopiarReporte" class="btn-copiar-reporte" type="button">📋 Copiar Reporte para WhatsApp / Classroom</button>
-            <span id="msgCopiado" class="msg-copiado oculto">✅ ¡Reporte copiado al portapapeles!</span>
-          </div>
-
-          <div class="botones-resumen">
-            <button id="btnAbrirCertificado" class="btn-diploma" type="button">🏆 Obtener Diploma</button>
-            <button id="btnQRResumen" class="btn-secundario" type="button">📲 Compartir QR</button>
-            <button id="btnRepasarErrores" class="btn-repaso-errores oculto" type="button">🔁 Repasar Errores</button>
-            <button id="btnRepetirAula" class="btn-principal" type="button">🔄 Practicar de Nuevo</button>
-            <button id="btnVolverInicioResumen" class="btn-secundario" type="button">🏠 Elegir Otro Grado</button>
-          </div>
-        </div>
-      </section>
-
+        </section>
     </main>
 
-    <!-- PANEL DERECHO: Motivación o Alerta de Error -->
-    <aside class="panel-lateral">
-      <div id="panelLateralDer" class="tarjeta-feedback-lateral oculto">
-        <div id="iconoLateralDer" class="icono-lateral">🌟</div>
-        <h3 id="tituloLateralDer" class="titulo-azul">¡Excelente!</h3>
-        <p id="textoLateralDer" class="texto-azul-fuerte"></p>
-      </div>
-    </aside>
+    <footer class="app-footer">
+        <p>© 2026 English Interactive • Plataforma Educativa de Inglés para EGB y Bachillerato.</p>
+    </footer>
 
-  </div>
-
-  <!-- PIE DE PÁGINA -->
-  <footer class="pie-marca-personal">
-    <p class="nombre-marca">&copy; 2026 <strong>FÉLIX COQUE</strong> — Matemática Interactiva · Todos los derechos reservados</p>
-  </footer>
-
-  <!-- Scripts en orden estricto -->
-  <script src="ejercicios.js"></script>
-  <script src="ejercicios_extra.js"></script>
-  <script src="app.js"></script>
+    <script src="ejercicios.js"></script>
+    <script src="ejercicios_extra.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
