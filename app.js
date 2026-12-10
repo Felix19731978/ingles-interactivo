@@ -17,6 +17,8 @@ const gradosColegio = [
     { id: "bach3", nombre: "3.º Bachillerato (B1.2)", subEn: "Future Perfect, Academic English & Job Interview", subEs: "Futuro Perfecto, Inglés Académico y Entrevista Laboral", icono: "🎓", color: "#065f46" }
 ];
 
+const GRADOS_CON_TRADUCCION = ["preparatoria", "grado2", "grado3", "grado4", "grado5", "grado6", "grado7"];
+
 // Unificar todos los bancos de ejercicios cargados en memoria
 function construirBaseDatosUnificada() {
     const unificada = {};
@@ -33,7 +35,6 @@ function construirBaseDatosUnificada() {
             if (!unificada[clave]) unificada[clave] = [];
 
             fuente[clave].forEach(item => {
-                // Evitar duplicados exactos por enunciado de pregunta
                 const textoQ = item.q || item.pregunta || "";
                 const yaExiste = unificada[clave].some(x => (x.q || x.pregunta) === textoQ);
                 if (!yaExiste) {
@@ -47,8 +48,6 @@ function construirBaseDatosUnificada() {
 }
 
 function normalizarEjercicio(item) {
-    // Soporta tanto el formato { q, opts, ans, exp, img, imgLabel, optImgs }
-    // como el formato { pregunta, opciones, respuesta, explicacion, traduccion }
     const pregunta = item.q || item.pregunta || "";
     const opcionesRaw = item.opts || item.opciones || [];
     const optImgs = item.optImgs || [];
@@ -74,7 +73,7 @@ function normalizarEjercicio(item) {
         opciones: opcionesEstructuradas,
         respuesta: respuestaTexto,
         explicacion: item.exp || item.explicacion || "",
-        traduccion: item.traduccion || item.imgLabel || "",
+        traduccion: item.traduccion || item.es || item.imgLabel || "",
         img: item.img || "",
         imgLabel: item.imgLabel || "",
         modalidad: item.modalidad || "seleccion"
@@ -202,20 +201,28 @@ document.addEventListener("DOMContentLoaded", () => {
     BASE_DATOS_COMPLETA = construirBaseDatosUnificada();
     renderizarTarjetasGrados();
     configurarEventos();
-    configurarPanelReglas();
+    configurarModalReglas();
     actualizarResumenParticipacionUI();
     registrarServiceWorker();
 });
 
-function configurarPanelReglas() {
-    const btnToggle = document.getElementById("btnToggleReglas");
-    const panel = document.getElementById("panelContenidoReglas");
-    const flecha = document.getElementById("flechaReglas");
+function configurarModalReglas() {
+    const modalReglas = document.getElementById("modalReglas");
+    const btnAbrir = document.getElementById("btnAbrirReglas");
+    const btnCerrar = document.getElementById("btnCerrarReglas");
 
-    btnToggle.addEventListener("click", () => {
-        const oculto = panel.classList.toggle("oculto");
-        btnToggle.setAttribute("aria-expanded", String(!oculto));
-        flecha.textContent = oculto ? "▶" : "▼";
+    btnAbrir.addEventListener("click", () => {
+        modalReglas.classList.remove("oculto");
+    });
+
+    btnCerrar.addEventListener("click", () => {
+        modalReglas.classList.add("oculto");
+    });
+
+    modalReglas.addEventListener("click", (e) => {
+        if (e.target === modalReglas) {
+            modalReglas.classList.add("oculto");
+        }
     });
 
     document.querySelectorAll(".regla-titulo").forEach(btn => {
@@ -227,6 +234,13 @@ function configurarPanelReglas() {
             span.textContent = abierto ? "+" : "−";
         });
     });
+}
+
+function compartirPorWhatsApp() {
+    const url = window.location.href;
+    const mensaje = `📚 ¡Practica inglés gratis en nuestra Aula Virtual Interactiva (1.º EGB a 3.º Bachillerato)! Ingresa aquí: ${url}`;
+    const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(mensaje)}`;
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 }
 
 function renderizarTarjetasGrados() {
@@ -300,6 +314,8 @@ function confirmarNombreYComenzar() {
 
 function configurarEventos() {
     document.getElementById("btnMusica").addEventListener("click", alternarMusica);
+    document.getElementById("btnCompartirWhatsApp").addEventListener("click", compartirPorWhatsApp);
+    document.getElementById("btnWhatsAppModal").addEventListener("click", compartirPorWhatsApp);
 
     document.getElementById("btnConfirmarInicio").addEventListener("click", confirmarNombreYComenzar);
     document.getElementById("inputNombreEstudiante").addEventListener("keydown", (e) => {
@@ -333,9 +349,13 @@ function configurarEventos() {
         });
     });
 
+    // Botón de traducción (solo activo para Preparatoria a 7.º Grado)
     document.getElementById("btnMostrarTraduccion").addEventListener("click", () => {
+        if (!GRADOS_CON_TRADUCCION.includes(estado.gradoActual)) return;
         const tradEl = document.getElementById("traduccionPregunta");
-        tradEl.classList.toggle("oculto");
+        const btnTrad = document.getElementById("btnMostrarTraduccion");
+        const estaOculto = tradEl.classList.toggle("oculto");
+        btnTrad.textContent = estaOculto ? "🇪🇸 Ver traducción" : "🙈 Ocultar traducción";
     });
 
     document.getElementById("btnEscucharPregunta").addEventListener("click", () => {
@@ -410,6 +430,15 @@ function iniciarGrado(gradoId, tituloMostrar, nivel) {
     document.getElementById("badgeNivel").textContent = nivel;
     document.getElementById("tituloGradoActual").textContent = tituloMostrar;
 
+    // Mostrar botón de ayuda de traducción SOLO en Preparatoria a 7.º Grado
+    const btnTrad = document.getElementById("btnMostrarTraduccion");
+    if (GRADOS_CON_TRADUCCION.includes(gradoId)) {
+        btnTrad.classList.remove("oculto");
+        btnTrad.textContent = "🇪🇸 Ver traducción";
+    } else {
+        btnTrad.classList.add("oculto");
+    }
+
     iniciarSesionPractica();
 }
 
@@ -462,7 +491,6 @@ function mostrarEjercicioActual() {
     document.getElementById("temaEjercicio").textContent = ej.tema;
     document.getElementById("textoPregunta").textContent = ej.pregunta;
 
-    // Mostrar apoyo visual (emoji principal) si existe
     const visualPrompt = document.getElementById("apoyoVisualPregunta");
     if (ej.img) {
         visualPrompt.textContent = ej.img;
@@ -471,9 +499,20 @@ function mostrarEjercicioActual() {
         visualPrompt.classList.add("oculto");
     }
 
+    // Configurar traducción en español oculta por defecto (solo Preparatoria a 7mo)
     const tradEl = document.getElementById("traduccionPregunta");
-    tradEl.textContent = ej.traduccion ? `💡 Referencia: ${ej.traduccion}` : "💡 Escucha la pronunciación o analiza el contexto gramatical.";
+    const btnTrad = document.getElementById("btnMostrarTraduccion");
     tradEl.classList.add("oculto");
+
+    if (GRADOS_CON_TRADUCCION.includes(estado.gradoActual)) {
+        btnTrad.classList.remove("oculto");
+        btnTrad.textContent = "🇪🇸 Ver traducción";
+        const textoTrad = ej.traduccion || ej.explicacion || "Escucha la pronunciación o analiza las opciones.";
+        tradEl.textContent = `🇪🇸 Ayuda en español: ${textoTrad}`;
+    } else {
+        btnTrad.classList.add("oculto");
+        tradEl.textContent = "";
+    }
 
     const cajaFeedback = document.getElementById("cajaFeedback");
     cajaFeedback.classList.add("oculto");

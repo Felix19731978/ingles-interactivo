@@ -35,9 +35,11 @@
 
             <div class="header-actions">
                 <span id="badgeEstudianteActivo" class="stat-pill oculto">👤 Estudiante</span>
+                <button id="btnAbrirReglas" class="btn-nav" type="button">📘 Reglas de Oro</button>
                 <button id="btnMusica" class="btn-nav" type="button">🎵 Música: OFF</button>
                 <button id="btnEstadisticas" class="btn-nav" type="button">📊 Participación</button>
-                <button id="btnAbrirQR" class="btn-qr" type="button">📲 Compartir QR</button>
+                <button id="btnCompartirWhatsApp" class="btn-whatsapp" type="button">↗️ WhatsApp</button>
+                <button id="btnAbrirQR" class="btn-qr" type="button">📲 QR</button>
                 <button id="btnInstalarApp" class="btn-instalar oculto" type="button">⬇️ Instalar App</button>
                 <button id="btnVolverInicio" class="btn-nav oculto" type="button">← Cambiar Aula</button>
             </div>
@@ -45,56 +47,6 @@
     </header>
 
     <div class="app-layout">
-        <!-- PANEL LATERAL: REGLAS DE ORO DEL INGLÉS -->
-        <aside class="sidebar-reglas">
-            <div class="reglas-card">
-                <button id="btnToggleReglas" class="btn-reglas-interactivo" type="button" aria-expanded="false">
-                    <span class="reglas-btn-left">
-                        <span class="reglas-icono">📘</span>
-                        <span>Reglas de Oro del Inglés</span>
-                    </span>
-                    <span id="flechaReglas" class="reglas-flecha">▶</span>
-                </button>
-
-                <div id="panelContenidoReglas" class="reglas-contenido oculto">
-                    <div class="reglas-grid">
-                        <div class="regla-item">
-                            <button class="regla-titulo" type="button">1. Verb To Be (am / is / are) <span>+</span></button>
-                            <div class="regla-detalle oculto">
-                                <strong>I am</strong> (Yo soy/estoy) • <strong>He / She / It is</strong> • <strong>You / We / They are</strong>.
-                            </div>
-                        </div>
-                        <div class="regla-item">
-                            <button class="regla-titulo" type="button">2. Present Simple (-s / -es) <span>+</span></button>
-                            <div class="regla-detalle oculto">
-                                En tercera persona (<em>He, She, It</em>) añade <strong>-s</strong> o <strong>-es</strong> al verbo afirmativo. Usa <strong>don't / doesn't</strong> para negar.
-                            </div>
-                        </div>
-                        <div class="regla-item">
-                            <button class="regla-titulo" type="button">3. Past Simple (Did / -ed) <span>+</span></button>
-                            <div class="regla-detalle oculto">
-                                Verbos regulares terminan en <strong>-ed</strong>. En preguntas y negaciones usa <strong>did / didn't</strong> + verbo en forma base.
-                            </div>
-                        </div>
-                        <div class="regla-item">
-                            <button class="regla-titulo" type="button">4. Present Perfect (Have / Has) <span>+</span></button>
-                            <div class="regla-detalle oculto">
-                                Estructura: <strong>have / has + Past Participle</strong>. Usa <em>for</em> para duración y <em>since</em> para el punto de inicio.
-                            </div>
-                        </div>
-                        <div class="regla-item">
-                            <button class="regla-titulo" type="button">5. Conditionals (0, 1st, 2nd, 3rd) <span>+</span></button>
-                            <div class="regla-detalle oculto">
-                                <strong>1st:</strong> If + Present, will + verb.<br>
-                                <strong>2nd:</strong> If + Past, would + verb.<br>
-                                <strong>3rd:</strong> If + had + V3, would have + V3.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </aside>
-
         <main class="main-container">
             <!-- VISTA INICIO -->
             <section id="vistaInicio" class="vista-activa">
@@ -162,7 +114,7 @@
                         </div>
                         <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
                             <button id="btnEscucharPregunta" class="btn-secondary" type="button" style="padding:0.4rem 0.85rem; font-size:0.85rem;">🔊 Escuchar</button>
-                            <button id="btnMostrarTraduccion" class="btn-secondary" type="button" style="padding:0.4rem 0.85rem; font-size:0.85rem;">💡 Pista / Contexto</button>
+                            <button id="btnMostrarTraduccion" class="btn-secondary oculto" type="button" style="padding:0.4rem 0.85rem; font-size:0.85rem;">🇪🇸 Ver traducción</button>
                         </div>
                     </div>
 
@@ -216,6 +168,51 @@
         </main>
     </div>
 
+    <!-- MODAL REGLAS DE ORO DEL INGLÉS (OCULTO POR DEFECTO) -->
+    <div id="modalReglas" class="modal-overlay oculto">
+        <div class="modal-card modal-reglas-card">
+            <button id="btnCerrarReglas" class="btn-cerrar-modal" type="button">✕</button>
+            <div class="modal-reglas-header">
+                <h3>📘 Reglas de Oro del Inglés</h3>
+                <p>Toca cada regla para desplegar su explicación rápida</p>
+            </div>
+            <div class="reglas-grid">
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">1. Verb To Be (am / is / are) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        <strong>I am</strong> (Yo soy/estoy) • <strong>He / She / It is</strong> • <strong>You / We / They are</strong>.
+                    </div>
+                </div>
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">2. Present Simple (-s / -es) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        En tercera persona (<em>He, She, It</em>) añade <strong>-s</strong> o <strong>-es</strong> al verbo afirmativo. Usa <strong>don't / doesn't</strong> para negar.
+                    </div>
+                </div>
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">3. Past Simple (Did / -ed) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Verbos regulares terminan en <strong>-ed</strong>. En preguntas y negaciones usa <strong>did / didn't</strong> + verbo en forma base.
+                    </div>
+                </div>
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">4. Present Perfect (Have / Has) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Estructura: <strong>have / has + Past Participle</strong>. Usa <em>for</em> para duración y <em>since</em> para el punto de inicio.
+                    </div>
+                </div>
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">5. Conditionals (0, 1st, 2nd, 3rd) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        <strong>1st:</strong> If + Present, will + verb.<br>
+                        <strong>2nd:</strong> If + Past, would + verb.<br>
+                        <strong>3rd:</strong> If + had + V3, would have + V3.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- MODAL INGRESO NOMBRE ESTUDIANTE -->
     <div id="modalNombre" class="modal-overlay oculto">
         <div class="modal-card">
@@ -251,20 +248,21 @@
         </div>
     </div>
 
-    <!-- MODAL COMPARTIR QR -->
+    <!-- MODAL COMPARTIR QR Y WHATSAPP -->
     <div id="modalQR" class="modal-overlay oculto">
         <div class="modal-card">
             <button id="btnCerrarQR" class="btn-cerrar-modal" type="button">✕</button>
             <h3>📲 Compartir Plataforma</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:0.4rem;">Escanea el código QR desde cualquier celular o tablet</p>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:0.4rem;">Escanea el código QR o envíalo directo por WhatsApp</p>
             <div class="qr-box">
                 <img id="imgCodigoQR" src="" alt="Código QR de la plataforma" width="200" height="200">
             </div>
+            <button id="btnWhatsAppModal" class="btn-whatsapp-full" type="button">↗️ Compartir por WhatsApp</button>
             <div class="url-box">
                 <input id="inputUrlApp" type="text" readonly>
                 <button id="btnCopiarUrl" class="btn-copiar" type="button">Copiar</button>
             </div>
-            <p id="msgCopiado" class="oculto" style="color:var(--success); font-weight:700; font-size:0.85rem;">✅ ¡Enlace copiado al portapapeles!</p>
+            <p id="msgCopiado" class="oculto" style="color:var(--success); font-weight:700; font-size:0.85rem; margin-top:0.5rem;">✅ ¡Enlace copiado al portapapeles!</p>
         </div>
     </div>
 

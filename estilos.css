@@ -47,7 +47,7 @@ body {
 .app-header {
     background: linear-gradient(135deg, #065f46 0%, #047857 55%, #059669 100%);
     color: #ffffff;
-    padding: 14px 24px;
+    padding: 14px 20px;
     box-shadow: 0 4px 20px rgba(6, 78, 59, 0.18);
     position: sticky;
     top: 0;
@@ -55,37 +55,37 @@ body {
 }
 
 .header-content {
-    max-width: 1360px;
+    max-width: 1280px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 12px;
 }
 
 .brand-logo {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
 }
 
 .logo-icon {
-    width: 46px;
-    height: 46px;
+    width: 44px;
+    height: 44px;
     flex-shrink: 0;
 }
 
 .brand-text h1 {
     font-family: 'Fredoka', sans-serif;
-    font-size: 1.45rem;
+    font-size: 1.4rem;
     font-weight: 700;
 }
 
 .brand-text span,
 .brand-text .badge {
     display: inline-block;
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     background: rgba(255, 255, 255, 0.18);
     padding: 2px 10px;
     border-radius: 999px;
@@ -96,18 +96,50 @@ body {
 .header-actions {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
     flex-wrap: wrap;
 }
 
-.btn-qr, .btn-nav, .btn-instalar {
+.btn-qr, .btn-nav, .btn-instalar, .btn-whatsapp {
     border: none;
-    padding: 9px 15px;
+    padding: 8px 13px;
     border-radius: 10px;
-    font-weight: 600;
-    font-size: 0.88rem;
+    font-weight: 700;
+    font-size: 0.85rem;
     cursor: pointer;
     transition: transform 0.15s ease, background 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-whatsapp {
+    background: #25d366;
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(37, 211, 102, 0.35);
+}
+
+.btn-whatsapp:hover {
+    background: #1ebe5d;
+    transform: translateY(-1px);
+}
+
+.btn-whatsapp-full {
+    width: 100%;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 12px;
+    background: #25d366;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: background 0.2s ease;
+}
+
+.btn-whatsapp-full:hover {
+    background: #1ebe5d;
 }
 
 .btn-qr {
@@ -140,93 +172,42 @@ body {
     box-shadow: 0 0 0 2px #facc15;
 }
 
-/* Layout con Barra Lateral Izquierda */
+/* Layout Principal Centrado (sin barra lateral fija) */
 .app-layout {
-    max-width: 1380px;
+    max-width: 1240px;
     width: 100%;
     margin: 0 auto;
-    padding: 24px 20px 48px;
-    display: grid;
-    grid-template-columns: 310px 1fr;
-    gap: 24px;
-    align-items: start;
+    padding: 22px 18px 48px;
     flex: 1;
 }
 
-@media (max-width: 960px) {
-    .app-layout {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Cuadro Lateral Izquierdo: Reglas de Oro del Inglés */
-.sidebar-reglas {
-    position: sticky;
-    top: 88px;
-    z-index: 50;
-}
-
-@media (max-width: 960px) {
-    .sidebar-reglas {
-        position: static;
-    }
-}
-
-.reglas-card {
-    background: #ffffff;
-    border-radius: 20px;
-    border: 2px solid #6ee7b7;
-    box-shadow: 0 10px 25px rgba(6, 78, 59, 0.08);
-    overflow: hidden;
+.container,
+.main-container {
     width: 100%;
+    min-width: 0;
 }
 
-.btn-reglas-interactivo {
-    width: 100%;
-    background: linear-gradient(135deg, #059669 0%, #047857 100%);
-    color: #ffffff;
-    border: none;
-    padding: 16px 18px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    cursor: pointer;
-    text-align: left;
-    transition: background 0.2s ease;
-    font-weight: 700;
-    font-size: 0.98rem;
+/* Estilos internos de Reglas de Oro dentro del Modal */
+.modal-reglas-card {
+    max-width: 520px !important;
+    text-align: left !important;
 }
 
-.btn-reglas-interactivo:hover {
-    background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+.modal-reglas-header {
+    margin-bottom: 14px;
+    padding-right: 28px;
 }
 
-.reglas-btn-left {
-    display: flex;
-    align-items: center;
-    gap: 12px;
+.modal-reglas-header h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.35rem;
+    color: #064e3b;
 }
 
-.reglas-icono {
-    font-size: 1.45rem;
-    background: rgba(255, 255, 255, 0.2);
-    width: 38px;
-    height: 38px;
-    border-radius: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-}
-
-.reglas-flecha {
-    font-size: 0.9rem;
-    font-weight: 700;
-}
-
-.reglas-contenido {
-    padding: 12px;
-    background: #f0fdf4;
+.modal-reglas-header p {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    margin-top: 2px;
 }
 
 .reglas-grid {
@@ -234,10 +215,12 @@ body {
     flex-direction: column;
     gap: 8px;
     width: 100%;
+    max-height: 62vh;
+    overflow-y: auto;
 }
 
 .regla-item {
-    background: #ffffff;
+    background: #f0fdf4;
     border: 1px solid #bbf7d0;
     border-radius: 12px;
     overflow: hidden;
@@ -247,8 +230,8 @@ body {
     width: 100%;
     background: transparent;
     border: none;
-    padding: 10px 12px;
-    font-size: 0.86rem;
+    padding: 11px 14px;
+    font-size: 0.9rem;
     font-weight: 700;
     color: #064e3b;
     display: flex;
@@ -260,14 +243,14 @@ body {
 }
 
 .regla-titulo:hover {
-    background: #ecfdf5;
+    background: #dcfce7;
 }
 
 .regla-titulo span {
-    background: #d1fae5;
-    color: #065f46;
-    width: 22px;
-    height: 22px;
+    background: #10b981;
+    color: #ffffff;
+    width: 24px;
+    height: 24px;
     border-radius: 6px;
     display: inline-flex;
     align-items: center;
@@ -277,41 +260,35 @@ body {
 }
 
 .regla-detalle {
-    padding: 10px 12px;
-    font-size: 0.83rem;
-    color: #374151;
-    background: #ecfdf5;
+    padding: 10px 14px;
+    font-size: 0.86rem;
+    color: #1f2937;
+    background: #ffffff;
     border-top: 1px dashed #a7f3d0;
-    line-height: 1.45;
+    line-height: 1.5;
 }
 
-/* Container Principal */
-.container,
-.main-container {
-    width: 100%;
-    min-width: 0;
-}
-
+/* Hero Banner */
 .hero-banner {
     background: linear-gradient(135deg, #10b981 0%, #059669 60%, #0d9488 100%);
     color: #ffffff;
     border-radius: 22px;
-    padding: 28px 24px;
+    padding: 26px 20px;
     text-align: center;
     box-shadow: 0 12px 30px rgba(5, 150, 105, 0.2);
-    margin-bottom: 28px;
+    margin-bottom: 26px;
     border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 .hero-banner h2 {
     font-family: 'Fredoka', sans-serif;
-    font-size: 1.8rem;
+    font-size: 1.75rem;
     margin-bottom: 6px;
 }
 
 .hero-es {
     font-weight: 600;
-    font-size: 1.02rem;
+    font-size: 1rem;
     color: #fef08a;
     margin-bottom: 14px;
 }
@@ -327,23 +304,23 @@ body {
 .stat-pill {
     background: rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(6px);
-    padding: 7px 14px;
+    padding: 6px 13px;
     border-radius: 999px;
     font-weight: 600;
-    font-size: 0.86rem;
+    font-size: 0.85rem;
     border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 /* Secciones y Tarjetas de Grados */
 .nivel-seccion {
-    margin-bottom: 32px;
+    margin-bottom: 30px;
 }
 
 .nivel-header {
-    margin-bottom: 16px;
+    margin-bottom: 14px;
     background: rgba(255, 255, 255, 0.92);
     backdrop-filter: blur(4px);
-    padding: 14px 18px;
+    padding: 13px 18px;
     border-radius: 16px;
     border: 1px solid #bbf7d0;
     display: flex;
@@ -373,13 +350,13 @@ body {
 
 .nivel-sub {
     color: #374151;
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     font-weight: 600;
 }
 
 .grados-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
     gap: 16px;
 }
 
@@ -601,6 +578,16 @@ body {
     background: #d1fae5 !important;
 }
 
+#btnMostrarTraduccion {
+    background: #fef9c3 !important;
+    color: #854d0e !important;
+    border: 1px solid #fde047 !important;
+}
+
+#btnMostrarTraduccion:hover {
+    background: #fef08a !important;
+}
+
 .enunciado-box {
     margin: 20px 0;
     padding: 20px;
@@ -626,12 +613,12 @@ body {
 .pregunta-traduccion {
     font-size: 0.95rem;
     font-weight: 600;
-    color: #047857;
-    background: #ffffff;
+    color: #854d0e;
+    background: #fefce8;
     display: inline-block;
-    padding: 6px 12px;
+    padding: 7px 14px;
     border-radius: 10px;
-    border: 1px solid #bbf7d0;
+    border: 1px solid #fde047;
     margin-top: 6px;
 }
 
@@ -855,14 +842,14 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 20px;
+    padding: 16px;
     z-index: 200;
 }
 
 .modal-card {
     background: #ffffff;
     border-radius: 22px;
-    padding: 28px;
+    padding: 26px;
     max-width: 420px;
     width: 100%;
     text-align: center;
@@ -894,7 +881,7 @@ body {
 .url-box {
     display: flex;
     gap: 8px;
-    margin-top: 10px;
+    margin-top: 6px;
 }
 
 .url-box input {
