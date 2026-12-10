@@ -3,3537 +3,1819 @@ const ejerciciosCurricularesExtra = {
   "1.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 5 • 1.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
+      "tema": "Vehicles • Vehículos",
+      "pregunta": "Choose the vehicle: BICICLETA",
+      "traduccion": "Elige el vehículo: BICICLETA",
+      "respuesta": "Bike",
       "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
+        "Bike",
+        "Bus",
+        "Plane",
+        "Boat"
       ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'Bike' (o Bicycle) significa bicicleta."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Vehicles • Vehículos",
+      "pregunta": "Choose the vehicle: TREN",
+      "traduccion": "Elige el vehículo: TREN",
+      "respuesta": "Train",
+      "opciones": [
+        "Train",
+        "Car",
+        "Plane",
+        "Bike"
+      ],
+      "explicacion": "'Train' significa tren."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Vehicles • Vehículos",
+      "pregunta": "Choose the vehicle: MOTOCICLETA",
+      "traduccion": "Elige el vehículo: MOTOCICLETA",
+      "respuesta": "Motorcycle",
+      "opciones": [
+        "Motorcycle",
+        "Boat",
+        "Train",
+        "Bus"
+      ],
+      "explicacion": "'Motorcycle' significa motocicleta."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Vehicles • Vehículos",
+      "pregunta": "Choose the vehicle: CAMIÓN",
+      "traduccion": "Elige el vehículo: CAMIÓN",
+      "respuesta": "Truck",
+      "opciones": [
+        "Truck",
+        "Bike",
+        "Plane",
+        "Boat"
+      ],
+      "explicacion": "'Truck' significa camión."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 5 • 1.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Greetings • Saludos",
+      "pregunta": "How do you say 'HOLA'?",
+      "traduccion": "¿Cómo se dice 'HOLA'?",
+      "respuesta": "Hello",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "Hello",
+        "Goodbye",
+        "Please",
+        "No"
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 5 • 1.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
-      "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
-      ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 5 • 1.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
-      "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
-      ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 6 • 1.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 6 • 1.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 6 • 1.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 6 • 1.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 6 • 1.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'Hello' significa hola."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 6 • 1.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Greetings • Saludos",
+      "pregunta": "How do you say 'ADIÓS'?",
+      "traduccion": "¿Cómo se dice 'ADIÓS'?",
+      "respuesta": "Goodbye",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "Goodbye",
+        "Hello",
+        "Red",
+        "One"
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "'Goodbye' significa adiós."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Greetings • Saludos",
+      "pregunta": "How do you say 'BUENOS DÍAS'?",
+      "traduccion": "¿Cómo se dice 'BUENOS DÍAS'?",
+      "respuesta": "Good morning",
+      "opciones": [
+        "Good morning",
+        "Good night",
+        "Thank you",
+        "Hello"
+      ],
+      "explicacion": "'Good morning' significa buenos días."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Greetings • Saludos",
+      "pregunta": "How do you say 'GRACIAS'?",
+      "traduccion": "¿Cómo se dice 'GRACIAS'?",
+      "respuesta": "Thank you",
+      "opciones": [
+        "Thank you",
+        "Goodbye",
+        "Sorry",
+        "Please"
+      ],
+      "explicacion": "'Thank you' significa gracias."
     }
   ],
   "2.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 6 • 2.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
+      "tema": "Body • Cuerpo",
+      "pregunta": "Choose: OJOS (Repaso 2)",
+      "traduccion": "Elige: OJOS",
+      "respuesta": "Eyes",
       "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
+        "Eyes",
+        "Ears",
+        "Nose",
+        "Mouth"
       ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
-    },
-    {
-      "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 6 • 2.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
-      "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
-      ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "'Eyes' significa ojos."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 6 • 2.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Body • Cuerpo",
+      "pregunta": "Choose: NARIZ (Repaso 2)",
+      "traduccion": "Elige: NARIZ",
+      "respuesta": "Nose",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "Nose",
+        "Eyes",
+        "Hands",
+        "Feet"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "'Nose' significa nariz."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 2.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Body • Cuerpo",
+      "pregunta": "Choose: BOCA (Repaso 2)",
+      "traduccion": "Elige: BOCA",
+      "respuesta": "Mouth",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "Mouth",
+        "Ears",
+        "Nose",
+        "Head"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'Mouth' significa boca."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 2.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "Body • Cuerpo",
+      "pregunta": "Choose: MANOS (Repaso 2)",
+      "traduccion": "Elige: MANOS",
+      "respuesta": "Hands",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "Hands",
+        "Feet",
+        "Eyes",
+        "Nose"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "'Hands' significa manos."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 2.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
+      "tema": "Classroom • Aula",
+      "pregunta": "Choose: LIBRO (Repaso 2)",
+      "traduccion": "Elige: LIBRO",
+      "respuesta": "Book",
       "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
+        "Book",
+        "Pencil",
+        "Chair",
+        "Table"
       ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
+      "explicacion": "'Book' significa libro."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Classroom • Aula",
+      "pregunta": "Choose: LÁPIZ (Repaso 2)",
+      "traduccion": "Elige: LÁPIZ",
+      "respuesta": "Pencil",
+      "opciones": [
+        "Pencil",
+        "Book",
+        "Eraser",
+        "Bag"
+      ],
+      "explicacion": "'Pencil' significa lápiz."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Classroom • Aula",
+      "pregunta": "Choose: SILLA (Repaso 2)",
+      "traduccion": "Elige: SILLA",
+      "respuesta": "Chair",
+      "opciones": [
+        "Chair",
+        "Table",
+        "Door",
+        "Book"
+      ],
+      "explicacion": "'Chair' significa silla."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Classroom • Aula",
+      "pregunta": "Choose: MESA (Repaso 2)",
+      "traduccion": "Elige: MESA",
+      "respuesta": "Table",
+      "opciones": [
+        "Table",
+        "Chair",
+        "Pencil",
+        "Window"
+      ],
+      "explicacion": "'Table' significa mesa."
     },
     {
       "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 2.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
+      "tema": "Verb To Be",
+      "pregunta": "Complete: I ___ a student. (Repaso 2)",
+      "traduccion": "Completa: Yo soy un estudiante.",
+      "respuesta": "am",
       "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
+        "am",
+        "is",
+        "are",
+        "be"
       ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 2.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 2.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "Con 'I' siempre usamos 'am'."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 2.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral • Saludo",
+      "pregunta": "Answer: What is your name? (Repaso 2)",
+      "traduccion": "Responde: ¿Cuál es tu nombre?",
+      "respuesta": "My name is Ana.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "My name is Ana.",
+        "I am fine.",
+        "Red and blue.",
+        "Two cats."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "'My name is...' significa 'Mi nombre es...'."
     }
   ],
   "3.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 6 • 3.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Days • Días",
+      "pregunta": "Choose: DOMINGO (Repaso 4)",
+      "traduccion": "Elige: DOMINGO",
+      "respuesta": "Sunday",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "Sunday",
+        "Saturday",
+        "Monday",
+        "Thursday"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "'Sunday' significa domingo."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 3.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Food • Comida",
+      "pregunta": "Choose: AGUA (Repaso 4)",
+      "traduccion": "Elige: AGUA",
+      "respuesta": "Water",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "Water",
+        "Milk",
+        "Bread",
+        "Rice"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'Water' significa agua."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 3.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "Food • Comida",
+      "pregunta": "Choose: LECHE (Repaso 4)",
+      "traduccion": "Elige: LECHE",
+      "respuesta": "Milk",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "Milk",
+        "Water",
+        "Juice",
+        "Apple"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "'Milk' significa leche."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 3.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
+      "tema": "Food • Comida",
+      "pregunta": "Choose: PAN (Repaso 4)",
+      "traduccion": "Elige: PAN",
+      "respuesta": "Bread",
       "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
+        "Bread",
+        "Rice",
+        "Chicken",
+        "Fish"
       ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
+      "explicacion": "'Bread' significa pan."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Weather • Clima",
+      "pregunta": "Choose: SOLEADO (Repaso 4)",
+      "traduccion": "Elige: SOLEADO",
+      "respuesta": "Sunny",
+      "opciones": [
+        "Sunny",
+        "Rainy",
+        "Cold",
+        "Windy"
+      ],
+      "explicacion": "'Sunny' significa soleado."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Weather • Clima",
+      "pregunta": "Choose: LLUVIOSO (Repaso 4)",
+      "traduccion": "Elige: LLUVIOSO",
+      "respuesta": "Rainy",
+      "opciones": [
+        "Rainy",
+        "Sunny",
+        "Hot",
+        "Dry"
+      ],
+      "explicacion": "'Rainy' significa lluvioso."
     },
     {
       "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 3.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
+      "tema": "Verb To Be",
+      "pregunta": "Complete: She ___ happy. (Repaso 4)",
+      "traduccion": "Completa: Ella está feliz.",
       "respuesta": "is",
-      "traduccionRespuesta": "es",
       "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
+        "is",
+        "am",
+        "are",
+        "be"
       ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
+      "explicacion": "Con 'She' usamos 'is'."
     },
     {
       "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 3.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
+      "tema": "Verb To Be",
+      "pregunta": "Complete: They ___ friends. (Repaso 4)",
+      "traduccion": "Completa: Ellos son amigos.",
       "respuesta": "are",
-      "traduccionRespuesta": "estamos",
       "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
+        "are",
+        "is",
+        "am",
+        "be"
       ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
+      "explicacion": "Con 'They' usamos 'are'."
     },
     {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 3.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
+      "modalidad": "completar",
+      "tema": "Have / Has",
+      "pregunta": "Complete: I ___ a dog. (Repaso 4)",
+      "traduccion": "Completa: Yo tengo un perro.",
+      "respuesta": "have",
       "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
+        "have",
+        "has",
+        "is",
+        "are"
       ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "Con 'I' usamos 'have'."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 3.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral • Clima",
+      "pregunta": "Answer: How is the weather today? (Repaso 4)",
+      "traduccion": "Responde: ¿Cómo está el clima hoy?",
+      "respuesta": "It is sunny.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "It is sunny.",
+        "My name is Luis.",
+        "Ten apples.",
+        "Monday and Tuesday."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 3.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
-      "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
-      ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 3.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
-      "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
-      ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'It is sunny' significa 'Está soleado'."
     }
   ],
   "4.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 4.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Can / Can't",
+      "pregunta": "Birds ___ fly, but dogs ___. (Practice 10)",
+      "traduccion": "Las aves pueden volar, pero los perros no.",
+      "respuesta": "can / can't",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "can / can't",
+        "can't / can",
+        "is / isn't",
+        "do / don't"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 4.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 4.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
+      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
     },
     {
       "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 4.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
+      "tema": "Present Continuous",
+      "pregunta": "Look! She ___ playing soccer now. (Practice 10)",
+      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
       "respuesta": "is",
-      "traduccionRespuesta": "es",
       "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
+        "is",
+        "are",
+        "am",
+        "do"
       ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 4.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
+      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 4.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
+      "tema": "Prepositions",
+      "pregunta": "The book is ___ the table. (Practice 10)",
+      "traduccion": "El libro está sobre la mesa.",
+      "respuesta": "on",
       "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
+        "on",
+        "in",
+        "under",
+        "at"
       ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'On' indica encima de una superficie."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Clothes • Ropa",
+      "pregunta": "What do you wear on your feet? (Practice 10)",
+      "traduccion": "¿Qué usas en tus pies?",
+      "respuesta": "Shoes",
+      "opciones": [
+        "Shoes",
+        "Hat",
+        "Shirt",
+        "Gloves"
+      ],
+      "explicacion": "'Shoes' significa zapatos."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 4.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What can you do very well? (Practice 10)",
+      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
+      "respuesta": "I can play soccer and draw.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "I can play soccer and draw.",
+        "I am wearing jeans.",
+        "It is sunny today.",
+        "They are my shoes."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "'I can...' expresa habilidades."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 4.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Can / Can't",
+      "pregunta": "Birds ___ fly, but dogs ___. (Practice 11)",
+      "traduccion": "Las aves pueden volar, pero los perros no.",
+      "respuesta": "can / can't",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "can / can't",
+        "can't / can",
+        "is / isn't",
+        "do / don't"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "'Can' expresa habilidad y 'can't' incapacidad."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Present Continuous",
+      "pregunta": "Look! She ___ playing soccer now. (Practice 11)",
+      "traduccion": "¡Mira! Ella está jugando fútbol ahora.",
+      "respuesta": "is",
+      "opciones": [
+        "is",
+        "are",
+        "am",
+        "do"
+      ],
+      "explicacion": "Con 'She' usamos 'is + verbo-ing'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 4.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Prepositions",
+      "pregunta": "The book is ___ the table. (Practice 11)",
+      "traduccion": "El libro está sobre la mesa.",
+      "respuesta": "on",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "on",
+        "in",
+        "under",
+        "at"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'On' indica encima de una superficie."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 4.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "Clothes • Ropa",
+      "pregunta": "What do you wear on your feet? (Practice 11)",
+      "traduccion": "¿Qué usas en tus pies?",
+      "respuesta": "Shoes",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "Shoes",
+        "Hat",
+        "Shirt",
+        "Gloves"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "'Shoes' significa zapatos."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What can you do very well? (Practice 11)",
+      "traduccion": "Responde: ¿Qué sabes hacer muy bien?",
+      "respuesta": "I can play soccer and draw.",
+      "opciones": [
+        "I can play soccer and draw.",
+        "I am wearing jeans.",
+        "It is sunny today.",
+        "They are my shoes."
+      ],
+      "explicacion": "'I can...' expresa habilidades."
     }
   ],
   "5.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 5.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Frequency",
+      "pregunta": "I ___ brush my teeth every day (100%). (Practice 12)",
+      "traduccion": "Siempre me cepillo los dientes (100%).",
+      "respuesta": "always",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "always",
+        "never",
+        "sometimes",
+        "rarely"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 5.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 5.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 5.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 5.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 5.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'Always' significa siempre."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 5.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What is your morning routine? (Practice 12)",
+      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
+      "respuesta": "I wake up at six and have breakfast.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "I wake up at six and have breakfast.",
+        "I am sleeping now.",
+        "She went yesterday.",
+        "There are two books."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "Las rutinas usan Presente Simple."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Present Simple",
+      "pregunta": "She ___ to school every morning. (Practice 13)",
+      "traduccion": "Ella camina a la escuela cada mañana.",
+      "respuesta": "walks",
+      "opciones": [
+        "walks",
+        "walk",
+        "walking",
+        "is walk"
+      ],
+      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Present Simple Negative",
+      "pregunta": "He ___ like broccoli. (Practice 13)",
+      "traduccion": "A él no le gusta el brócoli.",
+      "respuesta": "doesn't",
+      "opciones": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 5.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Frequency",
+      "pregunta": "I ___ brush my teeth every day (100%). (Practice 13)",
+      "traduccion": "Siempre me cepillo los dientes (100%).",
+      "respuesta": "always",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "always",
+        "never",
+        "sometimes",
+        "rarely"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "'Always' significa siempre."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What is your morning routine? (Practice 13)",
+      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
+      "respuesta": "I wake up at six and have breakfast.",
+      "opciones": [
+        "I wake up at six and have breakfast.",
+        "I am sleeping now.",
+        "She went yesterday.",
+        "There are two books."
+      ],
+      "explicacion": "Las rutinas usan Presente Simple."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Present Simple",
+      "pregunta": "She ___ to school every morning. (Practice 14)",
+      "traduccion": "Ella camina a la escuela cada mañana.",
+      "respuesta": "walks",
+      "opciones": [
+        "walks",
+        "walk",
+        "walking",
+        "is walk"
+      ],
+      "explicacion": "En tercera persona singular ('She') agregamos -s al verbo."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Present Simple Negative",
+      "pregunta": "He ___ like broccoli. (Practice 14)",
+      "traduccion": "A él no le gusta el brócoli.",
+      "respuesta": "doesn't",
+      "opciones": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "explicacion": "Para negar con 'He/She/It' usamos 'doesn't'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 5.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Frequency",
+      "pregunta": "I ___ brush my teeth every day (100%). (Practice 14)",
+      "traduccion": "Siempre me cepillo los dientes (100%).",
+      "respuesta": "always",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "always",
+        "never",
+        "sometimes",
+        "rarely"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'Always' significa siempre."
     },
     {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 5.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What is your morning routine? (Practice 14)",
+      "traduccion": "Responde: ¿Cuál es tu rutina de la mañana?",
+      "respuesta": "I wake up at six and have breakfast.",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "I wake up at six and have breakfast.",
+        "I am sleeping now.",
+        "She went yesterday.",
+        "There are two books."
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "Las rutinas usan Presente Simple."
     }
   ],
   "6.º Grado": [
     {
-      "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 6.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
-      "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
-      ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 6.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 6.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
       "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 6.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
+      "tema": "Past of To Be",
+      "pregunta": "Yesterday I ___ at the library. (Practice 12)",
+      "traduccion": "Ayer estuve en la biblioteca.",
+      "respuesta": "was",
       "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
+        "was",
+        "were",
+        "am",
+        "is"
       ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 6.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 6.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "El pasado de 'am' para 'I' es 'was'."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 6.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: Where were you yesterday? (Practice 12)",
+      "traduccion": "Responde: ¿Dónde estuviste ayer?",
+      "respuesta": "I was at home doing my homework.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "I was at home doing my homework.",
+        "I am at school now.",
+        "We will go tomorrow.",
+        "She has a cat."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "'I was...' indica ubicación en el pasado."
     },
     {
-      "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 6.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "modalidad": "completar",
+      "tema": "Comparatives",
+      "pregunta": "An elephant is ___ than a mouse. (Practice 13)",
+      "traduccion": "Un elefante es más grande que un ratón.",
+      "respuesta": "bigger",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "bigger",
+        "big",
+        "biggest",
+        "more big"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
     },
     {
-      "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 6.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "modalidad": "completar",
+      "tema": "Quantifiers",
+      "pregunta": "How ___ water do you drink a day? (Practice 13)",
+      "traduccion": "¿Cuánta agua bebes al día?",
+      "respuesta": "much",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "much",
+        "many",
+        "any",
+        "few"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'Water' es incontable, usamos 'How much'."
     },
     {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 6.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "modalidad": "completar",
+      "tema": "Past of To Be",
+      "pregunta": "Yesterday I ___ at the library. (Practice 13)",
+      "traduccion": "Ayer estuve en la biblioteca.",
+      "respuesta": "was",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "was",
+        "were",
+        "am",
+        "is"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "El pasado de 'am' para 'I' es 'was'."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: Where were you yesterday? (Practice 13)",
+      "traduccion": "Responde: ¿Dónde estuviste ayer?",
+      "respuesta": "I was at home doing my homework.",
+      "opciones": [
+        "I was at home doing my homework.",
+        "I am at school now.",
+        "We will go tomorrow.",
+        "She has a cat."
+      ],
+      "explicacion": "'I was...' indica ubicación en el pasado."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Comparatives",
+      "pregunta": "An elephant is ___ than a mouse. (Practice 14)",
+      "traduccion": "Un elefante es más grande que un ratón.",
+      "respuesta": "bigger",
+      "opciones": [
+        "bigger",
+        "big",
+        "biggest",
+        "more big"
+      ],
+      "explicacion": "Adjetivos cortos CVC duplican consonante + -er: 'bigger'."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Quantifiers",
+      "pregunta": "How ___ water do you drink a day? (Practice 14)",
+      "traduccion": "¿Cuánta agua bebes al día?",
+      "respuesta": "much",
+      "opciones": [
+        "much",
+        "many",
+        "any",
+        "few"
+      ],
+      "explicacion": "'Water' es incontable, usamos 'How much'."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Past of To Be",
+      "pregunta": "Yesterday I ___ at the library. (Practice 14)",
+      "traduccion": "Ayer estuve en la biblioteca.",
+      "respuesta": "was",
+      "opciones": [
+        "was",
+        "were",
+        "am",
+        "is"
+      ],
+      "explicacion": "El pasado de 'am' para 'I' es 'was'."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: Where were you yesterday? (Practice 14)",
+      "traduccion": "Responde: ¿Dónde estuviste ayer?",
+      "respuesta": "I was at home doing my homework.",
+      "opciones": [
+        "I was at home doing my homework.",
+        "I am at school now.",
+        "We will go tomorrow.",
+        "She has a cat."
+      ],
+      "explicacion": "'I was...' indica ubicación en el pasado."
     }
   ],
   "7.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 7.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Advice",
+      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 12)",
+      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
+      "respuesta": "should",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "should",
+        "shouldn't",
+        "mustn't",
+        "can't"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 7.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 7.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 7.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 7.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 7.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'Should' se usa para dar consejos."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 7.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What did you do last weekend? (Practice 12)",
+      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
+      "respuesta": "I visited my grandparents and played soccer.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "I visited my grandparents and played soccer.",
+        "I visit them tomorrow.",
+        "She is playing now.",
+        "You should rest."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Past Simple",
+      "pregunta": "She ___ for the English test last night. (Practice 13)",
+      "traduccion": "Ella estudió para el examen anoche.",
+      "respuesta": "studied",
+      "opciones": [
+        "studied",
+        "study",
+        "studies",
+        "studying"
+      ],
+      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 7.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Superlatives",
+      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 13)",
+      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
+      "respuesta": "highest",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "highest",
+        "higher",
+        "high",
+        "most high"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 7.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Advice",
+      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 13)",
+      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
+      "respuesta": "should",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "should",
+        "shouldn't",
+        "mustn't",
+        "can't"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'Should' se usa para dar consejos."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What did you do last weekend? (Practice 13)",
+      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
+      "respuesta": "I visited my grandparents and played soccer.",
+      "opciones": [
+        "I visited my grandparents and played soccer.",
+        "I visit them tomorrow.",
+        "She is playing now.",
+        "You should rest."
+      ],
+      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Past Simple",
+      "pregunta": "She ___ for the English test last night. (Practice 14)",
+      "traduccion": "Ella estudió para el examen anoche.",
+      "respuesta": "studied",
+      "opciones": [
+        "studied",
+        "study",
+        "studies",
+        "studying"
+      ],
+      "explicacion": "Consonante + y cambia a '-ied': 'studied'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 7.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "Superlatives",
+      "pregunta": "Mount Everest is the ___ mountain in the world. (Practice 14)",
+      "traduccion": "El Monte Everest es la montaña más alta del mundo.",
+      "respuesta": "highest",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "highest",
+        "higher",
+        "high",
+        "most high"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "Superlativo corto: 'the + adjetivo-est'."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Advice",
+      "pregunta": "You have a toothache. You ___ see a dentist. (Practice 14)",
+      "traduccion": "Tienes dolor de muela. Deberías ver a un dentista.",
+      "respuesta": "should",
+      "opciones": [
+        "should",
+        "shouldn't",
+        "mustn't",
+        "can't"
+      ],
+      "explicacion": "'Should' se usa para dar consejos."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What did you do last weekend? (Practice 14)",
+      "traduccion": "Responde: ¿Qué hiciste el fin de semana pasado?",
+      "respuesta": "I visited my grandparents and played soccer.",
+      "opciones": [
+        "I visited my grandparents and played soccer.",
+        "I visit them tomorrow.",
+        "She is playing now.",
+        "You should rest."
+      ],
+      "explicacion": "Los verbos regulares en pasado terminan en '-ed'."
     }
   ],
   "8.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 8.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Adverbs",
+      "pregunta": "She speaks English very ___. (Practice 12)",
+      "traduccion": "Ella habla inglés muy bien.",
+      "respuesta": "well",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "well",
+        "good",
+        "goodly",
+        "best"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 8.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 8.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 8.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 8.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 8.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "El adverbio de modo de 'good' es 'well'."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 8.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What rules do you have at home? (Practice 12)",
+      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
+      "respuesta": "I have to clean my room and do my homework.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "I have to clean my room and do my homework.",
+        "I went to the beach.",
+        "It is raining heavily.",
+        "She speaks very well."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "'Have to' expresa obligaciones."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Irregular Past",
+      "pregunta": "Yesterday I ___ to the museum. (Practice 13)",
+      "traduccion": "Ayer fui al museo.",
+      "respuesta": "went",
+      "opciones": [
+        "went",
+        "go",
+        "goed",
+        "going"
+      ],
+      "explicacion": "El pasado irregular de 'go' es 'went'."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Past Continuous",
+      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 13)",
+      "traduccion": "Ayer a las 8 PM estaba estudiando.",
+      "respuesta": "was",
+      "opciones": [
+        "was",
+        "were",
+        "am",
+        "did"
+      ],
+      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 8.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Adverbs",
+      "pregunta": "She speaks English very ___. (Practice 13)",
+      "traduccion": "Ella habla inglés muy bien.",
+      "respuesta": "well",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "well",
+        "good",
+        "goodly",
+        "best"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "El adverbio de modo de 'good' es 'well'."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What rules do you have at home? (Practice 13)",
+      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
+      "respuesta": "I have to clean my room and do my homework.",
+      "opciones": [
+        "I have to clean my room and do my homework.",
+        "I went to the beach.",
+        "It is raining heavily.",
+        "She speaks very well."
+      ],
+      "explicacion": "'Have to' expresa obligaciones."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Irregular Past",
+      "pregunta": "Yesterday I ___ to the museum. (Practice 14)",
+      "traduccion": "Ayer fui al museo.",
+      "respuesta": "went",
+      "opciones": [
+        "went",
+        "go",
+        "goed",
+        "going"
+      ],
+      "explicacion": "El pasado irregular de 'go' es 'went'."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Past Continuous",
+      "pregunta": "At 8 PM yesterday, I ___ studying. (Practice 14)",
+      "traduccion": "Ayer a las 8 PM estaba estudiando.",
+      "respuesta": "was",
+      "opciones": [
+        "was",
+        "were",
+        "am",
+        "did"
+      ],
+      "explicacion": "Past Continuous con 'I' usa 'was + -ing'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 8.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Adverbs",
+      "pregunta": "She speaks English very ___. (Practice 14)",
+      "traduccion": "Ella habla inglés muy bien.",
+      "respuesta": "well",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "well",
+        "good",
+        "goodly",
+        "best"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "El adverbio de modo de 'good' es 'well'."
     },
     {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 8.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What rules do you have at home? (Practice 14)",
+      "traduccion": "Responde: ¿Qué reglas tienes en casa?",
+      "respuesta": "I have to clean my room and do my homework.",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "I have to clean my room and do my homework.",
+        "I went to the beach.",
+        "It is raining heavily.",
+        "She speaks very well."
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "'Have to' expresa obligaciones."
     }
   ],
   "9.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 9.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "For / Since",
+      "pregunta": "We have lived here ___ 2018. (Practice 12)",
+      "traduccion": "Hemos vivido aquí desde 2018.",
+      "respuesta": "since",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "since",
+        "for",
+        "ago",
+        "from"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 9.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 9.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 9.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 9.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 9.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'Since' indica el punto exacto de inicio."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 9.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: How long have you studied at your school? (Practice 12)",
+      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
+      "respuesta": "I have studied here for three years.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "I have studied here for three years.",
+        "I study tomorrow.",
+        "If it rains, I stay.",
+        "It is too hot."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "'For' indica duración de tiempo."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Present Perfect",
+      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 13)",
+      "traduccion": "He visitado tres provincias en Ecuador.",
+      "respuesta": "have",
+      "opciones": [
+        "have",
+        "has",
+        "am",
+        "was"
+      ],
+      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 9.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "First Conditional",
+      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 13)",
+      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
+      "respuesta": "will",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "will",
+        "would",
+        "did",
+        "are"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "First Conditional: If + Present Simple, will + verbo."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 9.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "For / Since",
+      "pregunta": "We have lived here ___ 2018. (Practice 13)",
+      "traduccion": "Hemos vivido aquí desde 2018.",
+      "respuesta": "since",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "since",
+        "for",
+        "ago",
+        "from"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'Since' indica el punto exacto de inicio."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: How long have you studied at your school? (Practice 13)",
+      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
+      "respuesta": "I have studied here for three years.",
+      "opciones": [
+        "I have studied here for three years.",
+        "I study tomorrow.",
+        "If it rains, I stay.",
+        "It is too hot."
+      ],
+      "explicacion": "'For' indica duración de tiempo."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Present Perfect",
+      "pregunta": "I ___ visited three provinces in Ecuador. (Practice 14)",
+      "traduccion": "He visitado tres provincias en Ecuador.",
+      "respuesta": "have",
+      "opciones": [
+        "have",
+        "has",
+        "am",
+        "was"
+      ],
+      "explicacion": "Present Perfect con 'I' usa 'have + participio'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 9.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "First Conditional",
+      "pregunta": "If it rains tomorrow, we ___ stay at home. (Practice 14)",
+      "traduccion": "Si llueve mañana, nos quedaremos en casa.",
+      "respuesta": "will",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "will",
+        "would",
+        "did",
+        "are"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "First Conditional: If + Present Simple, will + verbo."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "For / Since",
+      "pregunta": "We have lived here ___ 2018. (Practice 14)",
+      "traduccion": "Hemos vivido aquí desde 2018.",
+      "respuesta": "since",
+      "opciones": [
+        "since",
+        "for",
+        "ago",
+        "from"
+      ],
+      "explicacion": "'Since' indica el punto exacto de inicio."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: How long have you studied at your school? (Practice 14)",
+      "traduccion": "Responde: ¿Cuánto tiempo has estudiado en tu colegio?",
+      "respuesta": "I have studied here for three years.",
+      "opciones": [
+        "I have studied here for three years.",
+        "I study tomorrow.",
+        "If it rains, I stay.",
+        "It is too hot."
+      ],
+      "explicacion": "'For' indica duración de tiempo."
     }
   ],
   "10.º Grado": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 10.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Used to",
+      "pregunta": "When I was a child, I ___ play with toys. (Practice 12)",
+      "traduccion": "Cuando era niño, solía jugar con juguetes.",
+      "respuesta": "used to",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "used to",
+        "use to",
+        "am used to",
+        "using to"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 10.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 10.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 10.º Grado]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 10.º Grado]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 10.º Grado]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'Used to' expresa hábitos del pasado."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 10.º Grado]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What would you do if you could visit any country? (Practice 12)",
+      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
+      "respuesta": "If I could visit any country, I would go to Japan.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "If I could visit any country, I would go to Japan.",
+        "I used to play soccer.",
+        "Coffee is grown here.",
+        "Turn off the lights."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "Second Conditional usa 'could' y 'would'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 10.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Second Conditional",
+      "pregunta": "If I ___ a million dollars, I would travel. (Practice 13)",
+      "traduccion": "Si tuviera un millón de dólares, viajaría.",
+      "respuesta": "had",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "had",
+        "have",
+        "will have",
+        "would have"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Passive Voice",
+      "pregunta": "Coffee ___ grown in Ecuador. (Practice 13)",
+      "traduccion": "El café es cultivado en Ecuador.",
+      "respuesta": "is",
+      "opciones": [
+        "is",
+        "are",
+        "has",
+        "did"
+      ],
+      "explicacion": "Voz pasiva presente singular: 'is + participio'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 10.º Grado]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Used to",
+      "pregunta": "When I was a child, I ___ play with toys. (Practice 13)",
+      "traduccion": "Cuando era niño, solía jugar con juguetes.",
+      "respuesta": "used to",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "used to",
+        "use to",
+        "am used to",
+        "using to"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'Used to' expresa hábitos del pasado."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What would you do if you could visit any country? (Practice 13)",
+      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
+      "respuesta": "If I could visit any country, I would go to Japan.",
+      "opciones": [
+        "If I could visit any country, I would go to Japan.",
+        "I used to play soccer.",
+        "Coffee is grown here.",
+        "Turn off the lights."
+      ],
+      "explicacion": "Second Conditional usa 'could' y 'would'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 10.º Grado]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "Second Conditional",
+      "pregunta": "If I ___ a million dollars, I would travel. (Practice 14)",
+      "traduccion": "Si tuviera un millón de dólares, viajaría.",
+      "respuesta": "had",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "had",
+        "have",
+        "will have",
+        "would have"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "Second Conditional: If + Past Simple, would + verbo."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Passive Voice",
+      "pregunta": "Coffee ___ grown in Ecuador. (Practice 14)",
+      "traduccion": "El café es cultivado en Ecuador.",
+      "respuesta": "is",
+      "opciones": [
+        "is",
+        "are",
+        "has",
+        "did"
+      ],
+      "explicacion": "Voz pasiva presente singular: 'is + participio'."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Used to",
+      "pregunta": "When I was a child, I ___ play with toys. (Practice 14)",
+      "traduccion": "Cuando era niño, solía jugar con juguetes.",
+      "respuesta": "used to",
+      "opciones": [
+        "used to",
+        "use to",
+        "am used to",
+        "using to"
+      ],
+      "explicacion": "'Used to' expresa hábitos del pasado."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: What would you do if you could visit any country? (Practice 14)",
+      "traduccion": "Responde: ¿Qué harías si pudieras visitar cualquier país?",
+      "respuesta": "If I could visit any country, I would go to Japan.",
+      "opciones": [
+        "If I could visit any country, I would go to Japan.",
+        "I used to play soccer.",
+        "Coffee is grown here.",
+        "Turn off the lights."
+      ],
+      "explicacion": "Second Conditional usa 'could' y 'would'."
     }
   ],
   "1.º Bachillerato": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 1.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Gerund vs Infinitive",
+      "pregunta": "He enjoys ___ podcasts in English. (Practice 12)",
+      "traduccion": "Él disfruta escuchar podcasts en inglés.",
+      "respuesta": "listening to",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "listening to",
+        "to listen",
+        "listen",
+        "listened"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 1.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 1.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 1.º Bachillerato]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 1.º Bachillerato]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 1.º Bachillerato]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 1.º Bachillerato]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: Why is learning English important? (Practice 12)",
+      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
+      "respuesta": "It opens opportunities for university and international jobs.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "It opens opportunities for university and international jobs.",
+        "The train had left.",
+        "She enjoys listening to music.",
+        "Despite the rain, we went."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "Argumentación clara en nivel B1."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Past Perfect",
+      "pregunta": "When we arrived, the train ___ already left. (Practice 13)",
+      "traduccion": "Cuando llegamos, el tren ya había salido.",
+      "respuesta": "had",
+      "opciones": [
+        "had",
+        "has",
+        "was",
+        "did"
+      ],
+      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 1.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Reported Speech",
+      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 13)",
+      "traduccion": "Ella dijo que estaba cansada.",
+      "respuesta": "was",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "was",
+        "is",
+        "will be",
+        "has"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 1.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Gerund vs Infinitive",
+      "pregunta": "He enjoys ___ podcasts in English. (Practice 13)",
+      "traduccion": "Él disfruta escuchar podcasts en inglés.",
+      "respuesta": "listening to",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "listening to",
+        "to listen",
+        "listen",
+        "listened"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: Why is learning English important? (Practice 13)",
+      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
+      "respuesta": "It opens opportunities for university and international jobs.",
+      "opciones": [
+        "It opens opportunities for university and international jobs.",
+        "The train had left.",
+        "She enjoys listening to music.",
+        "Despite the rain, we went."
+      ],
+      "explicacion": "Argumentación clara en nivel B1."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Past Perfect",
+      "pregunta": "When we arrived, the train ___ already left. (Practice 14)",
+      "traduccion": "Cuando llegamos, el tren ya había salido.",
+      "respuesta": "had",
+      "opciones": [
+        "had",
+        "has",
+        "was",
+        "did"
+      ],
+      "explicacion": "Past Perfect ('had + participio') indica una acción anterior en pasado."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 1.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "Reported Speech",
+      "pregunta": "Direct: 'I am tired.' → She said she ___ tired. (Practice 14)",
+      "traduccion": "Ella dijo que estaba cansada.",
+      "respuesta": "was",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "was",
+        "is",
+        "will be",
+        "has"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "En Reported Speech el presente retrocede a pasado ('was')."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Gerund vs Infinitive",
+      "pregunta": "He enjoys ___ podcasts in English. (Practice 14)",
+      "traduccion": "Él disfruta escuchar podcasts en inglés.",
+      "respuesta": "listening to",
+      "opciones": [
+        "listening to",
+        "to listen",
+        "listen",
+        "listened"
+      ],
+      "explicacion": "El verbo 'enjoy' siempre exige gerundio ('-ing')."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Interview",
+      "pregunta": "Answer: Why is learning English important? (Practice 14)",
+      "traduccion": "Responde: ¿Por qué es importante aprender inglés?",
+      "respuesta": "It opens opportunities for university and international jobs.",
+      "opciones": [
+        "It opens opportunities for university and international jobs.",
+        "The train had left.",
+        "She enjoys listening to music.",
+        "Despite the rain, we went."
+      ],
+      "explicacion": "Argumentación clara en nivel B1."
     }
   ],
   "2.º Bachillerato": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 2.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Idioms",
+      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 12)",
+      "traduccion": "¡Aprobar el examen fue pan comido!",
+      "respuesta": "piece of cake",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "piece of cake",
+        "break a leg",
+        "under the weather",
+        "once in a blue moon"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 2.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 2.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 2.º Bachillerato]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 2.º Bachillerato]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 2.º Bachillerato]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'A piece of cake' significa algo muy fácil."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 2.º Bachillerato]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: What are the pros and cons of social media? (Practice 12)",
+      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
+      "respuesta": "They keep us connected, however they can be a distraction.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "They keep us connected, however they can be a distraction.",
+        "If I had studied, I would have passed.",
+        "I wish I could fly.",
+        "It was a piece of cake."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "'However' introduce un contraste formal."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Third Conditional",
+      "pregunta": "If I ___ studied harder, I would have passed. (Practice 13)",
+      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
+      "respuesta": "had",
+      "opciones": [
+        "had",
+        "have",
+        "would",
+        "did"
+      ],
+      "explicacion": "Third Conditional: If + had + participio, would have + participio."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 2.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Be used to",
+      "pregunta": "I am used to ___ early for school. (Practice 13)",
+      "traduccion": "Estoy acostumbrado a despertarme temprano.",
+      "respuesta": "waking up",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "waking up",
+        "wake up",
+        "woke up",
+        "waken"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 2.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Idioms",
+      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 13)",
+      "traduccion": "¡Aprobar el examen fue pan comido!",
+      "respuesta": "piece of cake",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "piece of cake",
+        "break a leg",
+        "under the weather",
+        "once in a blue moon"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "'A piece of cake' significa algo muy fácil."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: What are the pros and cons of social media? (Practice 13)",
+      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
+      "respuesta": "They keep us connected, however they can be a distraction.",
+      "opciones": [
+        "They keep us connected, however they can be a distraction.",
+        "If I had studied, I would have passed.",
+        "I wish I could fly.",
+        "It was a piece of cake."
+      ],
+      "explicacion": "'However' introduce un contraste formal."
+    },
+    {
+      "modalidad": "completar",
+      "tema": "Third Conditional",
+      "pregunta": "If I ___ studied harder, I would have passed. (Practice 14)",
+      "traduccion": "Si hubiera estudiado más duro, habría aprobado.",
+      "respuesta": "had",
+      "opciones": [
+        "had",
+        "have",
+        "would",
+        "did"
+      ],
+      "explicacion": "Third Conditional: If + had + participio, would have + participio."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 2.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "Be used to",
+      "pregunta": "I am used to ___ early for school. (Practice 14)",
+      "traduccion": "Estoy acostumbrado a despertarme temprano.",
+      "respuesta": "waking up",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "waking up",
+        "wake up",
+        "woke up",
+        "waken"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "'Be used to' va seguido de gerundio ('-ing')."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Idioms",
+      "pregunta": "Passing the exam was a ___! It was super easy. (Practice 14)",
+      "traduccion": "¡Aprobar el examen fue pan comido!",
+      "respuesta": "piece of cake",
+      "opciones": [
+        "piece of cake",
+        "break a leg",
+        "under the weather",
+        "once in a blue moon"
+      ],
+      "explicacion": "'A piece of cake' significa algo muy fácil."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Diagnosis",
+      "pregunta": "Answer: What are the pros and cons of social media? (Practice 14)",
+      "traduccion": "Responde: ¿Cuáles son los pros y contras de las redes sociales?",
+      "respuesta": "They keep us connected, however they can be a distraction.",
+      "opciones": [
+        "They keep us connected, however they can be a distraction.",
+        "If I had studied, I would have passed.",
+        "I wish I could fly.",
+        "It was a piece of cake."
+      ],
+      "explicacion": "'However' introduce un contraste formal."
     }
   ],
   "3.º Bachillerato": [
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 6 • 3.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Phrasal Verbs",
+      "pregunta": "We need to ___ a creative solution. (Practice 12)",
+      "traduccion": "Necesitamos idear una solución creativa.",
+      "respuesta": "come up with",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "come up with",
+        "put up with",
+        "get away with",
+        "run out of"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 7 • 3.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
-      "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
-      ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Preguntar': [Práctica 7 • 3.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Preguntar':",
-      "respuesta": "Ask",
-      "traduccionRespuesta": "Preguntar",
-      "opciones": [
-        {
-          "en": "Ask",
-          "es": "Preguntar"
-        },
-        {
-          "en": "Answer",
-          "es": "Responder"
-        },
-        {
-          "en": "Listen",
-          "es": "Escuchar"
-        },
-        {
-          "en": "Close",
-          "es": "Cerrar"
-        }
-      ],
-      "explicacion": "'Ask' significa preguntar o pedir, y su opuesto directo es 'Answer' (responder)."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: English ___ an international language. [Práctica 7 • 3.º Bachillerato]",
-      "traduccion": "Completa: El inglés es un idioma internacional.",
-      "respuesta": "is",
-      "traduccionRespuesta": "es",
-      "opciones": [
-        {
-          "en": "is",
-          "es": "es (singular)"
-        },
-        {
-          "en": "are",
-          "es": "son (plural)"
-        },
-        {
-          "en": "am",
-          "es": "soy"
-        },
-        {
-          "en": "have",
-          "es": "tiene"
-        }
-      ],
-      "explicacion": "Los idiomas ('English', 'Spanish') son sustantivos singulares incontables, por lo que llevan el verbo 'is'."
-    },
-    {
-      "modalidad": "completar",
-      "tema": "Grammar • Gramática",
-      "pregunta": "Complete: We ___ ready to practice today. [Práctica 7 • 3.º Bachillerato]",
-      "traduccion": "Completa: Nosotros estamos listos para practicar hoy.",
-      "respuesta": "are",
-      "traduccionRespuesta": "estamos",
-      "opciones": [
-        {
-          "en": "are",
-          "es": "estamos (We/You/They)"
-        },
-        {
-          "en": "is",
-          "es": "está"
-        },
-        {
-          "en": "am",
-          "es": "estoy"
-        },
-        {
-          "en": "does",
-          "es": "auxiliar"
-        }
-      ],
-      "explicacion": "Con el pronombre plural 'We' (nosotros/as), el verbo To Be en presente siempre es 'are'."
-    },
-    {
-      "modalidad": "seleccion",
-      "tema": "Polite Expressions • Cortesía",
-      "pregunta": "How do you ask someone politely to repeat? [Práctica 7 • 3.º Bachillerato]",
-      "traduccion": "¿Cómo pides con educación que alguien repita algo?",
-      "respuesta": "Could you repeat that, please?",
-      "traduccionRespuesta": "¿Podría repetir eso, por favor?",
-      "opciones": [
-        {
-          "en": "Could you repeat that, please?",
-          "es": "¿Podría repetir eso, por favor?"
-        },
-        {
-          "en": "Say it again now!",
-          "es": "¡Dilo de nuevo ahora!"
-        },
-        {
-          "en": "What you say?",
-          "es": "Gramática incorrecta"
-        },
-        {
-          "en": "I no understand.",
-          "es": "Gramática incorrecta"
-        }
-      ],
-      "explicacion": "El verbo modal 'Could' suaviza las peticiones en inglés y las vuelve muy educadas en clase o conversaciones reales."
+      "explicacion": "'Come up with' significa proponer o idear."
     },
     {
       "modalidad": "oral",
-      "tema": "Oral Diagnosis • Diagnóstico",
-      "pregunta": "How do you answer: 'What is your favorite subject at school?' [Práctica 7 • 3.º Bachillerato]",
-      "traduccion": "¿Cómo respondes a: '¿Cuál es tu materia favorita en la escuela/colegio?'?",
-      "respuesta": "My favorite subject is English.",
-      "traduccionRespuesta": "Mi materia favorita es Inglés.",
+      "tema": "Oral Job Interview",
+      "pregunta": "Answer: Where do you see yourself in five years? (Practice 12)",
+      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
+      "respuesta": "In five years, I will have completed my university degree.",
       "opciones": [
-        {
-          "en": "My favorite subject is English.",
-          "es": "Mi materia favorita es Inglés."
-        },
-        {
-          "en": "I go to school at seven.",
-          "es": "Voy a la escuela a las siete."
-        },
-        {
-          "en": "Yes, I have a pencil.",
-          "es": "Sí, tengo un lápiz."
-        },
-        {
-          "en": "Today is Monday.",
-          "es": "Hoy es lunes."
-        }
+        "In five years, I will have completed my university degree.",
+        "I graduated yesterday.",
+        "What I need is rest.",
+        "Notwithstanding the cost, we bought it."
       ],
-      "explicacion": "Recuerda que los nombres de idiomas como 'English' siempre se escriben con mayúscula inicial en inglés."
+      "explicacion": "Respuesta profesional usando Future Perfect."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a place? [Práctica 7 • 3.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por un lugar?",
-      "respuesta": "Where",
-      "traduccionRespuesta": "Dónde",
+      "tema": "Future Perfect",
+      "pregunta": "By next July, I ___ graduated from high school. (Practice 13)",
+      "traduccion": "Para el próximo julio, me habré graduado.",
+      "respuesta": "will have",
       "opciones": [
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "When",
-          "es": "Cuándo"
-        },
-        {
-          "en": "Who",
-          "es": "Quién"
-        },
-        {
-          "en": "Why",
-          "es": "Por qué"
-        }
+        "will have",
+        "will be",
+        "have",
+        "am going"
       ],
-      "explicacion": "Guía rápida de Wh-questions: 'Where' (dónde - lugar), 'When' (cuándo - tiempo), 'Who' (quién - persona) y 'Why' (por qué - razón)."
+      "explicacion": "Future Perfect: 'will have + participio pasado'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Question Words • Preguntas",
-      "pregunta": "Which question word asks about a reason? [Práctica 7 • 3.º Bachillerato]",
-      "traduccion": "¿Qué palabra interrogativa pregunta por una razón o motivo?",
-      "respuesta": "Why",
-      "traduccionRespuesta": "Por qué",
+      "tema": "Academic Reporting",
+      "pregunta": "It is ___ that exercise improves mental health. (Practice 13)",
+      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
+      "respuesta": "believed",
       "opciones": [
-        {
-          "en": "Why",
-          "es": "Por qué"
-        },
-        {
-          "en": "Where",
-          "es": "Dónde"
-        },
-        {
-          "en": "What",
-          "es": "Qué / Cuál"
-        },
-        {
-          "en": "How",
-          "es": "Cómo"
-        }
+        "believed",
+        "believe",
+        "believing",
+        "to believe"
       ],
-      "explicacion": "'Why' se usa para preguntar '¿Por qué?', y normalmente respondemos usando 'Because...' (Porque...)."
+      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
     },
     {
       "modalidad": "seleccion",
-      "tema": "Vocabulary • Vocabulario",
-      "pregunta": "Select the correct English translation for 'Aprender': [Práctica 8 • 3.º Bachillerato]",
-      "traduccion": "Selecciona la traducción correcta en inglés para 'Aprender':",
-      "respuesta": "Learn",
-      "traduccionRespuesta": "Aprender",
+      "tema": "Phrasal Verbs",
+      "pregunta": "We need to ___ a creative solution. (Practice 13)",
+      "traduccion": "Necesitamos idear una solución creativa.",
+      "respuesta": "come up with",
       "opciones": [
-        {
-          "en": "Learn",
-          "es": "Aprender"
-        },
-        {
-          "en": "Teach",
-          "es": "Enseñar"
-        },
-        {
-          "en": "Forget",
-          "es": "Olvidar"
-        },
-        {
-          "en": "Sleep",
-          "es": "Dormir"
-        }
+        "come up with",
+        "put up with",
+        "get away with",
+        "run out of"
       ],
-      "explicacion": "'Learn' significa aprender (acción del estudiante), mientras que 'Teach' significa enseñar (acción del docente)."
+      "explicacion": "'Come up with' significa proponer o idear."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Job Interview",
+      "pregunta": "Answer: Where do you see yourself in five years? (Practice 13)",
+      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
+      "respuesta": "In five years, I will have completed my university degree.",
+      "opciones": [
+        "In five years, I will have completed my university degree.",
+        "I graduated yesterday.",
+        "What I need is rest.",
+        "Notwithstanding the cost, we bought it."
+      ],
+      "explicacion": "Respuesta profesional usando Future Perfect."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Future Perfect",
+      "pregunta": "By next July, I ___ graduated from high school. (Practice 14)",
+      "traduccion": "Para el próximo julio, me habré graduado.",
+      "respuesta": "will have",
+      "opciones": [
+        "will have",
+        "will be",
+        "have",
+        "am going"
+      ],
+      "explicacion": "Future Perfect: 'will have + participio pasado'."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Academic Reporting",
+      "pregunta": "It is ___ that exercise improves mental health. (Practice 14)",
+      "traduccion": "Se cree que el ejercicio mejora la salud mental.",
+      "respuesta": "believed",
+      "opciones": [
+        "believed",
+        "believe",
+        "believing",
+        "to believe"
+      ],
+      "explicacion": "Estructura académica impersonal: 'It is believed that...'."
+    },
+    {
+      "modalidad": "seleccion",
+      "tema": "Phrasal Verbs",
+      "pregunta": "We need to ___ a creative solution. (Practice 14)",
+      "traduccion": "Necesitamos idear una solución creativa.",
+      "respuesta": "come up with",
+      "opciones": [
+        "come up with",
+        "put up with",
+        "get away with",
+        "run out of"
+      ],
+      "explicacion": "'Come up with' significa proponer o idear."
+    },
+    {
+      "modalidad": "oral",
+      "tema": "Oral Job Interview",
+      "pregunta": "Answer: Where do you see yourself in five years? (Practice 14)",
+      "traduccion": "Responde: ¿Dónde te ves en cinco años?",
+      "respuesta": "In five years, I will have completed my university degree.",
+      "opciones": [
+        "In five years, I will have completed my university degree.",
+        "I graduated yesterday.",
+        "What I need is rest.",
+        "Notwithstanding the cost, we bought it."
+      ],
+      "explicacion": "Respuesta profesional usando Future Perfect."
     }
   ]
 };

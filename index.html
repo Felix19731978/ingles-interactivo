@@ -32,18 +32,69 @@
                 </svg>
                 <div class="brand-text">
                     <h1>English Interactive</h1>
-                    <span class="badge">Educación General Básica y Bachillerato (A1 – B1)</span>
+                    <span class="badge">Educación General Básica y Bachillerato (Pre-A1 – B1)</span>
                 </div>
             </div>
             
             <div class="header-actions">
-                <button id="btnInstalarApp" class="btn-instalar oculto" title="Instalar aplicación en este dispositivo">📲 Instalar App</button>
-                <button id="btnAbrirQR" class="btn-qr" title="Compartir con estudiantes">📱 Compartir App</button>
+                <span id="badgeEstudianteActivo" class="student-pill oculto">👤 Estudiante</span>
+                <button id="btnMusica" class="btn-qr" title="Activar o silenciar música ambiental de estudio">🎵 Música: OFF</button>
+                <button id="btnEstadisticas" class="btn-qr" title="Ver estadísticas de participación">📊 Participación</button>
+                <button id="btnInstalarApp" class="btn-instalar oculto" title="Instalar aplicación">📲 Instalar App</button>
+                <button id="btnAbrirQR" class="btn-qr" title="Compartir con estudiantes">📱 Compartir</button>
                 <button id="btnVolverInicio" class="btn-nav oculto">← Cambiar de Grado</button>
             </div>
         </div>
     </header>
 
+    <!-- Modal Obligatorio: Registro de Nombre del Estudiante antes de iniciar práctica -->
+    <div id="modalNombre" class="modal-overlay oculto">
+        <div class="modal-card">
+            <button id="btnCerrarNombre" class="btn-cerrar-modal" aria-label="Cerrar">✕</button>
+            <div class="modal-icon">🎓</div>
+            <h3>Registro de Participación</h3>
+            <p class="modal-desc">Ingresa tu <strong>nombre y apellido</strong> antes de iniciar la práctica en <strong id="nombreGradoModal">el aula</strong>:</p>
+            <div class="nombre-form-box">
+                <input type="text" id="inputNombreEstudiante" placeholder="Ej: María Fernanda López" maxlength="60" autocomplete="name">
+                <p id="errorNombre" class="error-texto oculto">⚠️ Por favor, escribe tu nombre para poder empezar.</p>
+                <button id="btnConfirmarInicio" class="btn-primary btn-full">🚀 Comenzar Práctica</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Estadísticas de Participación -->
+    <div id="modalEstadisticas" class="modal-overlay oculto">
+        <div class="modal-card modal-stats">
+            <button id="btnCerrarStats" class="btn-cerrar-modal" aria-label="Cerrar">✕</button>
+            <div class="modal-icon">📊</div>
+            <h3>Estadísticas de Participación</h3>
+            <p class="modal-desc">Registro de estudiantes que han practicado en este dispositivo:</p>
+            
+            <div class="stats-resumen-grid">
+                <div class="stat-card-mini">
+                    <strong id="statTotalEstudiantes">0</strong>
+                    <span>Estudiantes</span>
+                </div>
+                <div class="stat-card-mini">
+                    <strong id="statTotalSesiones">0</strong>
+                    <span>Prácticas</span>
+                </div>
+                <div class="stat-card-mini">
+                    <strong id="statPromedioGlobal">0%</strong>
+                    <span>Promedio</span>
+                </div>
+            </div>
+
+            <div class="historial-container">
+                <h4>Historial reciente de participación</h4>
+                <div id="listaHistorialParticipacion" class="historial-lista">
+                    <p class="sin-datos">Aún no hay prácticas registradas. ¡Sé el primero en participar!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal QR -->
     <div id="modalQR" class="modal-overlay oculto">
         <div class="modal-card">
             <button id="btnCerrarQR" class="btn-cerrar-modal" aria-label="Cerrar">✕</button>
@@ -70,67 +121,163 @@
                         <span class="reglas-icono">🌟</span>
                         <span>
                             <strong>Reglas de Oro del Inglés</strong>
-                            <small>Guía rápida interactiva</small>
+                            <small>15 pilares + pronunciación</small>
                         </span>
                     </span>
                     <span id="flechaReglas" class="reglas-flecha">▼</span>
                 </button>
 
                 <div id="panelContenidoReglas" class="reglas-contenido">
+                    <p class="reglas-intro">Haz clic en cada regla para desplegar su explicación y ejemplos:</p>
+
                     <div class="regla-item">
-                        <button type="button" class="regla-titulo" data-regla="0">1. Estructura básica: S + V + C <span>+</span></button>
+                        <button type="button" class="regla-titulo">1. El sujeto es obligatorio (Nunca se omite) <span>+</span></button>
                         <div class="regla-detalle oculto">
-                            En inglés casi siempre se ordena: <strong>Sujeto + Verbo + Complemento</strong>.<br>
-                            <em>Ej: She studies English.</em> (Ella estudia inglés). Nunca omitas el sujeto (<em>It is raining</em>, no <em>Is raining</em>).
+                            A diferencia del español, donde decimos <em>"Llueve"</em> o <em>"Somos amigos"</em>, en inglés toda oración necesita un sujeto explícito (un sustantivo o pronombre: <strong>I, you, he, she, it, we, they</strong>).<br>
+                            • Cuando no hay una persona realizando la acción, se usa <strong>It</strong>: <em>"It is raining"</em> (Está lloviendo), <em>"It is late"</em> (Es tarde).
                         </div>
                     </div>
 
                     <div class="regla-item">
-                        <button type="button" class="regla-titulo" data-regla="1">2. Tercera persona (+s / +es) <span>+</span></button>
+                        <button type="button" class="regla-titulo">2. Orden fijo de la oración (SVO) <span>+</span></button>
                         <div class="regla-detalle oculto">
-                            En Presente Simple, con <strong>He, She, It</strong> agrega <strong>-s</strong> o <strong>-es</strong> al verbo afirmativo.<br>
-                            <em>Ej: He works / She watches TV.</em>
+                            La estructura básica estándar es: <strong>Sujeto + Verbo + Objeto/Complemento</strong>.<br>
+                            • Afirmativa: <em>She (S) drinks (V) coffee (O).</em><br>
+                            • <strong>Adjetivos antes del sustantivo:</strong> Siempre van antes de la cosa que describen y no tienen plural ni género: <em>"a red car"</em> (un carro rojo), <em>"two red cars"</em> (dos carros rojos, nunca <em>reds</em>).
                         </div>
                     </div>
 
                     <div class="regla-item">
-                        <button type="button" class="regla-titulo" data-regla="2">3. Adjetivos antes del sustantivo <span>+</span></button>
+                        <button type="button" class="regla-titulo">3. Uso de auxiliares para preguntar y negar <span>+</span></button>
                         <div class="regla-detalle oculto">
-                            El adjetivo va <strong>antes</strong> del sustantivo y <strong>no tiene plural</strong>.<br>
-                            <em>Ej: Red cars</em> (Carros rojos), nunca <em>cars reds</em>.
+                            • <strong>Verbo To Be y modales (can, should, must):</strong> Se niegan agregando <em>not</em> y preguntan invirtiendo el orden (<em>"Are you ready?"</em>, <em>"She cannot go"</em>).<br>
+                            • <strong>Resto de verbos:</strong> Usan <strong>do / does</strong> (presente) y <strong>did</strong> (pasado). Con el auxiliar, el verbo principal vuelve a su forma base:<br>
+                            — <em>"Do you work here?"</em> / <em>"She doesn't work here"</em> (sin la -s).<br>
+                            — <em>"Did you go?"</em> / <em>"I didn't go"</em> (<em>go</em> queda en base porque <em>did</em> ya marca el pasado).
                         </div>
                     </div>
 
                     <div class="regla-item">
-                        <button type="button" class="regla-titulo" data-regla="3">4. Auxiliares Do / Does / Did <span>+</span></button>
+                        <button type="button" class="regla-titulo">4. La «-s» de tercera persona en Presente <span>+</span></button>
                         <div class="regla-detalle oculto">
-                            Para preguntar o negar sin verbo <em>To Be</em>, usa <strong>Do/Does</strong> (presente) o <strong>Did</strong> (pasado), y el verbo principal vuelve a su forma base.<br>
-                            <em>Ej: Did you go?</em> (¿Fuiste?).
+                            En Presente Simple (rutinas o hechos generales), cuando el sujeto es <strong>he, she, it</strong> (o un nombre singular), al verbo afirmativo se le agrega <strong>-s</strong> o <strong>-es</strong>:<br>
+                            • <em>I play / You play / We play</em> → <strong>He plays / She watches / It works</strong>.
                         </div>
                     </div>
 
                     <div class="regla-item">
-                        <button type="button" class="regla-titulo" data-regla="4">5. Artículos A vs. An <span>+</span></button>
+                        <button type="button" class="regla-titulo">5. Tiempos verbales esenciales (Los 5 clave) <span>+</span></button>
                         <div class="regla-detalle oculto">
-                            Usa <strong>a</strong> antes de sonido consonante (<em>a book</em>) y <strong>an</strong> antes de sonido vocal (<em>an apple, an hour</em>).
+                            • <strong>Present Simple:</strong> Hábitos y verdades (<em>"I study English"</em>).<br>
+                            • <strong>Present Continuous (be + -ing):</strong> Ocurre ahora mismo o planes cercanos (<em>"I am studying right now"</em>).<br>
+                            • <strong>Past Simple:</strong> Acciones terminadas (<em>"I studied yesterday"</em>). Verbos regulares (-ed) e irregulares (<em>go → went, see → saw</em>).<br>
+                            • <strong>Future (will vs. going to):</strong> <em>Going to</em> para planes decididos (<em>"I am going to travel"</em>); <em>will</em> para decisiones espontáneas o predicciones (<em>"I will help you"</em>).<br>
+                            • <strong>Present Perfect (have/has + participio):</strong> Experiencias o acciones que conectan con el presente (<em>"I have visited Quito"</em>).
                         </div>
                     </div>
 
                     <div class="regla-item">
-                        <button type="button" class="regla-titulo" data-regla="5">6. Pronombre "I" siempre en mayúscula <span>+</span></button>
+                        <button type="button" class="regla-titulo">6. Contables e incontables (A/An, Much/Many) <span>+</span></button>
                         <div class="regla-detalle oculto">
-                            La palabra <strong>I</strong> (yo) siempre se escribe con mayúscula sin importar su lugar en la oración.<br>
-                            <em>Ej: My friend and I play soccer.</em>
+                            • <strong>A / An:</strong> Solo con sustantivos singulares y contables (<em>"a book"</em>, <em>"an apple"</em> — <em>an</em> va antes de sonido vocal).<br>
+                            • <strong>Much / Little:</strong> Para cosas incontables (agua, dinero, tiempo: <em>"How much money?"</em>).<br>
+                            • <strong>Many / Few:</strong> Para cosas contables (libros, personas, días: <em>"How many friends?"</em>).
                         </div>
                     </div>
 
                     <div class="regla-item">
-                        <button type="button" class="regla-titulo" data-regla="6">7. Preposiciones In / On / At <span>+</span></button>
+                        <button type="button" class="regla-titulo">7. Preposiciones de tiempo y lugar (In, On, At) <span>+</span></button>
                         <div class="regla-detalle oculto">
-                            <strong>In:</strong> meses, años, países (<em>in May</em>).<br>
-                            <strong>On:</strong> días y fechas (<em>on Monday</em>).<br>
-                            <strong>At:</strong> horas exactas (<em>at 7:00 AM</em>).
+                            Se organizan de lo más general a lo más específico:<br>
+                            • <strong>IN (amplio):</strong> Meses, años, estaciones, países, ciudades y espacios cerrados (<em>in 2026, in July, in Ecuador, in the box</em>).<br>
+                            • <strong>ON (medio):</strong> Días de la semana, fechas exactas y superficies (<em>on Monday, on December 9th, on the table</em>).<br>
+                            • <strong>AT (puntual):</strong> Horas exactas y lugares específicos (<em>at 7:00 AM, at night, at the door, at school</em>).
                         </div>
+                    </div>
+
+                    <div class="regla-item regla-destacada">
+                        <button type="button" class="regla-titulo">⭐ Extra: Pronunciación vs. Escritura <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            El inglés <strong>no es un idioma fonético</strong> (no se lee exactamente como se escribe). La misma letra puede sonar distinto según la palabra (<em>cat, car, cake</em>). Por eso, cada vez que aprendas una palabra nueva, escucha su pronunciación en lugar de leerla con reglas del español.
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo">8. Infinitivo (to + verbo) vs. Gerundio (-ing) <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            • <strong>Verbos que exigen -ing:</strong> <em>enjoy, finish, avoid, mind, suggest</em> (<em>"I enjoy reading"</em> — nunca <em>"I enjoy to read"</em>).<br>
+                            • <strong>Verbos que exigen to:</strong> <em>want, decide, hope, plan, need, promise</em> (<em>"I want to travel"</em>).<br>
+                            • <strong>Tras cualquier preposición</strong> (<em>for, about, without, in, of</em>), el verbo siempre lleva <strong>-ing</strong>: <em>"Thank you for helping me"</em>, <em>"I'm good at cooking"</em>.
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo">9. Comparativos y Superlativos <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            • <strong>Adjetivos cortos (1 sílaba):</strong> Se agrega <strong>-er</strong> (más... que) y <strong>-est</strong> (el más...): <em>fast → faster than / the fastest</em>.<br>
+                            • <strong>Adjetivos largos (2+ sílabas):</strong> Se usa <strong>more</strong> y <strong>the most</strong>: <em>expensive → more expensive than / the most expensive</em>.<br>
+                            • <strong>Irregulares obligatorios:</strong> <em>good → better / the best</em>; <em>bad → worse / the worst</em>.
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo">10. Los 4 Condicionales (If...) <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            • <strong>Zero Conditional (Verdades):</strong> If + presente, presente (<em>"If you heat ice, it melts"</em>).<br>
+                            • <strong>First Conditional (Futuro probable):</strong> If + presente, will + verbo (<em>"If it rains, I will stay home"</em>).<br>
+                            • <strong>Second Conditional (Imaginario hoy):</strong> If + pasado simple, would + verbo (<em>"If I won the lottery, I would buy a house"</em>).<br>
+                            • <strong>Third Conditional (Arrepentimientos):</strong> If + had + participio, would have + participio (<em>"If I had studied, I would have passed"</em>).
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo">11. Verbos Modales (3 reglas estrictas) <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            Palabras como <em>can, could, may, might, should, must, would</em>:<br>
+                            1. Nunca llevan <strong>-s</strong> en tercera persona (<em>"She can swim"</em>, nunca <em>cans</em>).<br>
+                            2. El verbo que les sigue va en forma base sin <strong>to</strong> (<em>"You must go"</em>, nunca <em>must to go</em>).<br>
+                            3. No usan <em>do/does/did</em> para negar ni preguntar (<em>"Should I call him?"</em>, <em>"You shouldn't smoke"</em>).
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo">12. Voz Pasiva (Passive Voice) <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            Se usa cuando importa más la acción o el objeto que quién la realizó: <strong>Verbo To Be + Participio pasado</strong>.<br>
+                            • Activa: <em>"Shakespeare wrote Hamlet."</em><br>
+                            • Pasiva: <em>"Hamlet was written by Shakespeare."</em>
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo">13. Phrasal Verbs (Verbos compuestos) <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            Cambian por completo su significado al combinarse con una preposición o adverbio: <em>look</em> = mirar, pero <strong>look for</strong> = buscar, <strong>look after</strong> = cuidar, <strong>look up to</strong> = admirar. Se aprenden en contexto.
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo">14. Reported Speech (Estilo indirecto) <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            Cuando cuentas lo que otra persona dijo, los tiempos verbales retroceden un paso hacia el pasado:<br>
+                            • Directo: <em>"I am tired"</em> (Presente).<br>
+                            • Indirecto: <em>"He said that he was tired"</em> (Pasado).
+                        </div>
+                    </div>
+
+                    <div class="regla-item">
+                        <button type="button" class="regla-titulo">15. Pronombres Relativos (Who, Which, That...) <span>+</span></button>
+                        <div class="regla-detalle oculto">
+                            Sirven para unir dos ideas sin repetir palabras:<br>
+                            • <strong>who:</strong> personas (<em>"The woman who lives here..."</em>)<br>
+                            • <strong>which:</strong> cosas o animales<br>
+                            • <strong>that:</strong> personas o cosas (en cláusulas esenciales)<br>
+                            • <strong>where:</strong> lugares • <strong>whose:</strong> posesión
+                        </div>
+                    </div>
+
+                    <div class="reglas-cierre">
+                        Con estas <strong>15 áreas gramaticales</strong> cubres el 95 % de la gramática necesaria para comunicarte con fluidez, aprobar exámenes internacionales (TOEFL / IELTS) y leer textos complejos. El resto es vocabulario, colocaciones (<em>make a mistake</em> vs. <em>do homework</em>) y práctica auditiva.
                     </div>
                 </div>
             </div>
@@ -142,19 +289,28 @@
                 <div class="hero-banner">
                     <h2>Learn, practice, and speak English with confidence!</h2>
                     <p class="hero-es">¡Aprende, practica y habla inglés con confianza!</p>
-                    <p>Selecciona tu aula virtual con traducción al español, opciones de selección interactiva y explicación detallada en cada respuesta.</p>
+                    <p>Selecciona tu aula virtual, registra tu nombre y practica vocabulario, gramática y pronunciación con música de estudio y estadísticas en tiempo real.</p>
                     
                     <div class="info-stats">
-                        <div class="stat-pill"><span class="stat-icon">🏫</span> 13 Grados (1.º EGB – 3.º BGU)</div>
-                        <div class="stat-pill"><span class="stat-icon">🇪🇸</span> Con Traducción al Español</div>
-                        <div class="stat-pill"><span class="stat-icon">✅</span> Selección + Explicación Detallada</div>
+                        <div class="stat-pill">🏫 13 Grados (Preparatoria – 3.º BGU)</div>
+                        <div class="stat-pill">🇪🇸 Botón de Traducción Opcional</div>
+                        <div class="stat-pill">⚡ Avance Automático + Audio</div>
                     </div>
+                </div>
+
+                <!-- Tarjeta Resumen de Participación Rápida en Inicio -->
+                <div class="participacion-banner">
+                    <div class="part-info">
+                        <span>📈 <strong>Participación del Aula:</strong> <span id="inicioTotalPart">0</span> prácticas completadas</span>
+                        <span id="inicioUltimoEstudiante" class="part-ultimo">Registra tu nombre al elegir un grado para comenzar.</span>
+                    </div>
+                    <button type="button" id="btnVerStatsInicio" class="btn-secondary btn-sm">Ver Tabla de Participación</button>
                 </div>
 
                 <div class="nivel-seccion">
                     <div class="nivel-header">
-                        <span class="nivel-tag escuela">Educación General Básica (Escuela • Pre-A1 a A1)</span>
-                        <p class="nivel-sub">De 1.º a 7.º Grado • Vocabulario esencial, saludos, presente simple, rutinas y comprensión básica con traducción</p>
+                        <span class="nivel-tag escuela">Educación General Básica (Preparatoria y Escuela • Pre-A1 a A1)</span>
+                        <p class="nivel-sub">De Preparatoria (1.º) a 7.º Grado • Colores, números del 1 al 20, animales, vehículos, familia y tiempos básicos</p>
                     </div>
                     <div class="grados-grid" id="gridEscuela"></div>
                 </div>
@@ -177,7 +333,7 @@
                     </div>
                     
                     <div class="modos-practica">
-                        <span class="modo-label">Modo de práctica:</span>
+                        <span class="modo-label">Modo:</span>
                         <button class="btn-modo activo" data-cantidad="10">Rápida (10)</button>
                         <button class="btn-modo" data-cantidad="25">Intermedia (25)</button>
                         <button class="btn-modo" data-cantidad="60">Completa (60)</button>
@@ -198,42 +354,38 @@
                     <div class="card-top-meta">
                         <div class="tags-grupo">
                             <span class="tema-tag" id="temaEjercicio">Topic</span>
-                            <span class="tema-tag badge-modalidad" id="tipoEjercicioBadge">🔘 Selección Múltiple</span>
+                            <span class="tema-tag badge-modalidad" id="tipoEjercicioBadge">🔘 Selección</span>
                         </div>
-                        <button type="button" id="btnEscucharPregunta" class="btn-qr" title="Escuchar pronunciación en inglés">🔊 Escuchar en Inglés</button>
+                        <div class="card-top-btns">
+                            <button type="button" id="btnMostrarTraduccion" class="btn-traduccion" title="Mostrar u ocultar traducción al español">🇪🇸 Traducción</button>
+                            <button type="button" id="btnEscucharPregunta" class="btn-qr" title="Escuchar pronunciación en inglés">🔊 Escuchar</button>
+                        </div>
                     </div>
                     
                     <div class="enunciado-box">
                         <p id="textoPregunta" class="pregunta-texto">Loading question...</p>
-                        <p id="traduccionPregunta" class="pregunta-traduccion">🇪🇸 Traducción de la pregunta...</p>
+                        <p id="traduccionPregunta" class="pregunta-traduccion oculto">🇪🇸 Traducción de la pregunta...</p>
                     </div>
 
                     <div class="respuesta-zona">
-                        <!-- Selección Múltiple (Modo Principal en todas las aulas) -->
                         <div id="contenedorOpciones" class="opciones-grid"></div>
-
-                        <!-- Práctica Oral de Entrevista / Diagnóstico (con selección + audio opcional) -->
-                        <div id="contenedorOralExtra" class="oral-extra-box oculto">
-                            <button type="button" id="btnEscucharModelo" class="btn-secondary">🔊 Escuchar pronunciación correcta</button>
-                            <button type="button" id="btnGrabarVoz" class="btn-primary">🎙️ Practicar pronunciación con micrófono</button>
-                            <p id="estadoVoz" class="estado-voz-texto">Selecciona primero la respuesta correcta y luego escucha o practica su pronunciación.</p>
-                        </div>
                     </div>
 
+                    <!-- Retroalimentación automática breve (avanza sola a la siguiente pregunta) -->
                     <div id="cajaFeedback" class="feedback-box oculto">
                         <div class="feedback-header">
                             <span id="feedbackIcono" class="fb-icon"></span>
                             <h4 id="feedbackTitulo"></h4>
                         </div>
-                        <p id="feedbackTraduccionResp" class="fb-traduccion"></p>
                         <div id="feedbackExplicacion" class="fb-detalle"></div>
-                        <button id="btnSiguiente" class="btn-siguiente">Siguiente Actividad →</button>
+                        <p class="auto-next-msg">⏳ Pasando automáticamente a la siguiente pregunta...</p>
                     </div>
                 </div>
 
                 <div id="tarjetaResumen" class="resumen-card oculto">
                     <div class="trofeo-animado" id="iconoTrofeo">🏆</div>
                     <h2>Session Completed! • ¡Sesión Completada!</h2>
+                    <p id="resumenNombreEstudiante" class="resumen-estudiante"></p>
                     <p id="mensajeFinal" class="resumen-mensaje"></p>
                     
                     <div class="resultados-grid">
@@ -253,6 +405,7 @@
 
                     <div class="resumen-acciones">
                         <button id="btnReiniciar" class="btn-primary">🔄 Practicar de nuevo</button>
+                        <button id="btnVerStatsResumen" class="btn-secondary">📊 Ver Participación</button>
                         <button id="btnOtroGrado" class="btn-secondary">🏫 Elegir otro grado</button>
                     </div>
                 </div>
@@ -263,6 +416,7 @@
 
     <footer class="app-footer">
         <p>© 2026 English Interactive • Plataforma Educativa de Inglés para EGB y Bachillerato.</p>
+        <p class="autor-footer">Desarrollado por: <strong>Félix Coque</strong></p>
     </footer>
 
     <script src="ejercicios.js"></script>
