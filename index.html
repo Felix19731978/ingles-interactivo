@@ -38,8 +38,7 @@
                 <button id="btnAbrirReglas" class="btn-nav" type="button">📘 Reglas de Oro</button>
                 <button id="btnMusica" class="btn-nav" type="button">🎵 Música: OFF</button>
                 <button id="btnEstadisticas" class="btn-nav" type="button">📊 Participación</button>
-                <button id="btnCompartirWhatsApp" class="btn-whatsapp" type="button">↗️ WhatsApp</button>
-                <button id="btnAbrirQR" class="btn-qr" type="button">📲 QR</button>
+                <button id="btnAbrirQR" class="btn-qr" type="button">📲 Compartir QR</button>
                 <button id="btnInstalarApp" class="btn-instalar oculto" type="button">⬇️ Instalar App</button>
                 <button id="btnVolverInicio" class="btn-nav oculto" type="button">← Cambiar Aula</button>
             </div>
@@ -168,47 +167,163 @@
         </main>
     </div>
 
-    <!-- MODAL REGLAS DE ORO DEL INGLÉS (OCULTO POR DEFECTO) -->
+    <!-- MODAL REGLAS DE ORO DEL INGLÉS (15 ÁREAS GRAMATICALES + PRONUNCIACIÓN) -->
     <div id="modalReglas" class="modal-overlay oculto">
         <div class="modal-card modal-reglas-card">
             <button id="btnCerrarReglas" class="btn-cerrar-modal" type="button">✕</button>
             <div class="modal-reglas-header">
                 <h3>📘 Reglas de Oro del Inglés</h3>
-                <p>Toca cada regla para desplegar su explicación rápida</p>
+                <p>Para aprender y dominar el inglés de manera estructurada (desde niveles básicos hasta intermedios), la gramática y el funcionamiento del idioma se apoyan en estas reglas fundamentales que evitan los errores más comunes al hablar y escribir. Toca cada regla para desplegarla:</p>
             </div>
             <div class="reglas-grid">
                 <div class="regla-item">
-                    <button class="regla-titulo" type="button">1. Verb To Be (am / is / are) <span>+</span></button>
+                    <button class="regla-titulo" type="button">1. El sujeto es obligatorio (Nunca se omite) <span>+</span></button>
                     <div class="regla-detalle oculto">
-                        <strong>I am</strong> (Yo soy/estoy) • <strong>He / She / It is</strong> • <strong>You / We / They are</strong>.
+                        A diferencia del español, donde decimos <em>"Llueve"</em> o <em>"Somos amigos"</em>, en inglés toda oración necesita un sujeto explícito (un sustantivo o un pronombre: <strong>I, you, he, she, it, we, they</strong>).<br>• Cuando no hay una persona realizando la acción, se usa <strong>It</strong>: <em>"It is raining"</em> (Está lloviendo), <em>"It is late"</em> (Es tarde).
                     </div>
                 </div>
+
                 <div class="regla-item">
-                    <button class="regla-titulo" type="button">2. Present Simple (-s / -es) <span>+</span></button>
+                    <button class="regla-titulo" type="button">2. Orden fijo de la oración (SVO) <span>+</span></button>
                     <div class="regla-detalle oculto">
-                        En tercera persona (<em>He, She, It</em>) añade <strong>-s</strong> o <strong>-es</strong> al verbo afirmativo. Usa <strong>don't / doesn't</strong> para negar.
+                        El inglés es mucho más rígido que el español en el orden de las palabras. La estructura básica estándar es: <strong>Sujeto + Verbo + Objeto/Complemento</strong>.<br>
+                        • <strong>Afirmativa:</strong> <em>She (S) drinks (V) coffee (O).</em><br>
+                        • <strong>Adjetivos antes del sustantivo:</strong> Los adjetivos siempre van antes de la cosa que describen y no tienen plural ni género: <em>"a red car"</em> (un carro rojo), <em>"two red cars"</em> (dos carros rojos, nunca <em>reds</em>).
                     </div>
                 </div>
+
                 <div class="regla-item">
-                    <button class="regla-titulo" type="button">3. Past Simple (Did / -ed) <span>+</span></button>
+                    <button class="regla-titulo" type="button">3. El uso de auxiliares para preguntar y negar <span>+</span></button>
                     <div class="regla-detalle oculto">
-                        Verbos regulares terminan en <strong>-ed</strong>. En preguntas y negaciones usa <strong>did / didn't</strong> + verbo en forma base.
+                        Para hacer preguntas o negaciones, el inglés necesita un verbo auxiliar según el tiempo verbal:<br>
+                        • <strong>Verbo To Be (ser/estar) y modales (can, should, must):</strong> Se niegan agregando <em>not</em> y preguntan invirtiendo el orden (<em>"Are you ready?"</em>, <em>"She cannot go"</em>).<br>
+                        • <strong>Resto de verbos (Presente y Pasado Simple):</strong> Usan <strong>do / does</strong> (presente) y <strong>did</strong> (pasado). Cuando aparece el auxiliar, el verbo principal vuelve a su forma base:<br>
+                        &nbsp;&nbsp;– <em>"Do you work here?" / "She doesn't work here"</em> (sin la -s).<br>
+                        &nbsp;&nbsp;– <em>"Did you go?" / "I didn't go"</em> (el verbo <em>go</em> queda en presente porque <em>did</em> ya marca el pasado).
                     </div>
                 </div>
+
                 <div class="regla-item">
-                    <button class="regla-titulo" type="button">4. Present Perfect (Have / Has) <span>+</span></button>
+                    <button class="regla-titulo" type="button">4. La «-s» de la tercera persona en Presente Simple <span>+</span></button>
                     <div class="regla-detalle oculto">
-                        Estructura: <strong>have / has + Past Participle</strong>. Usa <em>for</em> para duración y <em>since</em> para el punto de inicio.
+                        En presente simple (rutinas o hechos generales), cuando el sujeto es <strong>he, she, it</strong> (o un nombre singular), al verbo afirmativo se le agrega <strong>-s</strong> o <strong>-es</strong>:<br>
+                        • <em>I play / You play / We play → <strong>He plays / She watches / It works</strong>.</em>
                     </div>
                 </div>
+
                 <div class="regla-item">
-                    <button class="regla-titulo" type="button">5. Conditionals (0, 1st, 2nd, 3rd) <span>+</span></button>
+                    <button class="regla-titulo" type="button">5. Tiempos verbales esenciales (La base) <span>+</span></button>
                     <div class="regla-detalle oculto">
-                        <strong>1st:</strong> If + Present, will + verb.<br>
-                        <strong>2nd:</strong> If + Past, would + verb.<br>
-                        <strong>3rd:</strong> If + had + V3, would have + V3.
+                        Dominando estos cinco tiempos puedes expresar casi cualquier idea cotidiana:<br>
+                        • <strong>Present Simple:</strong> Hábitos y verdades generales (<em>"I study English"</em>).<br>
+                        • <strong>Present Continuous (be + verbo-ing):</strong> Acciones que ocurren ahora mismo o planes cercanos (<em>"I am studying right now"</em>).<br>
+                        • <strong>Past Simple:</strong> Acciones terminadas en el pasado (<em>"I studied yesterday"</em>). Aquí debes aprender los verbos regulares (<em>-ed</em>) y los irregulares más comunes (<em>go → went, see → saw</em>).<br>
+                        • <strong>Future (will vs. going to):</strong> <em>Going to</em> para planes ya decididos (<em>"I am going to travel"</em>); <em>will</em> para decisiones espontáneas o predicciones (<em>"I will help you"</em>).<br>
+                        • <strong>Present Perfect (have/has + participio):</strong> Experiencias de vida o acciones del pasado que conectan con el presente (<em>"I have visited Quito"</em>).
                     </div>
                 </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">6. Sustantivos contables e incontables <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        • <strong>A / An:</strong> Solo se usan con sustantivos singulares y contables (<em>"a book"</em>, <em>"an apple"</em> — <em>an</em> va antes de sonido vocal).<br>
+                        • <strong>Much / Little:</strong> Se usan para cosas incontables (agua, dinero, tiempo: <em>"How much money?"</em>).<br>
+                        • <strong>Many / Few:</strong> Se usan para cosas contables (libros, personas, días: <em>"How many friends?"</em>).
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">7. Preposiciones básicas de tiempo y lugar (In, On, At) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Se organizan de lo más general a lo más específico:<br>
+                        • <strong>IN (amplio):</strong> Meses, años, estaciones, países, ciudades y espacios cerrados (<em>in 2026, in July, in Ecuador, in the box</em>).<br>
+                        • <strong>ON (medio):</strong> Días de la semana, fechas exactas y superficies (<em>on Monday, on December 9th, on the table</em>).<br>
+                        • <strong>AT (puntual):</strong> Horas exactas y lugares específicos (<em>at 7:00 AM, at night, at the door, at school</em>).
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">⭐ Regla Adicional: Pronunciación vs. Escritura <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        El inglés <strong>no es un idioma fonético</strong> (no se lee exactamente como se escribe). La misma letra puede sonar distinto según la palabra (<em>cat, car, cake</em>). Por eso, cada vez que aprendas una palabra nueva, escucha su pronunciación en lugar de intentar leerla con las reglas del español.
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">8. Infinitivo (to + verbo) vs. Gerundio (verbo + -ing) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Cuando van dos verbos seguidos, el segundo depende del primer verbo:<br>
+                        • <strong>Verbos que exigen -ing:</strong> <em>enjoy, finish, avoid, mind, suggest</em> (<em>"I enjoy reading"</em> — nunca <em>"I enjoy to read"</em>).<br>
+                        • <strong>Verbos que exigen to:</strong> <em>want, decide, hope, plan, need, promise</em> (<em>"I want to travel"</em>).<br>
+                        • <strong>Después de cualquier preposición</strong> (<em>for, about, without, in, of</em>), el verbo siempre lleva <strong>-ing</strong>: <em>"Thank you for helping me"</em>, <em>"I'm good at cooking"</em>.
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">9. Comparativos y Superlativos (Cortos vs. Largos) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Para comparar cosas, la regla cambia según el tamaño del adjetivo:<br>
+                        • <strong>Adjetivos cortos (1 sílaba):</strong> Se agrega <strong>-er</strong> (más... que) y <strong>-est</strong> (el más...): <em>fast → faster than / the fastest</em>.<br>
+                        • <strong>Adjetivos largos (2 o más sílabas):</strong> Se usa <strong>more</strong> y <strong>the most</strong>: <em>expensive → more expensive than / the most expensive</em>.<br>
+                        • <strong>Irregulares obligatorios:</strong> <em>good → better / the best</em>; <em>bad → worse / the worst</em>.
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">10. Los 4 Condicionales (If...) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Expresan causa y efecto según qué tan real o probable sea la situación:<br>
+                        • <strong>Zero Conditional (Verdades universales):</strong> If + presente, presente (<em>"If you heat ice, it melts"</em>).<br>
+                        • <strong>First Conditional (Probable en el futuro):</strong> If + presente, will + verbo (<em>"If it rains, I will stay home"</em>).<br>
+                        • <strong>Second Conditional (Imaginario o poco probable hoy):</strong> If + pasado simple, would + verbo (<em>"If I won the lottery, I would buy a house"</em>).<br>
+                        • <strong>Third Conditional (Arrepentimientos del pasado):</strong> If + past perfect (had + participio), would have + participio (<em>"If I had studied, I would have passed"</em>).
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">11. Verbos Modales (Reglas de oro) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Palabras como <strong>can, could, may, might, should, must, would</strong> expresan habilidad, permiso, consejo u obligación, y siguen 3 reglas estrictas:<br>
+                        1. Nunca llevan <strong>-s</strong> en tercera persona (<em>"She can swim"</em>, nunca <em>cans</em>).<br>
+                        2. El verbo que les sigue va en forma base sin <strong>to</strong> (<em>"You must go"</em>, nunca <em>must to go</em>).<br>
+                        3. No usan <em>do/does/did</em> para negar ni preguntar (<em>"Should I call him?"</em>, <em>"You shouldn't smoke"</em>).
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">12. Voz Pasiva (Passive Voice) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Se usa muchísimo en inglés cuando importa más la acción o el objeto que quién la realizó: <strong>Verbo To Be (en el tiempo que corresponda) + Participio pasado</strong>.<br>
+                        • <strong>Activa:</strong> <em>"Shakespeare wrote Hamlet."</em><br>
+                        • <strong>Pasiva:</strong> <em>"Hamlet was written by Shakespeare."</em>
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">13. Phrasal Verbs (Verbos compuestos) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Son verbos que cambian por completo su significado al combinarse con una preposición o adverbio (<em>look</em> = mirar, pero <em>look for</em> = buscar, <em>look after</em> = cuidar, <em>look up to</em> = admirar). No siguen una fórmula lógica; se aprenden como vocabulario nuevo en contexto.
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">14. Reported Speech (Estilo indirecto) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Cuando cuentas lo que otra persona dijo, los tiempos verbales retroceden un paso hacia el pasado:<br>
+                        • <strong>Directo:</strong> <em>"I am tired"</em> (Presente).<br>
+                        • <strong>Indirecto:</strong> <em>"He said that he was tired"</em> (Pasado).
+                    </div>
+                </div>
+
+                <div class="regla-item">
+                    <button class="regla-titulo" type="button">15. Pronombres Relativos (Who, Which, That, Whose, Where) <span>+</span></button>
+                    <div class="regla-detalle oculto">
+                        Sirven para unir dos ideas sin repetir palabras: <strong>who</strong> para personas, <strong>which</strong> para cosas/animales, <strong>that</strong> para ambos (en cláusulas esenciales), <strong>where</strong> para lugares y <strong>whose</strong> para posesión (<em>"The woman who lives here..."</em>).
+                    </div>
+                </div>
+            </div>
+            <div class="modal-reglas-footer">
+                Con estas 15 áreas gramaticales cubres prácticamente el 95 % de la gramática necesaria para comunicarte con fluidez. El resto del aprendizaje es vocabulario, colocaciones (<em>make a mistake</em> vs. <em>do homework</em>) y práctica auditiva.
             </div>
         </div>
     </div>

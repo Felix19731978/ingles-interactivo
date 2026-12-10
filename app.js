@@ -19,6 +19,132 @@ const gradosColegio = [
 
 const GRADOS_CON_TRADUCCION = ["preparatoria", "grado2", "grado3", "grado4", "grado5", "grado6", "grado7"];
 
+// Diccionario inteligente para traducir al español cualquier pregunta completa de Preparatoria a 7.º Grado
+const PLANTILLAS_PREGUNTAS_ES = [
+    [/^How do you say ['"](.+?)['"] in English\?$/i, "¿Cómo se dice «$1» en inglés?"],
+    [/^What color is (?:a |an |the )?(.+?)\?$/i, "¿De qué color es $1?"],
+    [/^What number comes after (.+?)\?$/i, "¿Qué número viene después de $1?"],
+    [/^What number comes before (.+?)\?$/i, "¿Qué número viene antes de $1?"],
+    [/^How many (.+?) are there\?$/i, "¿Cuántos/as $1 hay?"],
+    [/^Which one is (?:a |an )?(.+?)\?$/i, "¿Cuál es $1?"],
+    [/^What animal says ['"](.+?)['"]\?$/i, "¿Qué animal hace «$1»?"],
+    [/^What is the opposite of ['"]?(.+?)['"]?\?$/i, "¿Cuál es el opuesto de «$1»?"],
+    [/^What day comes after (.+?)\?$/i, "¿Qué día viene después de $1?"],
+    [/^What day comes before (.+?)\?$/i, "¿Qué día viene antes de $1?"],
+    [/^What month comes after (.+?)\?$/i, "¿Qué mes viene después de $1?"],
+    [/^What time is it\?\s*\((.+?)\)$/i, "¿Qué hora es? ($1)"],
+    [/^Where is the (.+?)\?$/i, "¿Dónde está $1?"],
+    [/^What is the weather like\?$/i, "¿Cómo está el clima?"],
+    [/^Complete(?: the sentence)?:\s*(.+)$/i, "Completa la oración: $1"],
+    [/^Choose the correct (?:word|option|verb|answer):\s*(.+)$/i, "Elige la opción correcta: $1"]
+];
+
+const VOCABULARIO_BASE_ES = {
+    "one": "uno", "two": "dos", "three": "tres", "four": "cuatro", "five": "cinco",
+    "six": "seis", "seven": "siete", "eight": "ocho", "nine": "nueve", "ten": "diez",
+    "eleven": "once", "twelve": "doce", "thirteen": "trece", "fourteen": "catorce", "fifteen": "quince",
+    "sixteen": "dieciséis", "seventeen": "diecisiete", "eighteen": "dieciocho", "nineteen": "diecinueve", "twenty": "veinte",
+    "the sun": "el sol", "the sky": "el cielo", "grass": "el césped", "a banana": "un plátano",
+    "an apple": "una manzana", "milk": "la leche", "snow": "la nieve", "coal": "el carbón",
+    "a frog": "una rana", "an elephant": "un elefante", "a pig": "un cerdo", "a carrot": "una zanahoria",
+    "monday": "lunes", "tuesday": "martes", "wednesday": "miércoles", "thursday": "jueves",
+    "friday": "viernes", "saturday": "sábado", "sunday": "domingo",
+    "january": "enero", "february": "febrero", "march": "marzo", "april": "abril",
+    "may": "mayo", "june": "junio", "july": "julio", "august": "agosto",
+    "september": "septiembre", "october": "octubre", "november": "noviembre", "december": "diciembre",
+    "big": "grande", "small": "pequeño", "tall": "alto", "short": "bajo/corto",
+    "hot": "caliente", "cold": "frío", "happy": "feliz", "sad": "triste",
+    "fast": "rápido", "slow": "lento", "open": "abierto", "closed": "cerrado",
+    "day": "día", "night": "noche", "up": "arriba", "down": "abajo",
+    "cat": "gato", "dog": "perro", "ball": "pelota", "book": "libro", "apple": "manzana"
+};
+
+const FRASES_COMUNES_ES = [
+    [/\bGood morning\b/gi, "Buenos días"],
+    [/\bGood afternoon\b/gi, "Buenas tardes"],
+    [/\bGood evening\b/gi, "Buenas noches"],
+    [/\bGood night\b/gi, "Buenas noches (al despedirse)"],
+    [/\bThank you\b/gi, "Gracias"],
+    [/\bYou are welcome\b/gi, "De nada"],
+    [/\bMy name is\b/gi, "Mi nombre es"],
+    [/\bWhat is your name\?/gi, "¿Cómo te llamas?"],
+    [/\bHow old are you\?/gi, "¿Cuántos años tienes?"],
+    [/\bHow are you\?/gi, "¿Cómo estás?"],
+    [/\bI am (\d+) years old\b/gi, "Tengo $1 años"],
+    [/\bShe is\b/gi, "Ella es / está"],
+    [/\bHe is\b/gi, "Él es / está"],
+    [/\bThey are\b/gi, "Ellos/as son / están"],
+    [/\bWe are\b/gi, "Nosotros/as somos / estamos"],
+    [/\bYou are\b/gi, "Tú eres / estás"],
+    [/\bI am\b/gi, "Yo soy / estoy"],
+    [/\bIt is\b/gi, "Es / Está"],
+    [/\bThere are\b/gi, "Hay (plural)"],
+    [/\bThere is\b/gi, "Hay (singular)"],
+    [/\bI have\b/gi, "Yo tengo"],
+    [/\bShe has\b/gi, "Ella tiene"],
+    [/\bHe has\b/gi, "Él tiene"],
+    [/\bI like\b/gi, "Me gusta"],
+    [/\bI don't like\b/gi, "No me gusta"],
+    [/\bI can\b/gi, "Yo puedo"],
+    [/\bI can't\b/gi, "Yo no puedo"],
+    [/\bYesterday\b/gi, "Ayer"],
+    [/\bEvery day\b/gi, "Todos los días"],
+    [/\bRight now\b/gi, "Ahora mismo"],
+    [/\bmy mother\b/gi, "mi madre"],
+    [/\bmy father\b/gi, "mi padre"],
+    [/\bmy sister\b/gi, "mi hermana"],
+    [/\bmy brother\b/gi, "mi hermano"],
+    [/\bthe cat\b/gi, "el gato"],
+    [/\bthe dog\b/gi, "el perro"],
+    [/\bon the table\b/gi, "sobre la mesa"],
+    [/\bunder the chair\b/gi, "debajo de la silla"],
+    [/\bin the box\b/gi, "dentro de la caja"],
+    [/\bto school\b/gi, "a la escuela"],
+    [/\bat school\b/gi, "en la escuela"]
+];
+
+function traducirTermino(texto) {
+    const limpio = texto.trim().toLowerCase();
+    return VOCABULARIO_BASE_ES[limpio] || texto;
+}
+
+function traducirPreguntaCompletaAlEspanol(ej) {
+    // 1. Si el ejercicio ya tiene una traducción explícita completa, usarla
+    if (ej.traduccion && ej.traduccion.trim() !== "") {
+        return ej.traduccion.trim();
+    }
+
+    const q = (ej.pregunta || "").trim();
+    if (!q) return "Escucha la pronunciación y elige la respuesta correcta.";
+
+    // 2. Probar plantillas exactas de preguntas escolares
+    for (const [regex, reemplazo] of PLANTILLAS_PREGUNTAS_ES) {
+        const match = q.match(regex);
+        if (match) {
+            const argTraducido = match[1] ? traducirTermino(match[1]) : "";
+            return reemplazo.replace("$1", argTraducido);
+        }
+    }
+
+    // 3. Traducción por reemplazo de estructuras comunes en inglés
+    let traducida = q;
+    for (const [regex, reemplazo] of FRASES_COMUNES_ES) {
+        traducida = traducida.replace(regex, reemplazo);
+    }
+
+    // Si logró traducir partes clave de la oración, mostrarla limpia
+    if (traducida !== q) {
+        return traducida;
+    }
+
+    // 4. Si es una oración corta para completar, indicar su sentido en español
+    if (q.includes("___")) {
+        return `Completa el espacio en blanco en la oración: «${q}»`;
+    }
+
+    return `Lee con atención la pregunta en inglés: «${q}»`;
+}
+
 // Unificar todos los bancos de ejercicios cargados en memoria
 function construirBaseDatosUnificada() {
     const unificada = {};
@@ -67,13 +193,14 @@ function normalizarEjercicio(item) {
         respuestaTexto = opcionesEstructuradas[0].texto;
     }
 
+    // Nota: NO usar imgLabel como traducción porque imgLabel contiene la respuesta en inglés
     return {
         tema: item.tema || "English Practice",
         pregunta,
         opciones: opcionesEstructuradas,
         respuesta: respuestaTexto,
         explicacion: item.exp || item.explicacion || "",
-        traduccion: item.traduccion || item.es || item.imgLabel || "",
+        traduccion: item.traduccion || item.es || "",
         img: item.img || "",
         imgLabel: item.imgLabel || "",
         modalidad: item.modalidad || "seleccion"
@@ -314,7 +441,6 @@ function confirmarNombreYComenzar() {
 
 function configurarEventos() {
     document.getElementById("btnMusica").addEventListener("click", alternarMusica);
-    document.getElementById("btnCompartirWhatsApp").addEventListener("click", compartirPorWhatsApp);
     document.getElementById("btnWhatsAppModal").addEventListener("click", compartirPorWhatsApp);
 
     document.getElementById("btnConfirmarInicio").addEventListener("click", confirmarNombreYComenzar);
@@ -430,7 +556,6 @@ function iniciarGrado(gradoId, tituloMostrar, nivel) {
     document.getElementById("badgeNivel").textContent = nivel;
     document.getElementById("tituloGradoActual").textContent = tituloMostrar;
 
-    // Mostrar botón de ayuda de traducción SOLO en Preparatoria a 7.º Grado
     const btnTrad = document.getElementById("btnMostrarTraduccion");
     if (GRADOS_CON_TRADUCCION.includes(gradoId)) {
         btnTrad.classList.remove("oculto");
@@ -499,7 +624,7 @@ function mostrarEjercicioActual() {
         visualPrompt.classList.add("oculto");
     }
 
-    // Configurar traducción en español oculta por defecto (solo Preparatoria a 7mo)
+    // Configurar traducción en español de TODA la pregunta (solo Preparatoria a 7.º Grado)
     const tradEl = document.getElementById("traduccionPregunta");
     const btnTrad = document.getElementById("btnMostrarTraduccion");
     tradEl.classList.add("oculto");
@@ -507,8 +632,8 @@ function mostrarEjercicioActual() {
     if (GRADOS_CON_TRADUCCION.includes(estado.gradoActual)) {
         btnTrad.classList.remove("oculto");
         btnTrad.textContent = "🇪🇸 Ver traducción";
-        const textoTrad = ej.traduccion || ej.explicacion || "Escucha la pronunciación o analiza las opciones.";
-        tradEl.textContent = `🇪🇸 Ayuda en español: ${textoTrad}`;
+        const preguntaTraducida = traducirPreguntaCompletaAlEspanol(ej);
+        tradEl.textContent = `🇪🇸 Traducción: ${preguntaTraducida}`;
     } else {
         btnTrad.classList.add("oculto");
         tradEl.textContent = "";
